@@ -5,7 +5,7 @@
 	- [Development team](#DevelopmentTeam)
 	- [Contact](#Contact)
 	- [License and disclaimer](#LicenseAndDisclaimer)
-- [Setting up matRad](Setting up matRad)
+- [Setting up matRad](Setting-up-matRad)
 - [Technical Documentation](matRad-technical-documentation)
 
 **Useful resources**  

@@ -1,7 +1,7 @@
 ﻿[**Home**](Home) > [**matRad Setup Guide**](Setting-up-matRad) > [**Executing matRad GUI**](How-to-execute-matRadGUI)
 
 - [About matRad](about-matRad)
-- [**Setting up matRad**](Setting up matRad)
+- [**Setting up matRad**](Setting-up-matRad)
 	- [Step 1: Get a local copy](How-to-get-a-local-copy)
 	- [**Step 2: Execute matRad GUI**](How-to-execute-matRadGUI)
 		- [1. Open matRad folder in MATLAB](#step1)

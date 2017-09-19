@@ -1,10 +1,10 @@
 ﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)>[**Fluence optimization**](Fluence-optimization)
 
 - [About matRad](about-matRad)
-- [Setting up matRad](Setting up matRad)
+- [Setting up matRad](Setting-up-matRad)
 - [**Technical Documentation**](matRad-technical-documentation)	
 	- [Set treatment plan parameters](Set-treatment-plan-parameters)
-	- [Dose influence matrix calculation](Dose influence-matrix-calculation)
+	- [Dose influence matrix calculation](Dose-influence-matrix-calculation)
 	- [**Fluence optimization**](Fluence-optimization)
 	- [Visualization](Visualization)		
 	- [Additional information:](matRad-technical-documentation#addInfo)

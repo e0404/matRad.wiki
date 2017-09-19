@@ -1,10 +1,10 @@
 ﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)>[Structure sets, inverse planning objectives, and other meta-information (cst-cell)](The-cst-cell)
 
 - [About matRad](about-matRad)
-- [Setting up matRad](Setting up matRad)
+- [Setting up matRad](Setting-up-matRad)
 - [**Technical Documentation**](matRad-technical-documentation)	
 	- [Set treatment plan parameters](Set-treatment-plan-parameters)
-	- [Dose influence matrix calculation](Dose influence-matrix-calculation)
+	- [Dose influence matrix calculation](Dose-influence-matrix-calculation)
 	- [Fluence optimization](Fluence-optimization)
 	- [Visualization](Visualization)		
 	- [**Additional information:**](matRad-technical-documentation#addInfo)

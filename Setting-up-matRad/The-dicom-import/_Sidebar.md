@@ -1,7 +1,7 @@
 ﻿[**Home**](Home) > [**matRad Setup Guide**](Setting-up-matRad) > [**The dicom import**](The-dicom-import)
 
 - [About matRad](about-matRad)
-- [**Setting up matRad**](Setting up matRad)
+- [**Setting up matRad**](Setting-up-matRad)
 	- [Step 1: Get a local copy](How-to-get-a-local-copy)
 	- [Step 2:](Setting-up-matRad#SetupStep2) Execute matRad [script](How-to-execute-matRad) or [GUI](How-to-execute-matRadGUI)
 	- [Overview of the matRad GUI](The-matRad-GUI)

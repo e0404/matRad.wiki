@@ -12,7 +12,7 @@
 
 <a name="addInfo" />
 
-#Additional information
+## Additional information
 
 **[Scientific publications covering matRad](matRad-publications)**
 
@@ -22,7 +22,7 @@
 
 <a name="variables" />
 
-[[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]'s most important Matlab variables
+##[[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]'s most important Matlab variables
 
 **[pln-struct](The-pln\-struct)**
 Treatment plan information 

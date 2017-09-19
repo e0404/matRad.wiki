@@ -1,9 +1,10 @@
 ﻿The constraints of all defined volumes of interest (VOIs) are stored inside the [cst-cell](#cell). It is structured as follows:
 
 <a name="cell" /a>
-
 _Screenshot of the cst-cell:_  
 [[/images/cstCellScreenshot.png]]
+
+
 
 | Column | Content | Description |
 | :----------: | :--- | :--- |
@@ -14,18 +15,20 @@ _Screenshot of the cst-cell:_
 |   **5**	| [**Tissue parameters**](#TissParam) | Structure containing information about the tissue of the VOI and it's overlap priority |
 |   **6**	| [**Dose objectives**](#DoseParam) | Structure containing information about the constraints used to calculate the objective function value |
 
-<a name="VolInd" /a>
+<a name="VolInd" />
 
 ## VOI index
 
 All defined VOIs are enumerated starting with 0.
 
-<a name="VolName" /a>
+<a name="VolName" />
+
 ## VOI name
 
 The VOI name is a string containing an organ name or a short description of the volume (e.g. 'BODY', 'Liver', 'GTV',...).
 
-<a name="VolType" /a>
+<a name="VolType" />
+
 ## VOI type
 
 The VOI type specifies how the volume is considered during treatment planning:
@@ -36,13 +39,15 @@ The VOI type specifies how the volume is considered during treatment planning:
 | _**OAR**_ | The VOI will not be covered with spot positions or bixels. During the fluence optimization it will be considered according to the defined [dose objectives](#DoseParam). |
 | _**IGNORED**_ | The VOI will not be considered during the treatment planning. |
 
-<a name="VoxInd" /a>
+<a name="VoxInd" />
+
 ## Voxel indices
 
 The indices of all voxels (of the [CT-cube](The-ct-struct)) that are covered by the VOI are stored in a vector (see [cst-cell](#cell)) within a cell array. I.e. we store the segmetation for the VOI as a binary mask, the polygon contour data is not part of matRad's standard data sets.
 As the same voxel can be covered by more than one VOI, an overlap priority (see [tissue parameters](#TissParam)) is defined to handle potential discrepancies when calculating the objective function value and generating the [stf](The-stf-struct) struct.
 
-<a name="TissParam" /a>
+<a name="TissParam" />
+
 ## Tissue parameters
 [[/images/cstCellTissueParametersScreenshot.png]]
 
@@ -55,7 +60,8 @@ As the same voxel can be covered by more than one VOI, an overlap priority (see 
 
 Note that the tissue class, &#945;, and &#946; are only considered during biological optimization for carbon ion therapy.
 
-<a name="DoseParam" /a>
+<a name="DoseParam" />
+
 ## Dose objectives
 
 Within this struct, matRad stores the objectives and constraints defined for inverse planning. matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
@@ -73,7 +79,8 @@ The definition of constraints on the minimum and maximum dose, on the minimum an
 
 matRad distinguishes between different objectives according to the column **obj. / const.**. The relative weighting of the objective within the overall objective function corresponds to the column **penalty**; potential dose reference parameters are to be specified in the column **dose** (e.g. a reference dose for the squared deviation dose). The exponent for the EUD objective/constraint goes into the column **EUD**, and the volume parameter for DVH objectives/constraints can be specified in the column **volume**. The column **robustness** is only available in a special research version. 
 
-<a name="defaultValues" /a>
+<a name="defaultValues" />
+
 ## Default _cst_-values
 
 The patient data contained within matRad (_BOXPHANTOM, HEAD_AND_NECK, LIVER, PROSTATE and TG119_) have default values defined within the _cst_-cell. 

@@ -1,10 +1,10 @@
-﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)>[**Dose influence matrix calculation**](Dose influence-matrix-calculation)
+﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)>[**Dose influence matrix calculation**](Dose-influence-matrix-calculation)
 
 - [About matRad](about-matRad)
-- [Setting up matRad](Setting up matRad)
+- [Setting up matRad](Setting-up-matRad)
 - [**Technical Documentation**](matRad-technical-documentation)	
 	- [Set treatment plan parameters](Set-treatment-plan-parameters)
-	- [**Dose influence matrix calculation**](Dose influence-matrix-calculation)
+	- [**Dose influence matrix calculation**](Dose-influence-matrix-calculation)
 		- [Steering information](#stfInfo)
 			- [Ray and bixel concept](#rayBixelConcept)
 		- [Dose influence data](#doseInfData)

@@ -16,13 +16,15 @@ The matRad GUI consists of 6 main sections:
 
 [[/images/GUI-Guide_optimizedGUIScreenshot.png | width=650px]]
 
-<a name="workflow" /a>
+<a name="workflow" />
+
 # Workflow
 The Workflow is initially used to load the patient data. You can also start the [dicom import](The-dicom-import) from here. After the adjustment of all parameters the dose calculation and the fluence optimization can be started from here:
 
 [[/images/GUI-Guide_workflowGUIScreenshot.png ]]
 
-<a name="planParameters" /a>
+<a name="planParameters" />
+
 # Adjustment of the plan parameters
 In this section the plan parameters are adjusted before calculating the dose-influence-matrix.  
 
@@ -41,7 +43,8 @@ In this section the plan parameters are adjusted before calculating the dose-inf
 
 [[/images/GUI-Guide_planParametersGUIScreenshot.png ]]
 
-<a name="optParameters" /a>
+<a name="optParameters" />
+
 # Adjustment of the optimization parameters
 The optimization parameters regarding the volumes of interest (VOIs) are stored in the variable _cst_. For more detailed information about the parameters stored in the cell please hava a look at the [documentation of the cst-cell array](The-cst-cell). Using the GUI you can adjust the settings and save them into _cst_ by clicking the _save_-button. To add or delete volumes you can use the '+' and '-' buttons.
 
@@ -54,7 +57,8 @@ The optimization parameters regarding the volumes of interest (VOIs) are stored 
 | Penalty  	| For the objective function value a weighted sum is calculated. The penalty value corresponds to the weighting factor for this VOI with respect to the defined constraint (e.g. overdosing). By adjusting this value you can stress the importance of these constraints with respect to each other.|
 | Parameters  	| For _square underdosing_, _square overdosing_ and _square deviation_ this value corresponds to the threshold dose above/below which the penalty will apply. For the _mean_-option this value is not needed, as the mean dose within this VOI will be minimized. For the _EUD_ method the parameter corresponds to the exponent.  	|
 
-<a name="visualization" /a>
+<a name="visualization" />
+
 # Visualizing treatment plans
 After the optimization the treatment plan can be visualized within the GUI. Using the visualization parameters you can change the view. The radio buttons can be used to turn off/on the plotting of contours, dose (isolines) and isoline labels.
 

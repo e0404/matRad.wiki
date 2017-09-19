@@ -10,6 +10,7 @@ If you prefer to use the _matRad.m_ script to execute matRad, check out the [mat
 For more detailed information about the different features of the GUI you can take a look at the [matRad GUI overview.](The-matRad-GUI)
 
 <a name="step1" />
+
 ## Open matRad folder in MATLAB
 
 To use matRad you need to open the matRad folder in MATLAB.
@@ -18,7 +19,8 @@ Open MATLAB and navigate to the location of the files, if you have cloned the re
 Inside the matRad folder there are several MATLAB-functions used to run matRad, named "_matRad__ _*.m_", and *.mat files containing base data and exemplary patient data sets.
 The function to run the matRad GUI is called "_matRadGUI.m_".
 
-<a name="step2" /a>
+<a name="step2" />
+
 ## Start the matRad GUI
 To start the GUI select _matRadGUI.m_ from your current folder and run it (_right-click &#8594; run_ or _F9_) or simply type "_matRadGUI_" in your command window.  
 Now the empty GUI should be opened:
@@ -27,7 +29,8 @@ Now the empty GUI should be opened:
 
 If the GUI is not empty, then there is a patient already loaded in your workspace. To get an empty GUI you can clear your workspace and restart the GUI. However this is not necessary as you can simply load a new patient.
 
-<a name="step3" /a>
+<a name="step3" />
+
 ## Execute treatment planning
 
 ### Load patient data
@@ -39,15 +42,15 @@ The following window should open:
 Here you can select which patient file (*.mat) you want to load. Upon opening the *.mat file the patient data is loaded into the GUI:  
 On the right side of the GUI you should see the patient-CT with the defined VOIs. On the left side the optimization parameter table should now be filled.
 
-[[/images/GUI-Guide_loadedGUIScreenshot.png | width=650px]]
+[[/images/GUI-Guide_loadedGUIScreenshot_liver.PNG | width=650px]]
 
 ### Set plan parameters
 Now you can start to adjust the plan parameters: 
  
 | 	|
 |---	|
-| The SAD and bixel width, as well as the iso center, can be adjusted but should already be set to reasonable values.  |
-| To set the beam directions you have to select the according gantry and couch angles.  |
+| The bixel width, as well as the iso center, can be adjusted but should already be set to reasonable values.  |
+| To set the beam directions you have to select the according gantry and couch angles. Every gantry angle defines a beam and needs a couch angle.  |
 | For the radiation mode you can choose photons, protons or carbon. |
 | If you set carbon as radiation mode you can activate the biological optimization. You can choose between an effect based optimization (_effect_) or the optimization of the RBE-weighted dose (_RBExD_). |  
 | For the radiation mode "photons" you have the option to run a MLC sequencing, where you can set the number of stratification levels and additionally you can run a direct aperture optimization. |
@@ -79,7 +82,7 @@ In addition the progress is displayed in the Command Window:
 [[/images/GUI-Guide_dijOutputScreenshot.png]]
 
 ### Execute fluence optimization
-Once the dose calculation is completed you can start the fluence optimization by clicking the **Optimize**-button in the workflow section. The iterations of the optimization are displayed in the Command Window:
+Once the dose calculation is completed you can start the fluence optimization by clicking the **Calc. influence Mx**-button in the workflow section. The iterations of the optimization are displayed in the Command Window:
  
 [[/images/GUI-Guide_fluenceOptOutputScreenshot.png]]
 
@@ -87,21 +90,20 @@ To adjust the convergence criteria you can specify the _maximum number of iterat
 (Precision &#8801; |(_FuncValue<sub>old</sub>_&#8722;_FuncValue<sub>new</sub>_) / _FuncValue<sub>old</sub>_|)  
 [[/images/GUI-Guide_optimizationParameters2.png]]
 
-<a name="step3" /a>
+<a name="step3" />
+
 ## Visualize resulting treatment plan
 Once the fluence optimization has converged the resulting dose distribution will be displayed in the GUI. Here you can adjust the visualization parameters to display different slices/planes, use diffferent plot types, etc... 
  
 [[/images/GUI-Guide_optimizedGUIScreenshot.png | width=650px]]
 
-To calculate a DVH of all VOIs you can use the **Show DVH**-button in the Visualization Parameter section. The mean/max/min dose for each VOI will be printed to the Command Window:  
+To calculate a DVH of all VOIs and to see the quality indicators(which contains the mean/max/min dose for each VOI) you can use the **Show DVH**-button in the Visualization Parameter section. :  
 
-[[/images/GUI-Guide_DVHOutputScreenshot.png]]
+[[/images/DVHVisScreenshot.png]]
 
-The DVH will be displayed in a new Figure:  
-
-[[/images/GUI-Guide_DVHScreenshot.png]]
 
 <a name="step5" />
+
 ## Step 4: Import additional patient data
 
 matRad supports the import of patient data stored in the DICOM format. A set of functions designed for this purpose can be found in the subfolder '_dicomImport_'. For more information about the usage of the import functions please check out [this wiki page](The-dicom-import).

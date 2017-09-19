@@ -5,7 +5,7 @@
 3. [Execute inverse planning](#step3)
 4. [Import additional patient data](#step4)
 
-If you prefer to only use the GUI to execute matRad, check out the [matRadGUI tutorial](How to execute matRadGUI).
+If you prefer to only use the GUI to execute matRad, check out the [matRadGUI tutorial](How-to-execute-matRadGUI).
 
 <a name="step1" />
 ## Step 1: Open matRad folder in MATLAB
@@ -27,23 +27,23 @@ In the first section the patient specific parameters have to be set ([see image 
 <a name="patientSelection" />
 **Selecting a patient**
 
-The lines 35-39 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different Volumes (min. dose, max. dose, penalties) are set within the patient data set (cst). If you wish you can adjust these parameters before executing matRad.
+The lines 24-28 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different Volumes (min. dose, max. dose, penalties) are set within the patient data set (cst). If you wish you can adjust these parameters before executing matRad.
 
 <a name="angles" />
 **Selecting beam angles**
 
-The lines 45-46 in the [screenshot](#parametersScreenshot) are used to set the gantry and couch angles. Here you can set any angles from 0-359°. Make sure, that you always create pairs of gantry and couch angles, otherwise you won't be able to execute the inverse planning!
+The lines 32-33 in the [screenshot](#parametersScreenshot) are used to set the gantry and couch angles. Here you can set any angles from 0-359°. Make sure, that you always create pairs of gantry and couch angles, otherwise you won't be able to execute the inverse planning!
 
 <a name="radMode" />
 **Selecting radiation mode**
 
-The Radiation mode can be set in line 50 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. 
+The Radiation mode can be set in line 38 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. 
 
-If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 44). When using carbon you can also choose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.bioOptimization_ in line 51.
+If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 31). When using carbon you can also choose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.bioOptimization_ in line 39.
 
 In case you choose photons it is possible to run an additional MLC sequencing by setting _pln.runSequencing_ and direct aperture optimization is accessible through _pln.runDAO_. 
 
-The desired number of fractions can be set in line 52 in the [screenshot](#parametersScreenshot).
+The desired number of fractions can be set in line 41 in the [screenshot](#parametersScreenshot).
 
 The other parameters set in this section are generated automatically and should not be changed.
 
@@ -63,8 +63,8 @@ The matRad.m script can now be executed step by step:
 6. [sequencing](#sequencing)
 7. [direct aperture optimization](#DAO)
 8. [visualization of the resulting treatment plan](#resultVis)
-9. [calculate DVH](#DVH)
-10. [show quality indicators](#quality)
+9. [cShow DVH and quality indicators](#DVH)
+
 
 To evaluate a single section you have to "activate" it (left mouse-click inside section) and then use "ctrl + enter" or use right mouse-click -> Evaluate Current Section.
 
@@ -149,7 +149,7 @@ If you have chosen a biological optimization, then you have several parameters y
 [[/images/GUI-Guide_optimizedGUIScreenshot.png | width = 650px]]
 
 <a name="DVH" />
-**9. calculate DVH**
+**9. Show DVH and quality indicators**
 
 In this section the Dose-Volume-Histograms are calculated and visualized.
 
@@ -157,16 +157,9 @@ In this section the Dose-Volume-Histograms are calculated and visualized.
 
 [[/images/DVHVisScreenshot.png | width = 650px]]
 
-<a name="quality" />
-**10. show quality indicators**
+The  diagram shows the DVH and in the table you will see the mean, maximum and minimum dose for every VOI. Additionally the dose and dose-volume coefficient for several confidence levels are displayed. 
 
-Now you can execute the following section to evaluate the quality of the radiation plan. 
 
-[[/images/qualityScreenshot.png]]
-
-In the Command Window you will see the mean, maximum and minimum dose for every VOI. Additionally the dose and dose-volume coefficient for several confidence levels are displayed.
-
-[[/images/qualityOutputScreenshot.png]]
 
 <a name="step4" />
 ## Step 4: Import additional patient data
