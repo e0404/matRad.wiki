@@ -40,15 +40,11 @@ Dose influence data
 **[resultGUI-struct](The-result-struct)**
 Resulting dose distribution, RBE cube etc..
 
-<a name="ocatve" />
-
-## Running matRad in GNU Octave
-
-**[How to set up matRad with Octave](matRadOctave)**
-
 <a name="addInfo" />
 
 ## Additional information
+
+**[How to set up matRad with Octave](matRadOctave)**
 
 **[matRad coordinate system](The-matRad-coordinate-system)**
 
