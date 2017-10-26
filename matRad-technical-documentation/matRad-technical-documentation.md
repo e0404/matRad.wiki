@@ -44,7 +44,7 @@ Resulting dose distribution, RBE cube etc..
 
 ## Additional information
 
-**[How to set up matRad with Octave](matRadOctave)**
+**[How to run matRad with Octave](How-to-run-matRad-with-Octave)**
 
 **[matRad coordinate system](The-matRad-coordinate-system)**
 
