@@ -10,19 +10,15 @@
 
 **[Visualization](Visualization)**
 
-<a name="addInfo" />
+<a name="how2cite" />
 
-## Additional information
+## How to cite matRad
 
-**[Scientific publications covering matRad](matRad-publications)**
-
-**[matRad coordinate system](The-matRad-coordinate-system)**
-
-**[The CORT dataset](The-CORT-dataset)**
+**[matRad publications](matRad-publications)**
 
 <a name="variables" />
 
-## [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]'s most important Matlab variables
+##[[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]'s most important Matlab variables
 
 **[pln-struct](The-pln\-struct)**
 Treatment plan information 
@@ -47,3 +43,11 @@ Resulting dose distribution, RBE cube etc..
 ## Running matRad in GNU Octave
 
 **[How to set up matRad with Octave](matRadOctave)**
+
+<a name="addInfo" />
+
+## Additional information
+
+**[matRad coordinate system](The-matRad-coordinate-system)**
+
+**[The CORT dataset](The-CORT-dataset)**
