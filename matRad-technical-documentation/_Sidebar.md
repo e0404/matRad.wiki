@@ -1,4 +1,4 @@
-﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)
+[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)
 
 - [About matRad](about-matRad)
 - [Setting up matRad](Setting-up-matRad)
@@ -18,6 +18,7 @@
 		- [Steering information (stf-struct)](The-stf-struct)
 		- [Dose influence data (dij-struct)](The-dij\-struct)
 		- [Resulting dose distribution(ResultGUI-struct)](The-result\-struct)
+	- [**matRad & GNU Octave:**](matRad-technical-documentation#octave)
 
 **Useful resources**  
 
