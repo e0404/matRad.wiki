@@ -2,6 +2,8 @@
 
 [[/images/matRad_steps.png | height = 350px]]
 
+Information about the individual modules is given in the following subsections:
+
 **[Set treatment plan parameters](Set-treatment-plan-parameters)**
 
 **[Dose influence matrix calculation](Dose-influence-matrix-calculation)**
