@@ -23,3 +23,7 @@ If you like video lectures and tutorials you can also have a look at the recordi
  [2]: Setting-up-matRad
  [3]: matRad-technical-documentation
  [4]: https://e0404.github.io/matRad/
+
+## Centers using matRad
+
+On [Google Maps](http://www.maps.google.com) we are maintaining a [list of matRad user groups](https://drive.google.com/open?id=1nG8_pE0RR5j1lp2iLLeBCeuwrO0&usp=sharing). Please let us know if we can include your center, or if you have discontinued the usage of matRad so we can remove you from the list.
