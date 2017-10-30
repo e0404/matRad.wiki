@@ -1,4 +1,4 @@
-We develop matRad using mainly Windows systems and Matlab version 2014b and later.
+We develop matRad using mainly Windows and Mac systems and Matlab version 2014b and later. If you run into a problem with these or any other version, please do let us know!
 
 There are no hard minimum requirements to do dose calculation and optimization with matRad. We do treatment planning tutorials also with systems with 2GB RAM but that means that the cases you are looking at are somewhat small (low spaial resolution, few beams, rather no particles). If you want to do treatment planning at realistic resolutions, we recommend 8GB RAM or more.
 
