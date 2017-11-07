@@ -1,4 +1,4 @@
-[[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]] features a very modular and sequential design which is reflected in the [matRad script](How-to-execute-matRad). The four main parts of the matRad workflow are
+[[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]] features a very modular and sequential design which is reflected in the [matRad script](How-to-execute-matRad). After [importing your own data](The-dicom-import) or [loading one of the provided cases](The-CORT-dataset) you can start working with matRad dose calculation and optimization modules. The four main parts of the matRad workflow are
 
 [[/images/matRad_steps.png | height = 350px]]
 
