@@ -1,6 +1,6 @@
 ## Disclaimer
 
-Even though DICOM data is supposed to be highly standardized it still features substantial variation. Consequently it is very difficult for us to eliminate all bugs in matRad's DICOM import. As of June 2015 we have a beta version included in matRad which has been thoroughly tested using data from our center(s). We would like to remind all users to take utmost care when running a matRad DICOM import and double check the imported ct data in the [ct-struct](The-ct\-struct) and structure sets in the [cst-cell array](The-cst-cell). If you do find any bugs, help us improve matRad's DICOM import and [drop us a line](https://github.com/e0404/matRad/issues).
+Even though DICOM data is supposed to be highly standardized it still features substantial variation. Consequently it is very difficult for us to eliminate all bugs in matRad's DICOM import. As of June 2015 we have a beta version included in matRad which has been thoroughly tested using data from our center(s). We would like to remind all users to take utmost care when running a matRad DICOM import and double check the imported ct data in the [ct-struct](The-ct\-struct) and the imported structure sets in the [cst-cell array](The-cst-cell). If you do find any bugs, help us improve matRad's DICOM import and [drop us a line](https://github.com/e0404/matRad/issues).
 
 ## Importing patient data
 
