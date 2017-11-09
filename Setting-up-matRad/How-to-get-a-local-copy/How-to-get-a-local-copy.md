@@ -6,14 +6,14 @@ To get a local copy of [matRad](https://github.com/e0404/matRad) you have two op
 2. [Clone the Repository](#getCopy2)
 
 <a name="getCopy1" />
-**Dowloading the matRad.zip folder**
+## Dowloading the matRad.zip folder
 
 To get a copy of matRad you can either download the *.zip folder from the [matRad repository on Github](https://github.com/e0404/matRad) or use [this link](https://github.com/e0404/matRad/archive/master.zip).
 
 Once you downloaded the matRad.zip folder you can unzip the files to your desired location and [execute matRad](https://github.com/e0404/matRad/wiki/How-to-execute-matRad).
 
 <a name="getCopy2" />
-**Cloning the matRad Repository**
+## Cloning the matRad Repository
 
 For more sophisticated code development and collaboration with the matRad development team, we recommend using the git workflow. If you have never worked with a git repository, you might want to have a look at the [github guides](https://guides.github.com/) first.
 
