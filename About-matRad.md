@@ -35,7 +35,7 @@ Please send us an <a href="mailto:matrad@dkfz.de?Subject=matRad newsletter" targ
 <h2>
 <a id="contact" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>Contact</h2>
 
-<p>If you have any questions or wish to contribute to the development of matRad you can either write an email to <a href="mailto:matrad@dkfz.de">matrad@dkfz.de</a>, use the GitHub functionalities to file a new issue, or directly fork the matRad repository and send pull requests with your own custom developments. What are you waiting for?</p>
+<p>If you have any questions or wish to contribute to the development of matRad, you can either write an email to <a href="mailto:matrad@dkfz.de">matrad@dkfz.de</a>, use the GitHub functionalities to file a new issue, or directly fork the matRad repository and send pull requests with your own custom developments. What are you waiting for?</p>
 
 <h2>
 <a id="development-team" class="anchor" href="#development-team" aria-hidden="true"><span class="octicon octicon-link"></span></a>Development team</h2>
