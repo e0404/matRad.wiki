@@ -13,7 +13,7 @@ Even though DICOM data is supposed to be highly standardized it still features s
 
 ## Preparing the patient data for import
 
-As of now, all *.dcm files need to be located in the same folder (no subfolders) for the import to work. That includes all ct-images and the structure files. It is possible to have DICOM data for multiple patients in this folder, as you are able to specify a patient, ct-series and structure set later during the import.
+As of now, all *.dcm files need to be located in the same folder (no subfolders) for the import to work. That includes all ct-images and the structure file(s). If you want to include dose cubes in your import, the treatment plan files and dose files need to be located in the same folder. It is possible to have DICOM data for multiple patients in this folder, as you are able to specify a patient, ct-series, structure set and treatment plan later during the import.
 
 <a name="step2" />
 
