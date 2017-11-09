@@ -19,7 +19,7 @@ As of now, all *.dcm files need to be located in the same folder (no subfolders)
 
 ## Starting the import GUI
 
-To start the import you first need to add the folder _dicomImport_ to your path. You can do so by: _right-click_ &#8594; _Add to Path_.  
+To start the import, you first need to add the matRad folder _dicomImport_ to your path. You can do so either by _right-click_ &#8594; _Add to Path_ or by typing _addpath(genpath('dicomImport'))_ in your Command Window. _genpath_ adds all subfolders (in this case the HLUT library) to your path.  
 Now you have access to the matRad-functions designated for the dicom import. To start the GUI you can simply type _matRad_importDicomGUI_ in your Command Window.
 
 You should see something like this:  
