@@ -10,7 +10,7 @@ Please send us an <a href="mailto:matrad@dkfz.de?Subject=matRad newsletter" targ
  About matRad             	  | Quick Setup           	   | Technical Documentation	      
 :-------------------------------:|:-------------------------------:|:-------------------------------:
  [ [[/images/aboutIconThick2(klein).png]] ][1] | [ [[/images/setupIcon(klein).png]] ][2] | [ [[/images/technicalDocumentationIcon(klein).png]] ][3]  
-[About matRad](about-matRad)  | [[Quick Setup|Setting-up-matRad]] | [[Technical Documentation|matRad-technical-documentation]] 
+[About matRad](about-matRad)  | [Quick Setup](Setting-up-matRad) | [Technical Documentation](matRad-technical-documentation) 
  Introducing matRad - what it does | A how-to guide to successfully run matRad | Technical documentation on matRad and its functions  
 
 ## matRad webinar
