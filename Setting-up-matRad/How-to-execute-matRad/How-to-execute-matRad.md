@@ -142,25 +142,25 @@ For photon therapy the multileaf collimator sequencing can be further refined by
 <a name="resultVis" />
 **8. Visualization of the resulting treatment plan**
 
-Now you can visualize the resulting treatment plan using the GUI:
+Now you can visualize the resulting treatment plan using the GUI.
 
 [[/images/doseVisGUIScreenshot.png]]
 
-In the GUI you can see the resulting dose distribution for the calculated treatment plan. You can choose which plane and slice should be displayed. You can also display a dose profile plot by changing the plot type from _intensity_ to _profile_.  
-If you have chosen a biological optimization, then you have several parameters you can choose to be displayed (e.g. RBE-weighted dose, biological effect, &#945; or &#946; values). 
+In the GUI you can see the resulting dose distribution for the calculated treatment plan. You can choose which plane and slice should be displayed. You can also display a dose profile plot by changing _Type of plot_ from _intensity_ to _profile_.  
+If you have chosen a biological optimization, then you have several parameters to be displayed (e.g. RBE-weighted dose, biological effect, &#945; or &#946; values). 
 
 [[/images/GUI-Guide_optimizedGUIScreenshot.png | width = 650px]]
 
 <a name="DVH" />
 **9. Show DVH and quality indicators**
 
-In this section the Dose-Volume-Histograms are calculated and visualized.
+In this section the dose-volume histograms (DVH) are calculated and visualized.
 
 [[/images/DVHScreenshot.png]]
 
 [[/images/DVHVisScreenshot.png | width = 650px]]
 
-The  diagram shows the DVH and in the table you will see the mean, maximum and minimum dose for every VOI. Additionally the dose and dose-volume coefficient for several confidence levels are displayed. 
+The  diagram shows the DVH and in the table you see the mean, maximum and minimum dose for every VOI. Additionally, the dose and dose-volume coefficient for several confidence levels are displayed. 
 
 
 
@@ -168,4 +168,4 @@ The  diagram shows the DVH and in the table you will see the mean, maximum and m
 
 ## Step 4: Import additional patient data
 
-matRad supports the import of patient data stored in the DICOM format. A set of functions designed for this purpose can be found in the subfolder '_dicomImport_'. For more information about the usage of the import functions please check out [this wiki page](The-dicom-import).
+matRad supports the import of patient data stored in the DICOM format. A set of functions designed for this purpose can be found in the subfolder '_dicomImport_'. For more information about the usage of the import functions please check out the [dicom import wiki page](The-dicom-import).
