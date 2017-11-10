@@ -20,16 +20,16 @@ The main script to run matRad is called "matRad.m". It can be executed section b
 <a name="step2" />
 
 ## Step 2: Set patient-specific parameters
-In the first section, the patient specific parameters have to be set ([see image below](#parametersScreenshot)).:
+In the first section, the patient specific parameters have to be set ([see image below](#parametersScreenshot)):
 
-1. [Which patient (-data) should be loaded](#patientSelection)
+1. [Which patient (data) should be loaded](#patientSelection)
 2. [Which beam angles should be used](#angles)
 3. [Which radiation mode should be used](#radMode)
 
 <a name="patientSelection" />
 **Selecting a patient**
 
-Lines 24-28 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different volumes (min. dose, max. dose, penalties) are set within the patient data set [cst](The-cst-cell). If you wish, you can adjust these parameters before executing matRad.
+Lines 24-28 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different volumes (min. dose, max. dose, penalties) are set within the patient data set [cst-cell](The-cst-cell). If you wish, you can adjust these parameters before executing matRad.
 
 <a name="angles" />
 **Selecting beam angles**
@@ -89,23 +89,23 @@ In the GUI you can view the patient CT, change the plan parameters and adjust th
 
 [[/images/GUI-Guide_loadedGUIScreenshot.png | width = 650px]] 
  
-The usage of the GUI is explained in more detail in the [matRadGUI tutorial](How-to-execute-matRadGUI). Here we will focus on the "manual" execution of the matRad script. To "manually" change the optimization parameters, you can adjust the _cst_-cell (see [cst-cell documentation](https://github.com/e0404/matRad/wiki/The-cst-cell) for more information).
+The usage of the GUI is explained in more detail in the [matRadGUI tutorial](How-to-execute-matRadGUI). Here we will focus on the "manual" execution of the matRad script. To "manually" change the optimization parameters, you can adjust the _cst_-cell (see [cst-cell documentation](The-cst-cell) for more information).
 
 <a name="STF" />
 **3. Generate steering file**
 
-In this section the steering file [_stf_](The-stf-struct) is created and the matRad steering information is stored as a struct.
+In this section the steering file _stf_ is created and the matRad steering information is stored as a struct (see [stf-struct](The-stf-struct) for more information).
 
 [[/images/STFScreenshot.png]]
 
-The Command Window should show the progress:
+The Command Window should show the progress.
 
 [[/images/calcSTFScreenshot.png]]
 
 <a name="doseCalc" />
-**4. dose calculation**
+**4. Dose calculation**
 
-In this section the dose influence matrix ([_dij-struct_](https://github.com/e0404/matRad/wiki/The-dij-struct)) for the defined beam angles is calculated.
+In this section the dose influence matrix _dij_ for the defined beam angles is calculated (see [dij-struct](The-dij-struct) for more information).
 
 [[/images/doseCalcScreenshot.png]]
 
@@ -125,22 +125,22 @@ During this process, the current objective function value is displayed:
 [[/images/invPlanningProgScreenshot.png]]
 
 <a name="sequencing" />
-**6. sequencing**
+**6. Sequencing**
 
-For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The fourth input of _matRad_engelLeafSequencing(resultGUI,stf,dij,**7**)_ is the number of stratification levels. You can adjust this number to use the number of levels you want.
+For photon IMRT the application of a multileaf collimator is necessary. By sequencing, the applicable dose distribution can be simulated. The fourth input of _matRad_engelLeafSequencing(resultGUI,stf,dij,**7**)_ is the number of stratification levels. You can adjust this number to use the number of levels you want.
 
 [[/images/sequencingScreenshot.png]]
 
 When the sequencing is finished, the [result-struct](https://github.com/e0404/matRad/wiki/The-result-struct) is updated.
 
 <a name="DAO" />
-**7. direct aperture optimization**
+**7. Direct aperture optimization**
 
-For photon therapy the multileaf collimator sequencing can be further refined by using an experimental gradient-based direct aperture optimization algorithm, where leaf settings and aperture intensities are optimized simultaneously. Further information inclduing references about the direct aperture optimization algorithm can be found directly in the source code or in the [technical documentation about the fluence optimization](https://github.com/e0404/matRad/wiki/Fluence-optimization).
+For photon therapy the multileaf collimator sequencing can be further refined by using an experimental gradient-based direct aperture optimization algorithm, where leaf settings and aperture intensities are optimized simultaneously. Further information including references about the direct aperture optimization algorithm can be found directly in the source code or in the technical documentation about the [fluence optimization](Fluence-optimization).
 [[/images/daoScreenshot.png]]
 
 <a name="resultVis" />
-**8. visualization of the resulting treatment plan**
+**8. Visualization of the resulting treatment plan**
 
 Now you can visualize the resulting treatment plan using the GUI:
 
