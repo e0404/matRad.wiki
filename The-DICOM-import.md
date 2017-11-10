@@ -13,14 +13,14 @@ Even though DICOM data is supposed to be highly standardized it still features s
 
 ## Preparing the patient data for import
 
-As of now, all *.dcm files need to be located in the same folder (no subfolders) for the import to work. That includes all ct-images and the structure file(s). If you wish to include a treatment plan and resulting dose cubes in your import, the treatment plan files and dose series files need to be located in the same folder. It is possible to have DICOM data for multiple patients in this folder, as you are able to specify a patient, ct-series, structure set and treatment plan later during the import.
+As of now, all *.dcm files need to be located in the same folder (no subfolders) for the import to work. That includes all ct-images and the structure file(s). If you wish to include a treatment plan and resulting dose cubes in your import, the treatment plan files and dose series files need to be located in the same folder. It is possible to have DICOM data for multiple patients in this folder, as you are able to specify a patient, ct-series, structure set and treatment plan later during the import. The dose series files enable you to directly import the corresponding dose distribution to your treatment plan.
 
 <a name="step2" />
 
 ## Starting the import GUI
 
 To start the import, you first need to add the matRad folder _dicomImport_ to your path. You can do so either by _right-click_ &#8594; _Add to Path_ or by typing _addpath(genpath('dicomImport'))_ in your Command Window. _genpath_ also adds HLUT library-subfolder to your path.  
-Now you have access to the matRad-functions designated for the dicom import. To start the GUI you can simply type _matRad_importDicomGUI_ in your Command Window. If you already work with matRad and have matRadGUI open, you can also  start the import GUI with the _Load DICOM_ button.
+Now you have access to the matRad-functions designated for the DICOM import. To start the GUI you can simply type _matRad_importDicomGUI_ in your Command Window. If you already work with matRad and have matRadGUI open, you can also  start the import GUI with the _Load DICOM_ button.
 
 You should see something like this:  
 [[/images/dicomImport/dicomImportGUI_empty.png]]
@@ -33,16 +33,15 @@ Now you can choose your patient directory. Simply click the _Browse_ button and 
 The result will look something like this:  
 [[/images/dicomImport/dicomImportGUI_withPatients.png]]
 
-Now you can choose your patient, image series, structure set and RT plan. In the bottom left corner you can see the resolution of the chosen image series. You can adjust these values to interpolate a cube with a new resolution. Downsampling the CT makes sense in order to restrict matRad's memory usage. If your image series contains non-equally spaced slices, you have to specify a resolution. Another option is to use the resolution of the dose grid by activating the check box _Use RT Dose grid_ after choosing a dose series. 
-Now you can click on _Import_.  
-You will see a waitbar pop-up:  
-[[/images/dicomImport/dicomImportGUI_waitbar.png]]
+Now you can choose your patient, image series, structure set, RT plan and dose series. If there are serveral dose cubes referring to the same plan, you can decide to import just one, several or all dose cubes.
+In the bottom left corner you can see the resolution of the chosen image series. You can adjust these values to interpolate a cube with a new resolution. Downsampling the CT makes sense in order to restrict matRad's memory usage. If your image series contains non-equally spaced slices, you have to specify a resolution. Another option is to use the resolution of the dose grid by activating the check box _Use RT Dose grid_ after choosing a dose series. 
+Now you can click on _Import_ and will see a waitbar pop-up.
 
 Your command window will show you the following output:  
 [[/images/dicomImport/dicomImportGUI_Output1.png]]  
 [[/images/dicomImport/dicomImportGUI_Output2.png]]
 
-If you import the steering information from a treatment plan, you have to specify the base data of your machine. You will see a pop-up window in which you con choose the correct base data for the beam quality you use (photons/protons/carbon).
+If you import steering information from a proton or carbon treatment plan, you have to specify the base data of your machine as this information is not saved in the DICOM files. Therefore, you will see a pop-up window in which you can choose the correct base data for the beam quality you use. If you import steering information from a photon treatment plan, the generic photon base data will be selected automatically.
 
 After the import has finished, a 'Save as'-dialogue will open to save the imported data in a *.mat file.  
 [[/images/dicomImport/dicomImportGUI_savePatient.png]]
