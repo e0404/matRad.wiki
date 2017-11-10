@@ -8,6 +8,7 @@
 If you prefer to only use the GUI to execute matRad, check out the [matRadGUI tutorial](How-to-execute-matRadGUI).
 
 <a name="step1" />
+
 ## Step 1: Open matRad folder in MATLAB
 
 To use matRad you need to open the matRad folder in MATLAB.
@@ -17,6 +18,7 @@ Inside the matRad folder there are several MATLAB-functions used to run matRad, 
 The main script to run matRad is called "matRad.m". It can be executed section by section.
 
 <a name="step2" />
+
 ## Step 2: Set patient-specific parameters
 In the first section the patient specific parameters have to be set ([see image below](#parametersScreenshot)).:
 
@@ -52,6 +54,7 @@ _Screenshot of the parameters section_
 [[/images/parametersScreenshot.png]]
 
 <a name="step3" />
+
 ## Step 3: Execute inverse planning
 The matRad.m script can now be executed step by step:
 
@@ -162,6 +165,7 @@ The  diagram shows the DVH and in the table you will see the mean, maximum and m
 
 
 <a name="step4" />
+
 ## Step 4: Import additional patient data
 
 matRad supports the import of patient data stored in the DICOM format. A set of functions designed for this purpose can be found in the subfolder '_dicomImport_'. For more information about the usage of the import functions please check out [this wiki page](The-dicom-import).
