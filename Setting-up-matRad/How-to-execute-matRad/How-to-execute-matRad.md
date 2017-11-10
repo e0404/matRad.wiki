@@ -1,4 +1,4 @@
-﻿To execute the matRad script using MATLAB you need to:
+To execute the matRad script using MATLAB you need to:
 
 1. [Open matRad folder in MATLAB](#step1)
 2. [Set patient-specific parameters](#step2)
@@ -12,15 +12,15 @@ If you prefer to only use the GUI to execute matRad, check out the [matRadGUI tu
 ## Step 1: Open matRad folder in MATLAB
 
 To use matRad you need to open the matRad folder in MATLAB.
-Open MATLAB and navigate to the location of the files, if you have cloned the repository it is most likely located in your local Github folder (e.g._"C:\Users\username\Documents\GitHub\matRad"_).
+Open MATLAB and navigate to the location of the files; if you have cloned the repository, it is most likely located in your local Github folder (e.g._'C:\Users\username\Documents\GitHub\matRad'_).
 
-Inside the matRad folder there are several MATLAB-functions used to run matRad, named "matRad_*.m, and *.mat files containing base data and exemplary patient data sets.
+Inside the matRad folder there are several MATLAB functions used to run matRad, named "matRad_*.m, and *.mat files containing base data and exemplary patient data sets.
 The main script to run matRad is called "matRad.m". It can be executed section by section.
 
 <a name="step2" />
 
 ## Step 2: Set patient-specific parameters
-In the first section the patient specific parameters have to be set ([see image below](#parametersScreenshot)).:
+In the first section, the patient specific parameters have to be set ([see image below](#parametersScreenshot)).:
 
 1. [Which patient (-data) should be loaded](#patientSelection)
 2. [Which beam angles should be used](#angles)
@@ -29,28 +29,28 @@ In the first section the patient specific parameters have to be set ([see image 
 <a name="patientSelection" />
 **Selecting a patient**
 
-The lines 24-28 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different Volumes (min. dose, max. dose, penalties) are set within the patient data set (cst). If you wish you can adjust these parameters before executing matRad.
+Lines 24-28 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different volumes (min. dose, max. dose, penalties) are set within the patient data set [cst](The-cst-cell). If you wish, you can adjust these parameters before executing matRad.
 
 <a name="angles" />
 **Selecting beam angles**
 
-The lines 32-33 in the [screenshot](#parametersScreenshot) are used to set the gantry and couch angles. Here you can set any angles from 0-359°. Make sure, that you always create pairs of gantry and couch angles, otherwise you won't be able to execute the inverse planning!
+Lines 32-33 in the [screenshot](#parametersScreenshot) are used to set the gantry and couch angles. Here you can set any angles from 0-359°. Make sure that you always create pairs of gantry and couch angles; otherwise, you won't be able to execute the inverse planning!
 
 <a name="radMode" />
 **Selecting radiation mode**
 
 The Radiation mode can be set in line 38 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. 
 
-If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 31). When using carbon you can also choose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.bioOptimization_ in line 39.
+If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 31). When using carbon, you can also choose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.bioOptimization_ in line 39.
 
-In case you choose photons it is possible to run an additional MLC sequencing by setting _pln.runSequencing_ and direct aperture optimization is accessible through _pln.runDAO_. 
+In case you choose photons, it is possible to run an additional MLC sequencing by setting _pln.runSequencing_ and direct aperture optimization is accessible through _pln.runDAO_. 
 
 The desired number of fractions can be set in line 41 in the [screenshot](#parametersScreenshot).
 
 The other parameters set in this section are generated automatically and should not be changed.
 
 <a name="parametersScreenshot" />
-_Screenshot of the parameters section_
+Screenshot of the parameters section:
 [[/images/parametersScreenshot.png]]
 
 <a name="step3" />
@@ -58,30 +58,30 @@ _Screenshot of the parameters section_
 ## Step 3: Execute inverse planning
 The matRad.m script can now be executed step by step:
 
-1. [load settings](#Settings)
-2. [initial visualization](#initVis)
-3. [generate steering file](#STF)
-4. [dose calculation](#doseCalc)
-5. [inverse planning for IMRT](#invPlanning)
-6. [sequencing](#sequencing)
-7. [direct aperture optimization](#DAO)
-8. [visualization of the resulting treatment plan](#resultVis)
-9. [cShow DVH and quality indicators](#DVH)
+1. [Load settings](#Settings)
+2. [Initial visualization](#initVis)
+3. [Generate steering file](#STF)
+4. [Dose calculation](#doseCalc)
+5. [Inverse planning for IMRT](#invPlanning)
+6. [Sequencing](#sequencing)
+7. [Direct aperture optimization](#DAO)
+8. [Visualization of the resulting treatment plan](#resultVis)
+9. [Show DVH and quality indicators](#DVH)
 
 
-To evaluate a single section you have to "activate" it (left mouse-click inside section) and then use "ctrl + enter" or use right mouse-click -> Evaluate Current Section.
+To evaluate a single section, you have to "activate" it (_Left-click_ inside section) and then use "ctrl + enter" or use _Right-click_ &#8594; _Evaluate Current Section_.
 
 <a name="Settings" />
-**1. load settings**
+**1. Load settings**
 
-Now you can execute the first section. You should see the variables _cst, ct_ and _pln_ in your Worspace.
+Now you can execute the first section. You should see the variables _cst, ct_ and _pln_ in your Workspace.
 
 [[/images/parametersLoadedScreenshot.png | width = 300px]]
 
 <a name="initVis" />
-**2. initial visualization**
+**2. Initial visualization**
 
-After the patient data is loaded you can execute the second Section to open the GUI:
+After the patient data is loaded, you can execute the second section to open the GUI:
 
 [[/images/executeGUIScreenshot.png]]
 
@@ -89,16 +89,16 @@ In the GUI you can view the patient CT, change the plan parameters and adjust th
 
 [[/images/GUI-Guide_loadedGUIScreenshot.png | width = 650px]] 
  
-The usage of the GUI is explained to more detail in the [matRadGUI tutorial](How to execute matRadGUI). Here we will focus on the "manual" execution of the matRad script. To "manually" change the optimization parameters you can adjust the _cst_-cell (see [cst-cell documentation](https://github.com/e0404/matRad/wiki/The-cst-cell) for more information).
+The usage of the GUI is explained in more detail in the [matRadGUI tutorial](How-to-execute-matRadGUI). Here we will focus on the "manual" execution of the matRad script. To "manually" change the optimization parameters, you can adjust the _cst_-cell (see [cst-cell documentation](https://github.com/e0404/matRad/wiki/The-cst-cell) for more information).
 
 <a name="STF" />
-**3. generate steering file**
+**3. Generate steering file**
 
-In this section the steering file (stf) is created and the matRad steering information is stored as a struct.
+In this section the steering file [_stf_](The-stf-struct) is created and the matRad steering information is stored as a struct.
 
 [[/images/STFScreenshot.png]]
 
-The Command Window should show you the progress
+The Command Window should show the progress:
 
 [[/images/calcSTFScreenshot.png]]
 
