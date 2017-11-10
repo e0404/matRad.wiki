@@ -46,8 +46,8 @@ If you import steering information from a proton or carbon treatment plan, you h
 After the import has finished, a 'Save as'-dialogue will open to save the imported data in a *.mat file.  
 [[/images/dicomImport/dicomImportGUI_savePatient.png]]
 
-Objectives and constraints are not imported from the DICOM files but default values will be assigned to them. If any structure is marked as _'tv'_, _'target'_, _'gtv'_, _'ctv'_, _'ptv'_, _'boost'_ or _'tumor', its _VOI type_ will be set to _'TARGET'_, its priority to 1, its objective to _square deviation_ with a _penalty_ of 800 and a _dose_ of 30 Gy. All other structures will be set to organs at risk (_OAR_) with a priority of 2. 
-The default values for biological planning are set to alphaX = 0.1 and _betaX_ = 0.05 for all structres.
+Objectives and constraints are not imported from the DICOM files but default values will be assigned to them. If any structure is marked as _'tv'_, _'target'_, _'gtv'_, _'ctv'_, _'ptv'_, _'boost'_ or _'tumor'_, its VOI type will be set to _'TARGET'_, its priority to 1, its objective to _square deviation_ with a penalty of 800 and a dose of 30 Gy. All other structures will be set to organs at risk (_OAR_) with a priority of 2. 
+The default values for biological planning are set to _alphaX_ = 0.1 and _betaX_ = 0.05 for all structures.
 After importing and saving the imported files, you should check and adapt all objectives and constraints for your application.
 
 Now you can use this patient data set just like the ones provided with matRad.
