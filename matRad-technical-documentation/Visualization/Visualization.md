@@ -1,3 +1,3 @@
-At any point, it is possible to start the graphical user interface by entering "matRadGUI" in the command window. The GUI will automatically check your base workspace and recognizes your current planning step. Data will be displayed, according to the detected planning step. Please note that a dose cube will be displayed not until you have finished an optimization. 
+At any point, it is possible to start the graphical user interface by entering "matRadGUI" in the command window. The [GUI](The-matRad-GUI) will automatically check your base workspace and recognizes your current planning step. Data will be displayed, according to the detected planning step. Please note that a dose cube will be displayed not until you have finished an [optimization](Fluence-optimization). 
 
-It is possible to adjust the plot to your needs in the lower left area of the GUI. For instance it is possible to switch to an longitudinal profile plot of the central beam axis.
+It is possible to adjust the plot to your needs in the lower left area of the [GUI](The-matRad-GUI). For instance it is possible to switch to an longitudinal profile plot of the central beam axis.
