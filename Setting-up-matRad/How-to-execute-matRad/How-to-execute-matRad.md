@@ -27,17 +27,17 @@ In the first section, the patient specific parameters have to be set ([see image
 3. [Which radiation mode should be used](#radMode)
 
 <a name="patientSelection" />
-**Selecting a patient**
+**1. Selecting a patient**
 
 Lines 24-28 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different volumes (min. dose, max. dose, penalties) are set within the patient data set [cst-cell](The-cst-cell). If you wish, you can adjust these parameters before executing matRad.
 
 <a name="angles" />
-**Selecting beam angles**
+**2. Selecting beam angles**
 
 Lines 32-33 in the [screenshot](#parametersScreenshot) are used to set the gantry and couch angles. Here you can set any angles from 0-359°. Make sure that you always create pairs of gantry and couch angles; otherwise, you won't be able to execute the inverse planning!
 
 <a name="radMode" />
-**Selecting radiation mode**
+**3. Selecting radiation mode**
 
 The Radiation mode can be set in line 38 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. 
 
