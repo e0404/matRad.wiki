@@ -14,4 +14,9 @@ The overall fluence optimization process is coordinated by the matRad function [
 
 All optimization functionalities work equally for optimization processes based on physical dose as well as biological effect [Wilkens & Oelfke (2006)](http://iopscience.iop.org/0031-9155/51/12/009) and RBE-weighted dose dose according to [Krämer & Scholz (2006)](http://iopscience.iop.org/0031-9155/51/8/001). The biological effect and the RBE-weighted dose are calculated with &#945; and &#946; base data that has been calculated according to the local effect model IV. &#945; and &#946; tables are available as part of the base data set [carbon_Generic.mat](https://github.com/e0404/matRad/blob/master/carbon_Generic.mat) which is provided with the matRad release.
 
+## Direct aperture optimization
+
 For photons, matRad also features an experimental direct aperture optimization that largely follows the implementation described in [Wild et al. (2015)](http://scitation.aip.org/content/aapm/journal/medphys/42/5/10.1118/1.4914863) which is based on [Bzdusek et al. (2009)](http://www.ncbi.nlm.nih.gov/pubmed/19610322) and (with some modification) [Unkelbach & Cassioli (2012)](http://iopscience.iop.org/article/10.1088/0031-9155/58/2/301/meta;jsessionid=B918D167B0BD2950E5A559F03F6CC517.c2.iopscience.cld.iop.org).
+
+## Volumetric arc therapy
+
