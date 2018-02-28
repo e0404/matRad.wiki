@@ -52,12 +52,31 @@ Use the display options on the right hand side of the GUI to exploit the optimiz
 12. Now turn on **Run Sequencing** with 5 stratification levels in the Plan Parameters sections and **Optimize ** again. 
 
 
-[[/images/PracticalTreatmentPlanning_12.png | width=750px]]
+[[/images/PracticalTreatmentPlanning_12.png | width=250px]]
 
 Next, determine the 
 *  D95% (Target) to the sequenced treatment plan
-*  Change the number of stratification levels 9.
+*  Change the number of stratification levels to 9.
 *  What happens to the (D95%)?
 	
 When hitting the camera icon on the upper left corner of the GUI you can save a screenshot of the current visualization.
+
+
+# Intensity modulated protontherapy (IMPT)
+
+1. Open matRad’s graphical user interface (GUI) by executing 'matRadGUI' in the command prompt. In the upper right box click on the button ‘**Load *.mat**’ and select the TG119.mat file to load the TG119 phantom dataset into matRad.
+
+[[/images/PracticalTreatmentPlanning_01.png | width=750px]]
+
+2. Next, lets define the following treatment plan parameters:
+
+[[/images/PracticalTreatmentPlanning_13.png | width=750px]]
+
+Calculate the dose distribution for protons and then optimize it. Hit the **Calc influence Matrix** and then the **Optimize **button.
+
+[[/images/PracticalTreatmentPlanning_14.png | width=750px]]
+
+Compare the dose distribution to the photon treatment plan – what are the most striking differences?
+Compare the single beam proton treatment plan to the single beam photon treatment plan.
+
 
