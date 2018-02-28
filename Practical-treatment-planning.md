@@ -76,7 +76,19 @@ Calculate the dose distribution for protons and then optimize it. Hit the **Calc
 
 [[/images/PracticalTreatmentPlanning_14.png | width=750px]]
 
-Compare the dose distribution to the photon treatment plan – what are the most striking differences?
-Compare the single beam proton treatment plan to the single beam photon treatment plan.
+* Compare the dose distribution to the photon treatment plan – what are the most striking differences?
+* Compare the single beam proton treatment plan to the single beam photon treatment plan.
 
+# Treatment planning for real patient case
 
+Load a new patient by clicking on **Load *.mat** data and choose HEAD_AND_NECK.mat to load the head and neck patient case. Next, inspect the geometry of the patient by scrolling through the axial slices. With Open 3D-View you get a 3 dimensional illustration of the patient
+Make sure the radiation mode is set to **photons**. 
+You are free to choose the number of beams, the gantry and couch angles as well as penalties and dose objectives/constraints.
+The aim is to assess a treatment plan that fulfils the following criteria:
+*	D95% to PTV 56/63/70 at least 56/63/70 Gy   	
+*	Mean dose to parotid glands < 20 Gy  		
+*	Max dose to spinal cord < 50 Gy		
+*	No dose hot spots in normal tissue
+
+Next set the radiation mode to protons and try to comply with the criteria above.
+You are free to choose the number of beams, the gantry and couch angles, and penalty and dose objectives
