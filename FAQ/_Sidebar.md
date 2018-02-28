@@ -3,6 +3,7 @@
 - [About matRad](about-matRad)
 - [Setting up matRad](Setting-up-matRad)
 - [Technical Documentation](matRad-technical-documentation)
+- [Practical treatment planning](practical-treatment-planning)
 
 **Useful resources**  
 
