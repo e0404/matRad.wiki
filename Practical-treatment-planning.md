@@ -1,12 +1,63 @@
 # Intensity modulated radiation therapy (IMRT)
 
-Open matRad’s graphical user interface (GUI) by executing 'matRadGUI' in the command prompt. In the upper right box click on the button ‘**Load *.mat**’ and select the TG119.mat file to load the TG119 phantom dataset into matRad.
+1. Open matRad’s graphical user interface (GUI) by executing 'matRadGUI' in the command prompt. In the upper right box click on the button ‘**Load *.mat**’ and select the TG119.mat file to load the TG119 phantom dataset into matRad.
 
 [[/images/PracticalTreatmentPlanning_01.png | width=750px]]
 
-[[/images/PracticalTreatmentPlanning_01.png | width=750px]]
-[[/images/PracticalTreatmentPlanning_01.png | width=750px]]
-[[/images/PracticalTreatmentPlanning_01.png | width=750px]]
-[[/images/PracticalTreatmentPlanning_01.png | width=750px]]
-[[/images/PracticalTreatmentPlanning_01.png | width=750px]]
-[[/images/PracticalTreatmentPlanning_01.png | width=750px]]
+2. Next, lets define the following treatment plan parameters:
+
+[[/images/PracticalTreatmentPlanning_02.png | width=750px]]
+
+Now the plan denotes an IMRT photon treatment plan comprised of eigth photon beams impinging in 45 degree gantry angle steps. The corresponding couch angles are set to 0 degree. In addition, the bixel spacing is set to 5mm.
+
+3. Next, define the following objectives for optimization in the table below:
+
+[[/images/PracticalTreatmentPlanning_03.png | width=750px]]
+
+By this means, we are penalizing a dose greater than 20 Gy to the core structure and a dose greater than 30 Gy to the BODY structure. In contrast, we prescribed a dose of 50 Gy to the target structure and penalize it’s under- and over-dosage equally. Please note that we have additionally defined a maximum dose constraint of 25 Gy for the core structure.
+
+4. In the next step, calculate the dose influence matrix by clicking ‘**Calc influence Matrix**’. The dose deposition of each beamlet for unit intensity is now being calculated.
+
+[[/images/PracticalTreatmentPlanning_04.png | width=750px]]
+
+5. After a successful dose calculation, we now want to optimize the dose distribution with respect to the objectives and the constraint we have previously defined the table. There click the button ‘**Optimize**’.
+
+[[/images/PracticalTreatmentPlanning_05.png | width=750px]]
+
+6. After the optimization converges, the final dose distribution is displayed in the graphical user interface.
+Use the display options on the right hand side of the GUI to exploit the optimized dose distribution.
+
+[[/images/PracticalTreatmentPlanning_06.png | width=750px]]
+
+7. Hit the ‘**Save to GUI**’ button to store the current result in the GUI. This allows you to create new treatment plans without losing existing results. In this case, we are labeling the result '8_beams' and save it. 
+
+[[/images/PracticalTreatmentPlanning_07.png | width=750px]]
+
+8. By clicking on the ‘**Show DVH/Qi**’ button, the dose volume historgram is rendered along with quality indicators in a seperate figure window. Explore the trade-off between target coverage and OAR sparing by (i)changing penalty and dose values and (ii) performing a re-optimzation.
+
+[[/images/PracticalTreatmentPlanning_08.png | width=750px]]
+
+9. Now let's define a new treatment plan with a finer gantry angle spacing. Instead of a 45 degree spacing we are define a 39 degree spacing which results in 10 beams in total. Please also adapt the number of couch angles accordingly.
+
+[[/images/PracticalTreatmentPlanning_09.png | width=750px]]
+
+10. As we have changed the treatment plan geometry we have to calculate a new dose influence matrix and have to optimize the dose distribution again. Thus click ‘**Calc influence Matrix**’ and then ‘**Optimize**’ (steps 4 and 5). Finally, visualize again the DVH and compare it to the previous DVH. The dose fall-off should now be steeper in the target compared to the 8 beam treatment plan. Now save again the current dose distrubution as '10_beam_unsqeuenced' by clicking on the **Save to GUI** button. Next, assess the D95% (Target) of the current treatment plan.
+
+[[/images/PracticalTreatmentPlanning_10.png | width=750px]]
+
+11. In the drop-down menu **Display option** you can now switch back to the dose distribution of the 8 beam treatment plan and compare it to the 10 beam treatment plan.
+
+[[/images/PracticalTreatmentPlanning_11.png | width=750px]]
+
+12. Now turn on **Run Sequencing** with 5 stratification levels in the Plan Parameters sections and **Optimize ** again. 
+
+
+[[/images/PracticalTreatmentPlanning_12.png | width=750px]]
+
+Next, determine the 
+*  D95% (Target) to the sequenced treatment plan
+*  Change the number of stratification levels 9.
+*  What happens to the (D95%)?
+	
+When hitting the camera icon on the upper left corner of the GUI you can save a screenshot of the current visualization.
+
