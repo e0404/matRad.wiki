@@ -1,6 +1,6 @@
 # Intensity modulated radiation therapy (IMRT)
 
-1. Open matRad’s graphical user interface (GUI) by executing 'matRadGUI' in the command prompt. In the upper right box click on the button ‘**Load *.mat**’ and select the TG119.mat file to load the TG119 phantom dataset into matRad.
+1. Open matRad’s graphical user interface (GUI) by executing 'matRadGUI' in the command prompt. In the upper left box click on the button ‘**Load  .mat**’ and select the TG119.mat file to load the TG119 phantom dataset into matRad.
 
 [[/images/PracticalTreatmentPlanning_01.png | width=750px]]
 
@@ -8,7 +8,7 @@
 
 [[/images/PracticalTreatmentPlanning_02.png | width=750px]]
 
-Now the plan denotes an IMRT photon treatment plan comprised of eigth photon beams impinging in 45 degree gantry angle steps. The corresponding couch angles are set to 0 degree. In addition, the bixel spacing is set to 5mm.
+Now the plan denotes an IMRT photon treatment plan comprised of five photon beams impinging in 75 degree gantry angle steps. The corresponding couch angles are set to 0 degree. In addition, the bixel spacing is set to 5mm.
 
 3. Next, define the following objectives for optimization in the table below:
 
@@ -29,7 +29,7 @@ Use the display options on the right hand side of the GUI to exploit the optimiz
 
 [[/images/PracticalTreatmentPlanning_06.png | width=750px]]
 
-7. Hit the ‘**Save to GUI**’ button to store the current result in the GUI. This allows you to create new treatment plans without losing existing results. In this case, we are labeling the result '8_beams' and save it. 
+7. Hit the ‘**Save to GUI**’ button to store the current result in the GUI. This allows you to create new treatment plans without losing existing results. In this case, we are labeling the result '5_beams' and save it. 
 
 [[/images/PracticalTreatmentPlanning_07.png | width=750px]]
 
@@ -37,19 +37,19 @@ Use the display options on the right hand side of the GUI to exploit the optimiz
 
 [[/images/PracticalTreatmentPlanning_08.png | width=750px]]
 
-9. Now let's define a new treatment plan with a finer gantry angle spacing. Instead of a 45 degree spacing we are define a 39 degree spacing which results in 10 beams in total. Please also adapt the number of couch angles accordingly.
+9. Now let's define a new treatment plan with a finer gantry angle spacing. Instead of a 75 degree spacing we define a 55 degree spacing which results in 7 beams in total. Please also adapt the number of couch angles accordingly.
 
 [[/images/PracticalTreatmentPlanning_09.png | width=750px]]
 
-10. As we have changed the treatment plan geometry we have to calculate a new dose influence matrix and have to optimize the dose distribution again. Thus click ‘**Calc influence Matrix**’ and then ‘**Optimize**’ (steps 4 and 5). Finally, visualize again the DVH and compare it to the previous DVH. The dose fall-off should now be steeper in the target compared to the 8 beam treatment plan. Now save again the current dose distrubution as '10_beam_unsqeuenced' by clicking on the **Save to GUI** button. Next, assess the D95% (Target) of the current treatment plan.
+10. As we have changed the treatment plan geometry we have to calculate a new dose influence matrix and have to optimize the dose distribution again. Thus click ‘**Calc influence Matrix**’ and then ‘**Optimize**’ (steps 4 and 5). Finally, visualize again the DVH and compare it to the previous DVH. The dose fall-off should now be steeper in the target compared to the 8 beam treatment plan. Now save again the current dose distrubution as '7_beams_unseqeuenced' by clicking on the **Save to GUI** button. Next, assess the D95% (Target) of the current treatment plan.
 
 [[/images/PracticalTreatmentPlanning_10.png | width=750px]]
 
-11. In the drop-down menu **Display option** you can now switch back to the dose distribution of the 8 beam treatment plan and compare it to the 10 beam treatment plan.
+11. In the drop-down menu **Display option** you can now switch back to the dose distribution of the 5 beam treatment plan and compare it to the 7 beam treatment plan.
 
 [[/images/PracticalTreatmentPlanning_11.png | width=750px]]
 
-12. Now turn on **Run Sequencing** with 5 stratification levels in the Plan Parameters sections and **Optimize ** again. 
+12. Now turn on **Run Sequencing** with 3 stratification levels in the Plan Parameters sections and **Optimize ** again. 
 
 
 [[/images/PracticalTreatmentPlanning_12.png | width=250px]]
