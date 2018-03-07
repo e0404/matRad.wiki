@@ -33,7 +33,7 @@ Use the display options on the right hand side of the GUI to exploit the optimiz
 
 [[/images/PracticalTreatmentPlanning_07.png | width=750px]]
 
-8. By clicking on the ‘**Show DVH/Qi**’ button, the dose volume historgram is rendered along with quality indicators in a seperate figure window. Explore the trade-off between target coverage and OAR sparing by (i)changing penalty and dose values and (ii) performing a re-optimzation.
+8. By clicking on the ‘**Show DVH/Qi**’ button, the dose volume historgram is rendered along with quality indicators in a seperate figure window. Since matRad is always optimizing the fraction-dose, you no have to check if the maximum dose constraint to the core structure is Explore the trade-off between target coverage and OAR sparing by (i)changing penalty and dose values and (ii) performing a re-optimzation.
 
 [[/images/PracticalTreatmentPlanning_08.png | width=750px]]
 
