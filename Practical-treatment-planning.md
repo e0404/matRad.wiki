@@ -57,7 +57,7 @@ Use the display options on the right hand side of the GUI to exploit the optimiz
 Next, determine the 
 *  D95% (Target) to the sequenced treatment plan
 *  Change the number of stratification levels to 9.
-*  What happens to the (D95%)?
+*  What happens to the D95% (Target)?
 	
 When hitting the camera icon on the upper left corner of the GUI you can save a screenshot of the current visualization.
 
