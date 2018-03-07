@@ -92,4 +92,4 @@ Calculate the dose distribution for protons and then optimize it. Hit the **Calc
 
 * Compare the dose distribution to the photon treatment plan – what are the most striking differences?
 * Compare the single beam proton treatment plan to the single beam photon treatment plan.
-* Switch to carbon ions and select 'none' as type of optimisation.  Next, hit the **Calc influence Matrix** and then the  **Optimize** button. What are the differences compared to the proton treatment plan?
+* Switch to carbon ions and select 'none' as type of optimisation.  Next, hit the **Calc influence Matrix** and then the  **Optimize** button. What are the differences compared to the proton treatment plan, in particular when focusing on the core structure?
