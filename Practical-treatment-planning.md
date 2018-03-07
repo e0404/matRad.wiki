@@ -14,7 +14,7 @@ Now the plan denotes an IMRT photon treatment plan comprised of five photon beam
 
 [[/images/PracticalTreatmentPlanning_03.png | width=750px]]
 
-By this means, we are penalizing a dose greater than 20 Gy to the core structure and a dose greater than 30 Gy to the BODY structure. In contrast, we prescribed a dose of 50 Gy to the target structure and penalize it’s under- and over-dosage equally. Please note that we have additionally defined a maximum dose constraint of 25 Gy for the core structure.
+By this means, we are penalizing a dose greater than 20 Gy to the core structure and a dose greater than 30 Gy to the BODY structure. In contrast, we prescribed a dose of 50 Gy to the target structure and penalize it’s under- and over-dosage equally. Please note that we have additionally defined a maximum dose constraint of 25 Gy for the core structure. This means that no single voxel in the core structure is allowed to exceed a dose value of 25 Gy. 
 
 4. In the next step, calculate the dose influence matrix by clicking ‘**Calc influence Matrix**’. The dose deposition of each beamlet for unit intensity is now being calculated.
 
