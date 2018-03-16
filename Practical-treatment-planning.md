@@ -62,7 +62,7 @@ Next, determine the
 	
 When hitting the camera icon on the upper left corner of the GUI you can save a screenshot of the current visualization.
 
-# Treatment planning for real patient case (IMRT)
+# IMRT treatment planning for a more realistic patient case
 
 Load a new patient by clicking on **Load *.mat** data and choose HEAD_AND_NECK.mat to load the head and neck patient case. Next, inspect the geometry of the patient by scrolling through the axial slices. With Open 3D-View you get a 3 dimensional illustration of the patient
 Make sure the radiation mode is set to **photons**. 
