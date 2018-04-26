@@ -1,3 +1,7 @@
+### What is the absolute calibration of the photon dose calculation
+
+matRad's photon dose engine is calibrated such that a bixel intensity of all ones ,i.e., w = ones(stf.totalNumOfBixels,1), yields a dose of roughly 1Gy in 5cm depth for a 5cm by 5cm field at SSD = 9900mm. If you want to reproduce this, you can download a set of stf and pln structures that work with the TG119 phantom here.
+
 ### How can I use a custom HLUT table in matRad?
 
 matRad has the following procedure for reading HU lookup tables via [matRad_loadHLUT.m](https://github.com/e0404/matRad/blob/master/dicomImport/matRad_loadHLUT.m) during the dose calculation:
