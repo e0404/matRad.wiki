@@ -6,4 +6,4 @@
 
 **[DICOM import](The-dicom-import)**
 
-**[Minimum system requirements](min-sys-requirements)**
+**[Minimum system requirements](https://github.com/e0404/matRad/wiki/Minimum-System-Requirements)**
