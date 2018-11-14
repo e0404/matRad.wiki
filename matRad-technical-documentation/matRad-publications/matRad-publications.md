@@ -31,3 +31,14 @@ matRad has been used for the conduct of the following peer-reviewed journal publ
 [Liu, Xinmin, Charles Pelizzari, Andrew H. Belcher, Zachary Grelewicz, and Rodney D. Wiersma. "Use of proximal operator graph solver for radiation therapy inverse treatment planning." Medical physics 44, no. 4 (2017): 1246-1256.](https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12165)
 
 [Gu, Wenbo, Daniel O'Connor, Dan Nguyen, Victoria Y. Yu, Dan Ruan, Lei Dong, and Ke Sheng. "Integrated beam orientation and scanning‐spot optimization in intensity‐modulated proton therapy for brain and unilateral head and neck tumors." Medical physics (2018).](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.12788)
+
+[Van den Heuvel, Frank, et al. "Using stable distributions to characterize proton pencil beams." Medical physics 45.5 (2018): 2278-2288.
+](https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12876)
+
+[Christiansen, Eric, Emily Heath, and Tong Xu. "Continuous aperture dose calculation and optimization for volumetric modulated arc therapy." Physics in Medicine & Biology 63.21 (2018): 21NT01.](http://iopscience.iop.org/article/10.1088/1361-6560/aae65e/meta)
+
+[Wieser, Hans-Peter, et al. "Analytical probabilistic modeling of RBE-weighted dose for ion therapy." Physics in Medicine & Biology 62.23 (2017): 8959.](http://iopscience.iop.org/article/10.1088/1361-6560/aae65e/meta)
+
+[Fan, Jiawei, et al. "Automatic treatment planning based on three‐dimensional dose distribution predicted from deep learning technique." Medical physics (2018).](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.13271)
+
+[Ramos-Mendez, Jose Asuncion, et al. "Fast calculation of nanodosimetric quantities in treatment planning of proton and ion therapy." Physics in Medicine and Biology (2018).](http://iopscience.iop.org/article/10.1088/1361-6560/aaeeee/meta)
