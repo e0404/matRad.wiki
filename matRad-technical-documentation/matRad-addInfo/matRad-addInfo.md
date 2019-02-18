@@ -12,6 +12,15 @@
 
 ## matRad programming style ##
 
+### White space 
+
+Always use white spaces before and after the "=" sign upon assigning new values to variables, e.g.
+
+```
+thisIsA = validAssignment;
+```
+
+
 ### Variable names
 matRad variable names start with a lower case letter. Concatenated variable names indicate a new word by an upper case letter e.g.
 
