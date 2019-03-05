@@ -3,6 +3,9 @@ The main citation for matRad is [Development of the open-source dose calculation
 The first paper about matRad was submitted to the [2015 world congress on medical physics & biomedical engineering](http://wc2015.org/) by Eduardo Cisternas Jimenéz:
 [matRad – a multi-modality open source 3D treatment planning toolkit](https://github.com/e0404/matRad/wiki/documents/matRad_Full_Paper_Eduardo.pdf).
 
+In addition, a joint open-source paper about matRad focusing on educational purposes can be found in the following link:
+[matRad - An open-source treatment planning toolkit for educational purposes](http://mpijournal.org/pdf/2018-01/MPI-2018-01-p119.pdf).
+
 ## Citing matRad
 
 For references in scientific publications please use the following citation
@@ -36,8 +39,6 @@ matRad has been used for the conduct of the following peer-reviewed journal publ
 ](https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12876)
 
 [Christiansen, Eric, Emily Heath, and Tong Xu. "Continuous aperture dose calculation and optimization for volumetric modulated arc therapy." Physics in Medicine & Biology 63.21 (2018): 21NT01.](http://iopscience.iop.org/article/10.1088/1361-6560/aae65e/meta)
-
-[Wieser, Hans-Peter, et al. "Analytical probabilistic modeling of RBE-weighted dose for ion therapy." Physics in Medicine & Biology 62.23 (2017): 8959.](http://iopscience.iop.org/article/10.1088/1361-6560/aae65e/meta)
 
 [Fan, Jiawei, et al. "Automatic treatment planning based on three‐dimensional dose distribution predicted from deep learning technique." Medical physics (2018).](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.13271)
 
