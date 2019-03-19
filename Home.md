@@ -3,7 +3,7 @@
 
 This wiki is the main source of information for users working with, and developers contributing to matRad. If you do not already have a local copy of matRad or you want to know how to get started, have a look at the [Quick Setup](Setting-up-matRad). For detailed technical information about matRad and its functions please check out the [[Technical Documentation|matRad-technical-documentation]].
 
-Please send us an <a href="mailto:matrad@dkfz.de?Subject=matRad newsletter" target="_top">email</a> if you want to receive the matRad newsletter that informs about the latest developments on an irregular basis.
+Please send us an <a href="mailto:contact@matrad.org?Subject=matRad newsletter" target="_top">email</a> if you want to receive the matRad newsletter that informs about the latest developments on an irregular basis.
 
 ## Quick navigation
  
