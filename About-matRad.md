@@ -40,7 +40,7 @@ Please send us an <a href="mailto:matrad@dkfz.de?Subject=matRad newsletter" targ
 <h2>
 <a id="development-team" class="anchor" href="#development-team" aria-hidden="true"><span class="octicon octicon-link"></span></a>Development team</h2>
 
-<p>matRad development is driven by the research group <a href="http://www.dkfz.de/radopt">Optimization Algorithms</a> within the <a href="http://www.dkfz.de/en/medphys">Division of Medical Physics in Radiation Oncology</a> at the <a href="http://www.dkfz.de">German Cancer Research Center DKFZ</a> in <a href="https://goo.gl/maps/BBo2E">Heidelberg</a>. Contributors at the German Cancer Research Center and beyond include</p>
+<p>matRad development is driven by the research group <a href="http://www.dkfz.de/radopt">Radiotherapy Optimization</a> within the <a href="http://www.dkfz.de/en/medphys">Division of Medical Physics in Radiation Oncology</a> at the <a href="http://www.dkfz.de">German Cancer Research Center DKFZ</a> in <a href="https://goo.gl/maps/BBo2E">Heidelberg</a>. Contributors at the German Cancer Research Center and beyond include</p>
 
 <ul>
 <li>Mark Bangert (<a href="http://www.dkfz.de">DKFZ</a>)</li>
@@ -59,7 +59,7 @@ Please send us an <a href="mailto:matrad@dkfz.de?Subject=matRad newsletter" targ
 <h2>
 <a id="license-and-disclaimer" class="anchor" href="#license-and-disclaimer" aria-hidden="true"><span class="octicon octicon-link"></span></a>License and disclaimer</h2>
 
-<p>matRad is offered as a compilation with the Ipopt software package for large-scale nonlinear optimization. All the elements of the compilation of matRad and Ipopt are free software. You can redistribute and/or modify matRad’s source code provided as files with .m and .mat extension under the terms of the GNU GENERAL PUBLIC LICENSE Version 3 (GPL v3). You can also add to matRad the Ipopt functionality by using the precompiled mex files of the Ipopt optimizer in object code version which are licensed under the Eclipse Public License Version 1.0 (EPL v1.0), also made available for download via <a href="https://projects.coin-or.org/Ipopt">https://projects.coin-or.org/Ipopt</a>.</p>
+<p>matRad is offered as a compilation with the Ipopt software package for large-scale nonlinear optimization. All the elements of the compilation of matRad and Ipopt are free software. You can redistribute and/or modify matRad’s source code provided as files with .m and .mat extension under the terms of the GNU GENERAL PUBLIC LICENSE Version 3 (GPL v3). You can also add to matRad the Ipopt functionality by using the precompiled mex files of the Ipopt optimizer in object code version which are licensed under the Eclipse Public License Version 1.0 (EPL v1.0), also made available for download via <a href="https://github.com/coin-or/Ipopt">https://github.com/coin-or/Ipopt</a>.</p>
 
 <p>In addition, we provide a MATLAB standalone version of the compilation of matRad and Ipopt, where the files of matRad and Ipopt are licensed under GPL v3 and EPL v1.0 respectively. The MATLAB standalone version is meant to be used by students for learning and practicing scientific programming.</p>
 
