@@ -69,8 +69,8 @@ After the optimization the treatment plan can be visualized within the GUI. Usin
 
 | Type of plot  | Display option  | Plane  | Resulting image |
 |---|:-:|:-:|---|
-|**intensity**   |**Dose** | axial | ![](/images/doseVisAxialIntensity.png) |
-|   | | sagital | [[/images/doseVisSagitalIntensity.png|width=250px]] |
+|**intensity**   |**Dose** | axial | [[/images/doseVisAxialIntensity.png]] |
+|   | | sagital | [[/images/doseVisSagitalIntensity.png]] |
 |   | | coronal | [[/images/doseVisCoronalIntensity.png | width=250px]] |
 |   |**effect** | axial | [[/images/doseVisAxialEffect.png | width=250px]]  |
 |   | **RBEWeightedDose** | axial | [[/images/doseVisAxialRBExD.png | width=250px]] |
