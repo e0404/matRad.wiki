@@ -42,7 +42,7 @@ Explore the trade-off between target coverage and OAR sparing by (i)changing pen
 
 [[/images/PracticalTreatmentPlanning_09.png | width=750px]]
 
-10. As we have changed the treatment plan geometry we have to calculate a new dose influence matrix and have to optimize the dose distribution again. Thus click ‘**Calc influence Matrix**’ and then ‘**Optimize**’ (steps 4 and 5). Finally, visualize again the DVH and compare it to the previous DVH. The dose fall-off should now be steeper in the target compared to the 8 beam treatment plan. Now save again the current dose distrubution as '7_beams_unseqeuenced' by clicking on the **Save to GUI** button. Next, assess the D95% (Target) of the current treatment plan.
+10. As we have changed the treatment plan geometry we have to calculate a new dose influence matrix and have to optimize the dose distribution again. Thus click ‘**Calc influence Matrix**’ and then ‘**Optimize**’ (steps 4 and 5). Finally, visualize again the DVH and compare it to the previous DVH. The dose fall-off should now be steeper in the target compared to the 5 beam treatment plan. Now save again the current dose distrubution as '7_beams_unseqeuenced' by clicking on the **Save to GUI** button. Next, assess the D95% (Target) of the current treatment plan.
 
 [[/images/PracticalTreatmentPlanning_10.png | width=750px]]
 
