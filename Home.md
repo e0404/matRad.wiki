@@ -26,7 +26,7 @@ If you like video lectures and tutorials, you can also have a look at the record
 
 ## Centers using [[https://rawgit.com/wiki/e0404/matRad/images/matrad_hat.svg | width = 150px]] 
 
-On [Google Maps](http://www.maps.google.com) we are maintaining a [list of matRad user groups](https://drive.google.com/open?id=1nG8_pE0RR5j1lp2iLLeBCeuwrO0&usp=sharing). Please let us know if we can include your center, or if you have discontinued the usage of matRad so we can remove you from the list.
+On [Google Maps](https://www.google.com/maps) we are maintaining a [list of matRad user groups](https://drive.google.com/open?id=1nG8_pE0RR5j1lp2iLLeBCeuwrO0&usp=sharing). Please let us know if we can include your center, or if you have discontinued the usage of matRad so we can remove you from the list.
 
 ## Learning material for [[https://rawgit.com/wiki/e0404/matRad/images/matrad_hat.svg | width = 150px]] 
 
