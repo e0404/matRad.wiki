@@ -71,15 +71,15 @@ After the optimization the treatment plan can be visualized within the GUI. Usin
 |---|:-:|:-:|---|
 |**intensity**   |**Dose** | axial | [[/images/doseVisAxialIntensity.png]] |
 |   | | sagital | [[/images/doseVisSagitalIntensity.png]] |
-|   | | coronal | [[/images/doseVisCoronalIntensity.png | width=250px]] |
-|   |**effect** | axial | [[/images/doseVisAxialEffect.png | width=250px]]  |
-|   | **RBEWeightedDose** | axial | [[/images/doseVisAxialRBExD.png | width=250px]] |
-|   | **RBE** | axial | [[/images/doseVisAxialRBE.png | width=250px]] |
-|   | **alpha** | axial | [[/images/doseVisAxialAlpha.png | width=250px]] |
-|   | **beta** | axial | [[/images/doseVisAxialBeta.png | width=250px]] |
-|   | **RBETruncated10Perc** | axial | [[/images/doseVisAxialRBEtruncated.png | width=250px]] |
-|**profile**   | | **lateral** | [[/images/doseVisLateralProfile.png | width=250px]] |
-|   | | **longitudinal**| [[/images/doseVisLongitudinalProfile.png | width=250px]] |
+|   | | coronal | [[/images/doseVisCoronalIntensity.png]] |
+|   |**effect** | axial | [[/images/doseVisAxialEffect.png]]  |
+|   | **RBEWeightedDose** | axial | [[/images/doseVisAxialRBExD.png]] |
+|   | **RBE** | axial | [[/images/doseVisAxialRBE.png]] |
+|   | **alpha** | axial | [[/images/doseVisAxialAlpha.png]] |
+|   | **beta** | axial | [[/images/doseVisAxialBeta.png]] |
+|   | **RBETruncated10Perc** | axial | [[/images/doseVisAxialRBEtruncated.png]] |
+|**profile**   | | **lateral** | [[/images/doseVisLateralProfile.png]] |
+|   | | **longitudinal**| [[/images/doseVisLongitudinalProfile.png]] |
 
 ## DVH
 To draw a DVH of the current treatment plan you can click the '_Show DVH_' button:
