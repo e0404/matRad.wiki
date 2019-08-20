@@ -1,16 +1,28 @@
 The dij struct holds pre calculated dose influence data for inverse planning. The individual fields contain the following information.
 
+Starting from version 3.0.0, the dose grid has been separated from the CT grid, meaning that each can have a separate resolution depending on the application. Therefore the two substructures `doseGrid` and `ctGrid` hold the following information for both the CT and the dose grid.
+
+**dij.doseGrid.resolution - dij.ctGrid.resolution** 
+
+The resolution of an individual voxel in the dose/ct cube in [mm] in x-, y-, and z-direction(Note that the default value for the doseGrid resolution is 2.5mm 2.5mm 3mm  in x-, y-, and z- directions, and is not assigned equal to the ct resolution).
+
+**dij.doseGrid.dimensions - dij.ctGrid.dimensions** 
+
+The resulting dose/ct cube dimension in voxels.
+
+**dij.doseGrid.numOfVoxels - dij.ctGrid.numOfVoxels** 
+
+The total number of voxels in the entire dose/ct cube.
+
+
 **dij.numOfBeams**
 
 Specifies the number of beams used for dose calculation and consequently inverse planning.
 
-**dij.numOfVoxels**
 
-The total number of voxels in the entire ct cube.
+**dij.numOfScenarios**
 
-**dij.resolution**
-
-The resolution of an individual voxel in the ct cube in [mm] in x-, y-, and z-direction.
+Number of scenarios considered during dose calculation. Usually, only one scenario is used. In a special research mode, however, it is possible to compute dose on multiple 4D CT phases, considering iso center shifts or range uncertainties.
 
 **dij.numOfRaysPerBeam**
 
@@ -24,9 +36,6 @@ Specifies the total number of all rays, i.e. dij.totalNumOfRays = sum(dij.numOfR
 
 Specifies the total number of bixels over all beams.
 
-**dij.numOfScenarios**
-
-Number of scenarios considered during dose calculation. Usually, only one scenario is used. In a special research mode, however, it is possible to compute dose on multiple 4D CT phases, considering iso center shifts or range uncertainties.
 
 **dij.bixelNum**
 
@@ -42,7 +51,7 @@ Lists the beam number for all columns in the precomputed influence data.  Togeth
 
 **dij.physicalDose**
 
-Pre-computed dose influence matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns stored within a cell array. This matrix specifies the dose contribution from every bixel to every voxel, stored with matlab's built-in double precision sparse matrix format.
+Pre-computed dose influence matrix with _dij.doseGrid.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns stored within a cell array(Note that starting form Version 3.0, this matrix built by defult based on _numOfVoxels_ on doseGrid, not the ctGrid). This matrix specifies the dose contribution from every bixel to every voxel, stored with matlab's built-in double precision sparse matrix format.
 
 **dij.mAlphaDose**
 
