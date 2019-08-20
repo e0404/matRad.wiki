@@ -2,9 +2,6 @@
 
 Therefore you need to provide your own base data file according to our examples (proton_Generic.mat, carbon_Generic.mat). More information about the format is summarized in [this wiki page](https://github.com/e0404/matRad/wiki/Particle-Base-Data-File).
 
-### What is the absolute calibration of the photon dose calculation
-
-matRad's photon dose engine is calibrated such that a bixel intensity of all ones ,i.e., w = ones(stf.totalNumOfBixels,1), yields a dose of roughly 1Gy in 5cm depth for a 5cm by 5cm field at SSD = 9900mm. If you want to reproduce this, you can download a set of stf and pln structures that work with the TG119 phantom [here](https://raw.githubusercontent.com/wiki/e0404/matRad/resources/TG119absDosNorm.mat).
 
 ### How can I use a custom HLUT table in matRad?
 

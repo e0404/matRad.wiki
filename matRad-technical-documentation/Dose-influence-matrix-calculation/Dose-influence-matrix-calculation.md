@@ -41,6 +41,8 @@ The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influ
 
 The necessary measured base data, namely the kernel functions as described by [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070) are supplied for a 6MV linac and stored in [photons_Generic.mat](https://github.com/e0404/matRad/blob/master/photons_Generic.mat) as matlab piecewise polynomial.
 
+matRad's photon dose engine is calibrated such that a bixel intensity of all ones ,i.e., w = ones(stf.totalNumOfBixels,1), yields a dose of roughly 1Gy in 5cm depth for a 5cm by 5cm field at SSD = 9900mm. If you want to reproduce this, you can download a set of stf and pln structures that work with the TG119 phantom [here](https://raw.githubusercontent.com/wiki/e0404/matRad/resources/TG119absDosNorm.mat).
+
 ### Approximations
 
 For the photon dose calculation we assume a uniform primary fluence. While this should not have any impact on the resulting dose distributions, as we allow for intensity-modulation, this reduces the computation time because we only have to perform one convolution and we can compute the individual contributions from different bixels with the same kernel matrices (kernel1Mx, kernel2Mx, kernel3Mx). An extension to inhomogeneous primary fluences is easily possible.
