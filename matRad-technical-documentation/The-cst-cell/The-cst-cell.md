@@ -79,7 +79,7 @@ New constraints or objectives can be implemented by adding a respective class de
 <a name="DoseParamOld" />
 
 ### Before Version 2.10.0
-Within this struct, matRad stores the objectives and constraints defined for inverse planning. matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
+In the earlier version, matRad stored the objectives and constraints defined for inverse planning as an array of structs. matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
 
 |   Type	        |   Effect on the objective function	|
 |---	                |---	|
