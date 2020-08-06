@@ -11,7 +11,7 @@ _Screenshot of the cst-cell:_
 |   **1** 	| [**VOI index**](#VolInd) | number to identify the VOI |
 |   **2**	| [**VOI name**](#VolName) | string describing the VOI |
 |   **3**	| [**VOI type**](#VolType) | Specification whether the VOI is an organ at risk (OAR), a target volume or should be ignored  |
-|   **4**	| [**Voxel indices**](#VoxInd) | Vector containing the indices of all voxels of the CT that are covered by the VOI	|
+|   **4**	| [**Voxel indices**](#VoxInd) | Vectors containing the indices of all voxels of the CT that are covered by the VOI. Stored as a cell array of vectors (for enabling handling of multiple scenarios	|
 |   **5**	| [**Tissue parameters**](#TissParam) | Structure containing information about the tissue of the VOI and it's overlap priority |
 |   **6**	| [**Dose objectives**](#DoseParam) | Cell array containing information about the functions used to calculate the objective & constraint function value |
 |   **7**       | **Precomputed Contours** | After GUI startup, this column contains precomputed contour data for display |
