@@ -77,6 +77,7 @@ Data can also be stored as in the [old format (see below)](#DoseParamOld).
 New constraints or objectives can be implemented by adding a respective class definition to the +DoseConstraints or +DoseObjectives folder.
 
 <a name="DoseParamOld" />
+
 ### Before Version 2.10.0
 Within this struct, matRad stores the objectives and constraints defined for inverse planning. matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
 
