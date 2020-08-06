@@ -13,7 +13,8 @@ _Screenshot of the cst-cell:_
 |   **3**	| [**VOI type**](#VolType) | Specification whether the VOI is an organ at risk (OAR), a target volume or should be ignored  |
 |   **4**	| [**Voxel indices**](#VoxInd) | Vector containing the indices of all voxels of the CT that are covered by the VOI	|
 |   **5**	| [**Tissue parameters**](#TissParam) | Structure containing information about the tissue of the VOI and it's overlap priority |
-|   **6**	| [**Dose objectives**](#DoseParam) | Structure containing information about the constraints used to calculate the objective function value |
+|   **6**	| [**Dose objectives**](#DoseParam) | Cell array containing information about the functions used to calculate the objective & constraint function value |
+|   **7**       | **Precomputed Contours** | After GUI startup, this column contains precomputed contour data for display |
 
 <a name="VolInd" />
 
@@ -63,7 +64,18 @@ Note that the tissue class, &#945;, and &#946; are only considered during biolog
 <a name="DoseParam" />
 
 ## Dose objectives
+### Since Version 2.10.0
+This cell array stores the objectives and constraints defined for inverse planning. In version 2.10.0 we introduced an object-oriented approach for handling objectives and constraints. Since then, each cell of this array holds one objective/constraint. Per default, each objective/constraint is stored as struct with the fields `className`, `parameters` and `penalty` (latter only for objectives). `className` corresponds to the respective class in the optimization/+DoseConstraints and optimization/+DoseObjectives folder (e.g. `className = 'DoseObjectives.matRad_Squared_Overdosing'`), while the parameters correspond to the parameters defined for this class. 
+The struct format can be directly created by the `struct(obj)` command with obj being an instance of an objective/constraint. It is also possible to put an instance of the class into the cell array directly. Here's two examples for creating squared deviation objectives with penalty 800 and dose level 60:
+```
+cst{1,6}{1} = struct(DoseObjectives.matRad_SquaredDeviation(800,60)); %Struct format (better compatibility across versions when saving the mat file)
+cst{1,6}{2} = DoseObjectives.matRad_SquaredDeviation(800,60); %Stores the Object directly (incompatabilities might arise when storing the mat file)
+```
 
+Data can also be stored as in the [old format (see below)](#DoseParamOld).
+
+<a name="DoseParamOld" />
+###Before Version 2.10.0
 Within this struct, matRad stores the objectives and constraints defined for inverse planning. matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
 
 |   Type	        |   Effect on the objective function	|
@@ -83,6 +95,6 @@ matRad distinguishes between different objectives according to the column **obj.
 
 ## Default _cst_-values
 
-The patient data contained within matRad (_BOXPHANTOM, HEAD_AND_NECK, LIVER, PROSTATE and TG119_) have default values defined within the _cst_-cell. 
+The patient data contained within matRad (_ALDERSON, BOXPHANTOM, HEAD_AND_NECK, LIVER, PROSTATE and TG119_) have default values defined within the _cst_-cell. 
  
 These values are chosen to produce a reasonable treatment plan, when using coplanar and equidistant photon beams. They can be used as a reference point for more sophisticated treatment plans.
