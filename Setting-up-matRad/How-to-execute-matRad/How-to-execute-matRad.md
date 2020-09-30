@@ -14,8 +14,8 @@ If you prefer to only use the GUI to execute matRad, check out the [matRadGUI tu
 To use matRad you need to open the matRad folder in MATLAB.
 Open MATLAB and navigate to the location of the files; if you have cloned the repository, it is most likely located in your local Github folder (e.g._'C:\Users\username\Documents\GitHub\matRad'_).
 
-Inside the matRad folder there are several MATLAB functions used to run matRad, named "matRad_*.m, and *.mat files containing base data and exemplary patient data sets.
-The main script to run matRad is called "matRad.m". It can be executed section by section.
+Inside the matRad folder there are several MATLAB functions used to run matRad, named _matRad_*.m_, and _*.mat_ files containing base data and exemplary patient data sets.
+The main script to run matRad is called [matRad.m](https://github.com/e0404/matRad/blob/master/matRad.m). It can be executed section by section.
 
 <a name="step2" />
 
@@ -26,26 +26,29 @@ In the first section, the patient specific parameters have to be set ([see image
 2. [Which beam angles should be used](#angles)
 3. [Which radiation mode should be used](#radMode)
 
-<a name="patientSelection" />
-**1. Selecting a patient**
+<a name="patientSelection" /> 
 
-Lines 24-28 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different volumes (min. dose, max. dose, penalties) are set within the patient data set [cst-cell](The-cst-cell). If you wish, you can adjust these parameters before executing matRad.
+__1. Selecting a patient__
+
+Lines 20-24 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different volumes (min. dose, max. dose, penalties) are set within the patient data set [cst-cell](The-cst-cell). If you wish, you can adjust these parameters before executing matRad.
 
 <a name="angles" />
-**2. Selecting beam angles**
 
-Lines 32-33 in the [screenshot](#parametersScreenshot) are used to set the gantry and couch angles. Here you can set any angles from 0-359°. Make sure that you always create pairs of gantry and couch angles; otherwise, you won't be able to execute the inverse planning!
+__2. Selecting beam angles__
+
+Lines 35-36 in the [screenshot](#parametersScreenshot) are used to set the gantry and couch angles. Here you can set any angles from 0-359°. Make sure that you always create pairs of gantry and couch angles; otherwise, you won't be able to execute the inverse planning!
 
 <a name="radMode" />
-**3. Selecting radiation mode**
 
-The Radiation mode can be set in line 38 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. 
+__3. Selecting radiation mode__
 
-If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 31). When using carbon, you can also choose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.bioOptimization_ in line 39.
+The radiation mode can be set in line 28 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. 
 
-In case you choose photons, it is possible to run an additional MLC sequencing by setting _pln.runSequencing_ and direct aperture optimization is accessible through _pln.runDAO_. 
+If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 34). When using carbon, you can also choose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.propOpt.bioOptimization_ in line 47.
 
-The desired number of fractions can be set in line 41 in the [screenshot](#parametersScreenshot).
+In case you choose photons, it is possible to run an additional MLC sequencing by setting _pln.propOpt.runSequencing_ (line 50) and direct aperture optimization is accessible through _pln.propOpt.runDAO_ (line 49). 
+
+The desired number of fractions can be set in line 31 in the [screenshot](#parametersScreenshot).
 
 The other parameters set in this section are generated automatically and should not be changed.
 
@@ -56,7 +59,7 @@ Screenshot of the parameters section:
 <a name="step3" />
 
 ## Step 3: Execute inverse planning
-The matRad.m script can now be executed step by step:
+The [matRad.m](https://github.com/e0404/matRad/blob/master/matRad.m) script can now be executed step by step:
 
 1. [Load settings](#Settings)
 2. [Initial visualization](#initVis)
@@ -69,17 +72,19 @@ The matRad.m script can now be executed step by step:
 9. [Show DVH and quality indicators](#DVH)
 
 
-To evaluate a single section, you have to "activate" it (_Left-click_ inside section) and then use "ctrl + enter" or use _Right-click_ &#8594; _Evaluate Current Section_.
+To evaluate a single section, you have to "activate" it (_Left-click_ inside section) and then use _ctrl + enter_ or use _Right-click_ &#8594; _Evaluate Current Section_.
 
 <a name="Settings" />
-**1. Load settings**
 
-Now you can execute the first section. You should see the variables _cst, ct_ and _pln_ in your Workspace.
+__1. Load settings__
+
+Now you can execute the first section. You should see, among others, the variables _cst, ct_ and _pln_ in your Workspace.
 
 [[/images/parametersLoadedScreenshot.png | width = 300px]]
 
 <a name="initVis" />
-**2. Initial visualization**
+
+__2. Initial visualization__
 
 After the patient data is loaded, you can execute the second section to open the GUI:
 
@@ -92,7 +97,8 @@ In the GUI you can view the patient CT, change the plan parameters and adjust th
 The usage of the GUI is explained in more detail in the [matRadGUI tutorial](How-to-execute-matRadGUI). Here we will focus on the "manual" execution of the matRad script. To "manually" change the optimization parameters, you can adjust the _cst_-cell (see [cst-cell documentation](The-cst-cell) for more information).
 
 <a name="STF" />
-**3. Generate steering file**
+
+__3. Generate steering file__
 
 In this section the steering file _stf_ is created and the matRad steering information is stored as a struct (see [stf-struct](The-stf-struct) for more information).
 
@@ -103,7 +109,8 @@ The Command Window should show the progress.
 [[/images/calcSTFScreenshot.png]]
 
 <a name="doseCalc" />
-**4. Dose calculation**
+
+__4. Dose calculation__
 
 In this section the dose influence matrix _dij_ for the defined beam angles is calculated (see [dij-struct](The-dij-struct) for more information).
 
@@ -114,7 +121,8 @@ Again the progress should be shown in the Command Window.
 [[/images/doseCalcProgScreenshot.png]]
 
 <a name="invPlanning" />
-**5. Fluence optimization**
+
+__5. Fluence optimization__
 
 In this section the fluence is optimized to find the bixel  (_photons_) or spot (_protons/carbon_) weights minimizing the objective function.
 
@@ -125,7 +133,8 @@ During this process, the current objective function value is displayed:
 [[/images/invPlanningProgScreenshot.png]]
 
 <a name="sequencing" />
-**6. Sequencing**
+
+__6. Sequencing__
 
 For photon IMRT the application of a multileaf collimator is necessary. By sequencing, the applicable dose distribution can be simulated. The fourth input of _matRad_engelLeafSequencing(resultGUI,stf,dij,**7**)_ is the number of stratification levels. You can adjust this number to use the number of levels you want.
 
@@ -134,13 +143,15 @@ For photon IMRT the application of a multileaf collimator is necessary. By seque
 When the sequencing is finished, the [result-struct](https://github.com/e0404/matRad/wiki/The-result-struct) is updated.
 
 <a name="DAO" />
-**7. Direct aperture optimization**
+
+__7. Direct aperture optimization__
 
 For photon therapy the multileaf collimator sequencing can be further refined by using an experimental gradient-based direct aperture optimization algorithm, where leaf settings and aperture intensities are optimized simultaneously. Further information including references about the direct aperture optimization algorithm can be found directly in the source code or in the technical documentation about the [fluence optimization](Fluence-optimization).
 [[/images/daoScreenshot.png]]
 
 <a name="resultVis" />
-**8. Visualization of the resulting treatment plan**
+
+__8. Visualization of the resulting treatment plan__
 
 Now you can visualize the resulting treatment plan using the GUI.
 
@@ -152,7 +163,8 @@ If you have chosen a biological optimization, then you have several parameters t
 [[/images/GUI-Guide_optimizedGUIScreenshot.png | width = 650px]]
 
 <a name="DVH" />
-**9. Show DVH and quality indicators**
+
+__9. Show DVH and quality indicators__
 
 In this section the dose-volume histograms (DVH) are calculated and visualized.
 
@@ -168,4 +180,4 @@ The  diagram shows the DVH and in the table you see the mean, maximum and minimu
 
 ## Step 4: Import additional patient data
 
-matRad supports the import of patient data stored in the DICOM format. A set of functions designed for this purpose can be found in the subfolder '_dicomImport_'. For more information about the usage of the import functions please check out the [dicom import wiki page](The-dicom-import).
+matRad supports the import of patient data stored in the DICOM format. A set of functions designed for this purpose can be found in the subfolder [dicom](https://github.com/e0404/matRad/tree/master/dicom). For more information about the usage of the import functions please check out the [dicom import wiki page](The-dicom-import).

@@ -26,7 +26,7 @@ Information about the individual modules is given in the following subsections:
 Treatment plan information 
 
 **[ct-struct](The-ct\-struct)**
-CT-data.
+CT-data
 
 **[cst-cell array](The-cst-cell)**
 Structure sets, inverse planning objectives, and other meta-information

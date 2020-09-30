@@ -1,4 +1,4 @@
-The ct structure contains the 3D-CT-cube ([cube](#ct-cube)), obtained from the planning-CT, and the voxel resolution ([resolution](#resolution)).
+The ct structure contains, among others, the 3D-CT-cube ([cube](#ct-cube)), obtained from the planning-CT, and the voxel resolution ([resolution](#resolution)).
 
 _Screenshot of the ct-struct:_  
 [[/images/ctDataScreenshot.png]]

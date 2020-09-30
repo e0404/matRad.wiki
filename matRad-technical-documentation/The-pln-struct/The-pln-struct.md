@@ -6,14 +6,14 @@ Specifies the radiation modality. Can either be _photons_, _protons_, or _carbon
 
 **pln.machine**
 
-In order to load the appropriate base data, one can introduce the machine in which the treatment plan have incorporated and the code will look for the file under `{pln.radiationMode}_{pln.machine}.mat`. For example, setting `pln.machine` to 'generic' for a photon treatment plan will load the already available `photons_generic.mat` file.
+In order to load the appropriate base data, one can introduce the machine in which the treatment plan have incorporated and the code will look for the file under `{pln.radiationMode}_{pln.machine}.mat`. For example, setting `pln.machine` to 'Generic' for a photon treatment plan will load the already available `photons_Generic.mat` file.
 
 **pln.numOfFractions**
 
 Specifies the number of fractions. Note that this parameter only needs to be set for biological treatment planning for carbon ions, where the optimization process is based on the fraction dose and not based on the overall dose.
 
 
-Starting from Version 3.0.0, the pln holds the meta information in two separate substructures, one for steering meta informations under `pln.propStf` and the other for optimization meta informations uder `pln.propOpt`. Also there is the possibility to opt for a different resolution grid for dose calculation by introducing it under `pln.propDoseCalc` substructure.
+Starting from Version 3.0.0, the pln holds the meta information in two separate substructures, one for steering meta informations under `pln.propStf` and the other for optimization meta informations uder `pln.propOpt`. There is also the possibility to opt for a different resolution grid for dose calculation by introducing it under `pln.propDoseCalc` substructure.
 
 ## pln.propStf
 
@@ -35,7 +35,7 @@ Specifies the number of beam directions. During the matRad script, this paramete
 
 **pln.propStf.isocenter**
 
-Specifies the iso center of the treatment plan in voxel coordinates within the ct.cube. By default, the iso center is calculated as the center of gravity of all voxels belonging to structures that have been modeled as target volume in the [cst struct](The-cst-cell).
+Specifies the iso center of the treatment plan in voxel coordinates within the ct.cube. By default, the iso center is calculated as the center of gravity of all voxels belonging to structures that have been modeled as target volume in the [cst cell](The-cst-cell).
 
 ## pln.propOpt
 

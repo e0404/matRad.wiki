@@ -44,8 +44,8 @@ The VOI type specifies how the volume is considered during treatment planning:
 
 ## Voxel indices
 
-The indices of all voxels (of the [CT-cube](The-ct-struct)) that are covered by the VOI are stored in a vector (see [cst-cell](#cell)) within a cell array. I.e. we store the segmetation for the VOI as a binary mask, the polygon contour data is not part of matRad's standard data sets.
-As the same voxel can be covered by more than one VOI, an overlap priority (see [tissue parameters](#TissParam)) is defined to handle potential discrepancies when calculating the objective function value and generating the [stf](The-stf-struct) struct.
+The indices of all voxels (of the [CT-cube](The-ct-struct)) that are covered by the VOI are stored in a vector within a cell array. I.e. we store the segmetation for the VOI as a binary mask, the polygon contour data is not part of matRad's standard data sets.
+As the same voxel can be covered by more than one VOI, an overlap priority (see [tissue parameters](#TissParam)) is defined to handle potential discrepancies when calculating the objective function value and generating the [stf struct](The-stf-struct).
 
 <a name="TissParam" />
 
@@ -54,21 +54,20 @@ As the same voxel can be covered by more than one VOI, an overlap priority (see 
 
 |  Field 	|  Description 	|
 | :---:	| :---	|
-| **Tissue class** 	| The [baseData-struct](The-baseData-struct) contains depth-dependent &#945;- and &#946;- values, which are different depending on the tissue class. This parameter defines the tissue class of the VOI. |
-| **&#945;<sub>X<sub/>** | &#945; is the linear parameter of the linear-quadratic model, here the constant value for a photon irradiation is given. It is used to check the consistency of the [baseData-struct](The-baseData-struct) and the [cst](The-cst-cell) settings, and to calculate the reference effect in the [biological objective function](matRad_bioObjFunc.m). |
-| **&#946;<sub>X<sub/>** | &#946; is the quadratic parameter of the linear-quadratic model, here the constant value for a photon irradiation is given. It is used to check the consistency of the [baseData-struct](The-baseData-struct) and the [cst](The-cst-cell) settings, and to calculate the reference effect in the [biological objective function](matRad_bioObjFunc.m). |
+| **&#945;<sub>X<sub/>** | &#945; is the linear parameter of the linear-quadratic model, here the constant value for a photon irradiation is given. It is used to check the consistency of the [base data file](Particle-Base-Data-File) and the [cst](The-cst-cell) settings, and to calculate the reference effect in the [biological objective function](). |
+| **&#946;<sub>X<sub/>** | &#946; is the quadratic parameter of the linear-quadratic model, here the constant value for a photon irradiation is given. It is used to check the consistency of the [base data file](Particle-Base-Data-File) and the [cst](The-cst-cell) settings, and to calculate the reference effect in the [biological objective function](). |
 | **Priority** | The overlap priority defines to which VOI a voxel belongs, if there are several VOIs covering the same voxel. If the overlap priority is the same for two VOIs, "overlapping" voxels are considered twice (once for each VOI) during the calculation of the objective function value. Lowest Priority value means the organ overlaps all other organs. |
 | **Visible** | Switch to control organ display in the GUI. |
 | **visibleColor** | Color for organ contour display in the GUI. |
 
-Note that the tissue class, &#945;, and &#946; are only considered during biological optimization for carbon ion therapy.
+Note that &#945;, and &#946; are only considered during biological optimization for carbon ion therapy.
 
 <a name="DoseParam" />
 
 ## Dose objectives
 ### Since Version 2.10.0
 This cell array stores the objectives and constraints defined for inverse planning. In version 2.10.0 we introduced an object-oriented approach for handling objectives and constraints. Since then, each cell of this array holds one objective/constraint. Per default, each objective/constraint is stored as struct with the fields `className`, `parameters` and `penalty` (latter only for objectives). `className` corresponds to the respective class in the optimization/+DoseConstraints and optimization/+DoseObjectives folder (e.g. `className = 'DoseObjectives.matRad_SquaredOverdosing'`), while the parameters correspond to the parameters defined for this class. 
-The struct format can be directly created by the `struct(obj)` command with obj being an instance of an objective/constraint. It is also possible to put an instance of the class into the cell array directly. Here's two examples for creating squared deviation objectives with penalty 800 and dose level 60:
+The struct format can be directly created by the `struct(obj)` command with obj being an instance of an objective/constraint. It is also possible to put an instance of the class into the cell array directly. Here are two examples for creating squared deviation objectives with penalty 800 and dose level 60:
 ```
 cst{1,6}{1} = struct(DoseObjectives.matRad_SquaredDeviation(800,60)); %Struct format (better compatibility across versions when saving the mat file)
 cst{1,6}{2} = DoseObjectives.matRad_SquaredDeviation(800,60); %Stores the Object directly (incompatabilities might arise when storing the mat file)
@@ -81,7 +80,10 @@ New constraints or objectives can be implemented by adding a respective class de
 <a name="DoseParamOld" />
 
 ### Before Version 2.10.0
-In the earlier version, matRad stored the objectives and constraints defined for inverse planning as an array of structs. matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
+In the earlier version, matRad stored the objectives and constraints defined for inverse planning as an array of structs. 
+
+### Supported objectives
+matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
 
 |   Type	        |   Effect on the objective function	|
 |---	                |---	|

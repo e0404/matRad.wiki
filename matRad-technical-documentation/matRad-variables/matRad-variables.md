@@ -2,7 +2,7 @@
 Treatment plan information 
 
 **[ct-struct](The-ct\-struct)**
-CT-data.
+CT-data
 
 **[cst-cell array](The-cst-cell)**
 Structure sets, inverse planning objectives, and other meta-information
@@ -14,4 +14,4 @@ Steering information
 Dose influence data
 
 **[resultGUI-struct](The-result-struct)**
-Resulting dose distribution, RBE cube etc..
+Resulting dose distribution, RBE cube etc.

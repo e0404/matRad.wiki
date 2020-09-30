@@ -39,9 +39,9 @@ The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influ
 
 ### Base data
 
-The necessary measured base data, namely the kernel functions as described by [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070) are supplied for a 6MV linac and stored in [photons_Generic.mat](https://github.com/e0404/matRad/blob/master/photons_Generic.mat) as matlab piecewise polynomial.
+The necessary measured base data, namely the kernel functions as described by [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070) are supplied for a 6MV linac and stored in [photons_Generic.mat](https://github.com/e0404/matRad/blob/master/basedata/photons_Generic.mat) as matlab piecewise polynomial.
 
-matRad's photon dose engine is calibrated such that a bixel intensity of all ones ,i.e., w = ones(stf.totalNumOfBixels,1), yields a dose of roughly 1Gy in 5cm depth for a 5cm by 5cm field at SSD = 900mm. If you want to reproduce this, you can download a set of stf and pln structures that work with the TG119 phantom [here](https://raw.githubusercontent.com/wiki/e0404/matRad/resources/TG119absDosNorm.mat).
+matRad's photon dose engine is calibrated such that a bixel intensity of all ones, i.e., w = ones(stf.totalNumOfBixels,1), yields a dose of roughly 1Gy in 5cm depth for a 5cm by 5cm field at SSD = 900mm. If you want to reproduce this, you can download a set of stf and pln structures that work with the TG119 phantom [here](https://raw.githubusercontent.com/wiki/e0404/matRad/resources/TG119absDosNorm.mat).
 
 ### Approximations
 
@@ -53,15 +53,15 @@ For the photon dose calculation there are three main possibilities to speed up c
 
 1. It is possible to reduce the spatial resolution of the dose calculation in the patient CT by downsampling the CT data upon import. If you do this as a post-processing step, be aware you need to adjust the binary segmentations in the cst cell array accordingly.
 2. You can increase the variable _pln.bixelWidth_ in the [matRad script](https://github.com/e0404/matRad/blob/master/matRad.m) which effectively reduces the number of bixels which have to be computed approximately quadratically.
-3. You can reduce the radius around the central ray, around which dose is computed by adjusting the variable _lateralCutOff_ in [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m). Currently this variable is already set to 20mm which is quite tight so we do not recommend this. 
+3. You can reduce the radius around the central ray, around which dose is computed by adjusting the variable _lateralCutOff_ in [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m). Currently this variable is already set to 50mm. 
 
 ## Particles
 
 ### Dose calculation algorithm
 
-matRad facilitates a conventional pencil beam model for particle dose calculations similar to the work of [Hong et al. (1996) Pysics in Medicine and Biology](http://iopscience.iop.org/0031-9155/41/8/005/). The dose at a particular voxel is given as the product of a depth dependent part and a lateral part. For the depth dependent part, matRad uses tabulated depth dose curves for individual particle energies. For lateral beam broadening, matRad uses a depth-dependent sigma of a Gaussian profile, which is also tabulated versus depth for all available beam energies.
+matRad facilitates a conventional pencil beam model for particle dose calculations similar to the work of [Hong et al. (1996)](http://iopscience.iop.org/0031-9155/41/8/005/). The dose at a particular voxel is given as the product of a depth dependent part and a lateral part. For the depth dependent part, matRad uses tabulated depth dose curves for individual particle energies. For lateral beam broadening, matRad uses a depth-dependent sigma of a Gaussian profile, which is also tabulated versus depth for all available beam energies.
 
-The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influence matrix in the [dij struct](../The-dij-struct) using matlab's built-in double precision sparse matrix format.
+The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influence matrix in the [dij struct](https://github.com/e0404/matRad/wiki/The-dij-struct) using matlab's built-in double precision sparse matrix format.
 
 ### &#945;- and &#946;-matrix pre-computations
 
@@ -71,7 +71,7 @@ matRad only models variations of &#945; and &#946; with depth in [matRad_calcLQP
 
 ### Base data
 
-The base data files [protons_Generic](https://github.com/e0404/matRad/blob/master/protons_Generic.mat) and [carbon_Generic](https://github.com/e0404/matRad/blob/master/carbon_Generic.mat) required for particle dose calculation include depth dose curves and tabulated lateral beam widths (as Gaussian sigmas) for a library of different energies. The proton base data has been computed based on an [analytical approximation for the Bragg curve](http://www.ncbi.nlm.nih.gov/pubmed/9434986) and [Highland's approximation for multiple Coulomb scattering](http://www.sciencedirect.com/science/article/pii/0168583X9395944Z). The carbon ion base data has been Monte Carlo simulated for an idealized beam line without monitoring devices. Besides this physical information, the carbon ion base data also includes &#945; and &#946; tables that have been computed based on LEM IV. Within the *.mat files, the depth is stored in [mm], &#945; tables are stored in [1/Gy], &#946; tables are stored in [1/Gy^2], and the integrated depth dose distribution is stored in [MeV cm^2 /(g * primary)]. Upon dose calculation, the integrated depth dose is converted to [Gy mm^2 /(1e6 primaries)] with a linear scaling in the function [matRad_calcParticleDoseBixel.m](https://github.com/e0404/matRad/blob/master/matRad_calcParticleDoseBixel.m). Given that the lateral components of the dose calculation have the unit [1/mm^2], the weight of the pencil beams in matRad directly correspond to the number of particles in [1e6] while the dose is given in [Gy].
+The base data files [protons_Generic](https://github.com/e0404/matRad/blob/master/basedata/protons_Generic.mat) and [carbon_Generic](https://github.com/e0404/matRad/blob/master/basedata/carbon_Generic.mat) required for particle dose calculation include depth dose curves and tabulated lateral beam widths (as Gaussian sigmas) for a library of different energies. The proton base data has been computed based on an analytical approximation for the Bragg curve ([Bortfeld (1997)](http://www.ncbi.nlm.nih.gov/pubmed/9434986)) and Highland's approximation for multiple Coulomb scattering ([Gottschalk (1993)](http://www.sciencedirect.com/science/article/pii/0168583X9395944Z)). The carbon ion base data has been Monte Carlo simulated for an idealized beam line without monitoring devices. Besides this physical information, the carbon ion base data also includes &#945; and &#946; tables that have been computed based on LEM IV. Within the *.mat files, the depth is stored in [mm], &#945; tables are stored in [1/Gy], &#946; tables are stored in [1/Gy^2], and the integrated depth dose distribution is stored in [MeV cm^2 /(g * primary)]. Upon dose calculation, the integrated depth dose is converted to [Gy mm^2 /(1e6 primaries)] with a linear scaling in the function [matRad_calcParticleDoseBixel.m](https://github.com/e0404/matRad/blob/master/matRad_calcParticleDoseBixel.m). Given that the lateral components of the dose calculation have the unit [1/mm^2], the weight of the pencil beams in matRad directly corresponds to the number of particles in [1e6] while the dose is given in [Gy].
 
 More detailed information on the structure of a particle base data file is given [here](https://github.com/e0404/matRad/wiki/Particle-Base-Data-File)!
 
