@@ -12,15 +12,15 @@ Even though DICOM data is supposed to be highly standardized, it still features 
 
 <a name="step1" />
 
-### Preparing patient data for import
+### Step 1: Preparing patient data for import
 
 As of now, all *.dcm files need to be located in the same folder (no subfolders) for the import to work. That includes all CT images and the structure file(s). Dose series files enable you to directly import the corresponding dose distribution to your treatment plan. If you wish to include the treatment plan files and dose series files in your import, both need to be located in the same folder as well. It is possible to have DICOM data for multiple patients in this folder, as you are able to specify the patient, CT series, structure set, and treatment plan later during the import.
 
 <a name="step2" />
 
-### Starting the import GUI
+### Step 2: Starting the import GUI
 
-To start the import, you first need to add the matRad folder _dicomImport_ to your path. You can do so either by _right-click_ &#8594; _Add to Path_ &#8594; _Selected Folders and Subfolders_ or by typing _addpath(genpath('dicomImport'))_ in your Command Window. _genpath_ adds the subfolder _HLUT library_ to your path, too.  
+To start the import, you first need to add the matRad folder [dicom](https://github.com/e0404/matRad/tree/master/dicom) to your path. You can do so either by _right-click_ &#8594; _Add to Path_ &#8594; _Selected Folders and Subfolders_ or by typing _addpath(genpath('dicom'))_ in your Command Window. _genpath_ adds the subfolder _HLUT library_ to your path, too.  
 Now you have access to the matRad functions designated for the DICOM import. To start the GUI you can simply type _matRad_importDicomGUI_ in your Command Window. If you already work with matRad and have matRadGUI open, you can also  start the import GUI with the _Load DICOM_ button.
 
 You should see something like this:  
@@ -28,9 +28,10 @@ You should see something like this:
 
 <a name="step3" />
 
-### Completing the import
+### Step 3: Completing the import
 
 Now you can choose your patient directory. Simply click the _Browse_ button in the right upper corner and navigate to the desired directory. After choosing a folder, it will directly be analyzed for different patients.
+
 The result will look something like this:  
 [[/images/dicomImport/dicomImportGUI_withPatients.png]]
 
@@ -49,7 +50,7 @@ After the import has finished, a 'Save as'-dialogue will open to save the import
 
 <a name="step4" />
 
-### Checking the import
+### Step 4: Checking the import
 
 Objectives and constraints are not imported from DICOM files but default values will be assigned to them. If any structure is marked as _'tv'_, _'target'_, _'gtv'_, _'ctv'_, _'ptv'_, _'boost'_, or _'tumor'_, its VOI type will be set to _'TARGET'_, its priority to 1, its objective to _square deviation_ with a penalty of 800 and a dose of 30 Gy. All other structures will be set to organs at risk (_OAR_) with a priority of 2. 
 The default values for biological planning are set to _alphaX_ = 0.1 and _betaX_ = 0.05 for all structures.

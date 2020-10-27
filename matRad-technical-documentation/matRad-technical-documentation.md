@@ -16,7 +16,7 @@ Information about the individual modules is given in the following subsections:
 
 ## How to cite matRad
 
-**[matRad publications](matRad-publications)**
+**[matRad publications](How-to-cite-matRad)**
 
 <a name="variables" />
 
@@ -37,7 +37,7 @@ Steering information
 **[dij-struct](The-dij-struct)**
 Dose influence data
 
-**[resultGUI-struct](The-result-struct)**
+**[result-struct](The-result-struct)**
 Resulting dose distribution, RBE cube etc..
 
 <a name="addInfo" />

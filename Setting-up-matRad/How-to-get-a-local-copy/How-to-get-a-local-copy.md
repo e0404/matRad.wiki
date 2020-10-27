@@ -11,7 +11,7 @@ To get a local copy of [matRad](https://github.com/e0404/matRad) you have two op
 
 To get a copy of matRad you can either download the *.zip folder from the [matRad repository on Github](https://github.com/e0404/matRad) or use [this link](https://github.com/e0404/matRad/archive/master.zip).
 
-Once you downloaded the matRad.zip folder you can unzip the files to your desired location and [execute matRad](https://github.com/e0404/matRad/wiki/How-to-execute-matRad).
+Once you downloaded the _matRad.zip_ folder you can unzip the files to your desired location and [execute matRad](https://github.com/e0404/matRad/wiki/How-to-execute-matRad).
 
 <a name="getCopy2" />
 

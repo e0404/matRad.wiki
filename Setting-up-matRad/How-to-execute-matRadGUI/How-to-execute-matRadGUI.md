@@ -90,7 +90,7 @@ To adjust the convergence criteria you can specify the _maximum number of iterat
 (Precision &#8801; |(_FuncValue<sub>old</sub>_&#8722;_FuncValue<sub>new</sub>_) / _FuncValue<sub>old</sub>_|)  
 [[/images/GUI-Guide_optimizationParameters2.png]]
 
-<a name="step3" />
+<a name="step4" />
 
 ## Step 4: Visualize resulting treatment plan
 Once the fluence optimization has converged the resulting dose distribution will be displayed in the GUI. Here you can adjust the visualization parameters to display different slices/planes, use diffferent plot types, etc. ... 
@@ -101,10 +101,8 @@ To calculate a DVH of all VOIs and to see the quality indicators (which contain 
 
 [[/images/DVHVisScreenshot.png]]
 
-<a name="step4" />
+<a name="step5" />
 
 ## Step 5: Import additional patient data
 
 matRad supports the import of patient data stored in the DICOM format. A set of functions designed for this purpose can be found in the subfolder [dicom](https://github.com/e0404/matRad/tree/master/dicom). For more information about the usage of the import functions please check out [this wiki page](The-dicom-import).
-
-<a name="step5" />

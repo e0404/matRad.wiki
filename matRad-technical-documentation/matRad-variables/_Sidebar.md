@@ -7,10 +7,10 @@
 	- [Dose influence matrix calculation](Dose-influence-matrix-calculation)
 	- [Fluence optimization](Fluence-optimization)
 	- [Visualization](Visualization)		
-  	- [How to cite](matRad-publications)
+  	- [How to cite](How-to-cite-matRad)
 	- [**Variables**](matRad-variables)
 	- [matRad & GNU Octave](How-to-run-matRad-with-Octave)
-	- [Additional information](matRad-addInfo)
+	- [Additional information](matRad-additional-Info)
 
 **Useful resources**  
 

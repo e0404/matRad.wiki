@@ -16,7 +16,7 @@ _Screenshot of the stf structure:_
 | **total number of bixels**	| total number of bixels for each beam.	|
 
 
-<a name="ray" \a>
+<a name="ray" />
 ## stf.ray substructure
 The _stf.ray_ substructure contains the information about the position and orientation of each ray / bixel for a single beam.
 
@@ -30,9 +30,10 @@ _Screenshot of the stf.ray substructure:_
 |  **target point** _(beam's eye view)_	| target point of the ray from the beam's eye view.  	|
 |  **ray position** _(LPS-coordinates)_ | source point of the ray in the [LPS coordinate system.](The-matRad-coordinate-system)  	|
 |  **target point** _(LPS-coordinates)_ | target point of the ray in the [LPS coordinate system.](The-matRad-coordinate-system)  	|
-|  [**energy**](#energy)| _Photons_: NaN. _Particles_: Energy values of the dose spots along the ray. The number of energies corresponds to the [number of bixels per ray](#nomOfBixels). 	|
+|  [**energy**](#energy)| _Photons_: NaN. _Particles_: Energy values of the dose spots along the ray. The number of energies corresponds to the [number of bixels per ray](#numOfBixels). 	|
 
-<a name="energy" \a>
+<a name="energy" />
+
 ### stf.ray.energy substructure
 
 The _stf.ray.energy_ substructure contains all energy values for the spots along the specified ray. If the radiation mode _'Photons'_ was selected, it will be set to _NaN_.
@@ -41,7 +42,8 @@ The _stf.ray.energy_ substructure contains all energy values for the spots along
 _Screenshot of the stf.ray.energy substructure:_  
 [[/images/stfStructRayEnergyScreenshot.png]]
 
-<a name="numOfBixels" \a>
+<a name="numOfBixels" />
+
 ## stf.numOfBixels substructure
 
 The _stf.numOfBixels_ substructure contains the number of bixels / dose spots for every ray of the specified beam. This corresponds to the number of energy values per ray in the [_stf.ray_](#ray) substructure.

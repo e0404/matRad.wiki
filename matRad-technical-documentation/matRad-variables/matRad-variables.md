@@ -13,5 +13,5 @@ Steering information
 **[dij-struct](The-dij-struct)**
 Dose influence data
 
-**[resultGUI-struct](The-result-struct)**
+**[result-struct](The-result-struct)**
 Resulting dose distribution, RBE cube etc.

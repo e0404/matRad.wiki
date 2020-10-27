@@ -43,8 +43,6 @@ Specifies the iso center of the treatment plan in voxel coordinates within the c
 
 Specifies the type of biological optimization. _none_ corresponds to a conventional optimization based on the physical dose. _effect_ corresponds to an effect based optimization according to [Wilkens & Oelfke](http://iopscience.iop.org/0031-9155/51/12/009). _RBExD_ corresponds to an optimization of the RBE weighted dose according to [Krämer & Scholz](http://iopscience.iop.org/0031-9155/51/8/001).
 
-
-
 **pln.propOpt.runDAO**
 
 Setting this value to `true` will enable Direct Aperture Optimization run allowing us to directly optimize aperture shapes and weights.
@@ -52,3 +50,57 @@ Setting this value to `true` will enable Direct Aperture Optimization run allowi
 **pln.propOpt.runSequencing**
 
 Setting this value to `true` will enable sequencing algorithms run.
+
+## Additional adjustable properties 
+
+The following properties of the pln struct can additionally be adjusted. If they are not explicitly set, default values are used. The default values are handled by the [MatRad_Config class](https://github.com/e0404/matRad/blob/master/MatRad_Config.m).
+
+**pln.propStf.longitudinalSpotSpacing**
+
+Specifies the longitudinal spot spacing. Default: _3_ mm.
+
+**pln.propStf.addMargin
+
+If this property is set to _true_, the target is expanded for beamlet finding. Default: _true_.
+
+**pln.propDoseCalc.doseGrid.resolution
+
+Specifies the resolution for the dose calculation. Default: x direction: _3_ mm, y direction: _3_ mm, z direction: _3_mm.
+
+**pln.propDoseCalc.defaultLateralCutOff 
+
+Specifies the lateral cutoff. Default: _0.995_ rel..
+
+**pln.propDoseCalc.defaultGeometricCutOff
+
+Specifies the geometric cutoff. Default: _50_ mm.
+
+**pln.propDoseCalc.ssdDensityThreshold
+
+Specifies the ssd density threshold. Default: _0.05_ rel..
+
+**pln.propOpt.defaultMaxIter 
+
+Specifies the number of maximum iterations. Default: _500_.
+
+**pln.propMC.ompMC_defaultHistories
+
+Specifies the number of particles simulated per pencil beam photon Monte Carlo calculation ompMC. Default: _1e6_.
+
+**pln.propMC.ompMC_outputVariance
+
+If it is set to _true_, variance scoring for MCsquare is not supported for the photon Monte Carlo calculation ompMC. Default: _false_.
+
+**pln.propMC.MCsquare_defaultHistories
+
+Specifies the number of particles simulated per pencil beam for the proton Monte Carlo calculation MCsquare. Default: _1e6_.
+
+**pln.propMC.direct_defaultHistories
+
+Specifies the number of particles simulated per pencil beam for the Monte Carlo calculation when bypassing the dij calculation. Default: _2e4_.
+
+**pln.disableGUI
+
+If this value is set to _true_, matRadGUI is disabled. Default: _false_.
+
+

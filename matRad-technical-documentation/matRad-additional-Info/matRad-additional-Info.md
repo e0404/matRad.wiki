@@ -33,4 +33,4 @@ At some points there are issues with relative paths to matRad files which are an
 The problems occur when you run certain matRad functionality and are currently not in the matRad root directory.
 To avoid this, we should make sure, that
 * all references to files should be absolute paths, which are created at runtime through locating the file that is executing the code (e.g. via `mfilename('fullpath')`). Alternatively `which` could be used.
-* if something needs to be executed within a directory, also use the absolute bath to `cd` into the directory. But before, use `pwd` to get the users directory and after the execution `cd` back into it.
+* if something needs to be executed within a directory, also use the absolute path to `cd` into the directory. But before, use `pwd` to get the users directory and after the execution `cd` back into it.
