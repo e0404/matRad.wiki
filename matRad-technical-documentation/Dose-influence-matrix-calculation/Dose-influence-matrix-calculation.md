@@ -47,7 +47,7 @@ matRad's photon dose engine is calibrated such that a bixel intensity of all one
 
 For the photon dose calculation we assume a uniform primary fluence. While this should not have any impact on the resulting dose distributions, as we allow for intensity-modulation, this reduces the computation time because we only have to perform one convolution and we can compute the individual contributions from different bixels with the same kernel matrices (kernel1Mx, kernel2Mx, kernel3Mx). An extension to inhomogeneous primary fluences is easily possible.
 
-To model a virtual photon source with finite size, the primary fluence is convolved with a Gaussian filter. The size of this filter is determined by the measured penumbra at isocenter, which is related to the source size as depicted in the following images from [Martin Siggel's](https://www.dlr.de/sc/desktopdefault.aspx/tabid-1192/1635_read-27193/sortby-lastname/) diploma thesis (Siggel M. Entwicklung einer schnellen Dosisberechnung auf Basis eines Pencil-Kernel Algorithmus für die Strahlentherapie mit Photonen. Diploma Thesis 2020, Universität Heidelberg):
+To model a virtual photon source with finite size, the primary fluence is convolved with a Gaussian filter. The size of this filter is determined by the measured penumbra at isocenter, which is related to the source size as depicted in the following images from [Martin Siggel's](https://www.dlr.de/sc/desktopdefault.aspx/tabid-1192/1635_read-27193/sortby-lastname/) diploma thesis (Siggel M. Entwicklung einer schnellen Dosisberechnung auf Basis eines Pencil-Kernel Algorithmus für die Strahlentherapie mit Photonen. Diploma Thesis 2008, Universität Heidelberg):
 
 [[/images/source_penumbra.png]] [[/images/penumbra_gaussian_convolution.png]]
 
