@@ -90,5 +90,5 @@ Besides the standard approximations made by pencil beam algorithms (i.e. factori
 For the particle dose calculation there are three main possibilities to speed up computations and reduce memory consumption.
 
 1. It is possible to reduce the spatial resolution of the dose calculation in the patient CT by downsampling the CT data upon import. If you do this as a post-processing step, be aware you need to adjust the binary segmentations in the cst cell array accordingly.
-2. You can increase the variable _pln.bixelWidth_ in the [matRad script](https://github.com/e0404/matRad/blob/master/matRad.m) which effectively reduces the number of pencil beams which have to be computed approximately quadratically.
+2. You can increase the variable `pln.propStf.bixelWidth` in the [matRad script](https://github.com/e0404/matRad/blob/master/matRad.m) which effectively reduces the number of pencil beams which have to be computed approximately quadratically.
 3. You can reduce the radius around the central ray where dose is computed by adjusting the variable _lateralCutOff_ in [matRad_calcParticleDose](https://github.com/e0404/matRad/blob/master/matRad_calcParticleDose.m).
