@@ -14,7 +14,7 @@ Now the plan denotes an IMRT photon treatment plan comprised of five photon beam
 
 [[/images/PracticalTreatmentPlanning_03.png | width=750px]]
 
-By this means, we are penalizing a dose greater than 20 Gy to the core structure and a dose greater than 30 Gy to the BODY structure. In contrast, we prescribed a dose of 50 Gy to the target structure and penalize it’s under- and over-dosage equally. Please note that we have additionally defined a maximum dose constraint of 25 Gy for the core structure. This means that no single voxel in the core structure is allowed to exceed a dose value of 25 Gy. 
+By this means, we are penalizing a dose greater than 20 Gy to the core structure and a dose greater than 30 Gy to the BODY structure. In contrast, we prescribed a dose of 50 Gy to the target structure and penalized its under- and over-dosage equally. Please note that we have additionally defined a maximum dose constraint of 25 Gy for the core structure. This means that no single voxel in the core structure is allowed to exceed a dose value of 25 Gy. 
 
 4. In the next step, calculate the dose influence matrix by clicking ‘**Calc. influence Mx**’. The dose deposition of each beamlet for unit intensity is now being calculated.
 
@@ -33,8 +33,8 @@ Use the display options on the right hand side of the GUI to exploit the optimiz
 
 [[/images/PracticalTreatmentPlanning_07.png | width=750px]]
 
-8. By clicking on the ‘**Show DVH/QI**’ button, the dose volume histogram is rendered along with quality indicators in a seperate figure window. Since matRad is always optimizing the fraction-dose, you now have to check if the maximum dose constraint to the core structure is not violated. Check in the DVH and in the quality indicators if the dose to the core structure does not exceed 25 Gy / 30 fractions = 0.833 Gy per fraction.
-Explore the trade-off between target coverage and OAR sparing by (i) changing penalty and dose values and (ii) performing a re-optimzation.
+8. By clicking on the ‘**Show DVH/QI**’ button, the dose volume histogram is rendered along with quality indicators in a separate figure window. Since matRad is always optimizing the fraction-dose, you now have to check if the maximum dose constraint to the core structure is not violated. Check in the DVH and in the quality indicators if the dose to the core structure does not exceed 25 Gy / 30 fractions = 0.833 Gy per fraction.
+Explore the trade-off between target coverage and OAR sparing by (i) changing penalty and dose values and (ii) performing a re-optimization.
 
 [[/images/PracticalTreatmentPlanning_08.png | width=750px]]
 
@@ -74,7 +74,7 @@ The aim is to assess a treatment plan that fulfils the following criteria:
 *	Max dose to spinal cord < 50 Gy		
 *	No dose hot spots in normal tissue
 
-Next set the radiation mode to protons and try to comply with the criteria above.
+Next, set the radiation mode to protons and try to comply with the criteria above.
 You are free to choose the number of beams, the gantry angles, the couch angles, the penalty and the dose objectives.
 
 # Intensity modulated protontherapy (IMPT)
@@ -83,7 +83,7 @@ You are free to choose the number of beams, the gantry angles, the couch angles,
 
 [[/images/PracticalTreatmentPlanning_01.png | width=750px]]
 
-2. Next, lets define the following treatment plan parameters:
+2. Next, let's define the following treatment plan parameters:
 
 [[/images/PracticalTreatmentPlanning_13.png | width=750px]]
 
