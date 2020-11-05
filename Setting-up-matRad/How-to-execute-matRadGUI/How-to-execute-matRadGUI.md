@@ -27,20 +27,20 @@ Now the empty GUI should be opened:
 
 [[/images/GUI-Guide_emptyGUIScreenshot.png | width=650px]]
 
-If the GUI is not empty, then there is a patient already loaded in your workspace. To get an empty GUI you can clear your workspace and restart the GUI. However this is not necessary as you can simply load a new patient.
+If the GUI is not empty, then there is a patient already loaded in your workspace. To get an empty GUI you can clear your workspace and restart the GUI. However, this is not necessary as you can simply load a new patient.
 
 <a name="step3" />
 
 ## Step 3: Execute treatment planning
 
 ### Load patient data
-First you need to load the patient data. Therefore the matRad release contains the [CORT dataset](The-CORT-dataset). To import additional patient data have a look at the [DICOM import](The-dicom-import).  
+First, you need to load the patient data. Therefore, the matRad release contains the [CORT dataset](The-CORT-dataset). To import additional patient data have a look at the [DICOM import](The-dicom-import).  
 To load a patient click the **Load *.mat data**-Button in the **Workflow**-section.  
-A window should open. In the folder _phantoms_ you can find different patient files.  
+A window should open. In the folder _phantoms_, you can find different patient files.  
 [[/images/GUI-Guide_loadDataGUIScreenshot.png]]  
 
 Here you can select which patient file (*.mat) you want to load. Upon opening the *.mat file the patient data is loaded into the GUI:  
-On the right side of the GUI you should see the patient-CT with the defined VOIs. On the left side the optimization parameter table should now be filled.
+On the right side of the GUI you should see the patient-CT with the defined VOIs. On the left side, the optimization parameter table should now be filled.
 
 [[/images/GUI-Guide_loadedGUIScreenshot.png | width=650px]]
 
@@ -49,18 +49,18 @@ Now you can start to adjust the plan parameters:
  
 | 	|
 |---	|
-| The bixel width, as well as the iso center, can be adjusted but should already be set to reasonable values.  |
+| The bixel width, as well as the isocenter, can be adjusted but should already be set to reasonable values.  |
 | To set the beam directions you have to select the according gantry and couch angles. Every gantry angle defines a beam and needs a couch angle.  |
-| For the radiation mode you can choose photons, protons or carbon. |
-| If you set carbon as radiation mode you can activate the biological optimization. You can choose between an effect based optimization (_effect_) or the optimization of the RBE-weighted dose (_RBExD_). |  
-| For the radiation mode "photons" you have the option to run a MLC sequencing, where you can set the number of stratification levels and additionally you can run a direct aperture optimization. |
+| For the radiation mode, you can choose photons, protons or carbon. |
+| If you set carbon as radiation mode, you can activate the biological optimization. You can choose between an effect based optimization (_effect_) or the optimization of the RBE-weighted dose (_RBExD_). |  
+| For the radiation mode "photons", you have the option to run a MLC sequencing, where you can set the number of stratification levels and additionally you can run a direct aperture optimization. |
 
 [[/images/GUI-Guide_planParametersGUIScreenshot.png]]
 
 ### Set optimization parameters
-The optimization parameters are used to influence the outcome of the fluence optimization. Here you can set the parameters of the VOIs (e.g. min/max dose, penalty, overlap priority, etc.). For more information take a look at the [cst-cell documentation](The-cst-cell). Using the '**+**' and '**-**' buttons you can add and remove VOIs. 
+The optimization parameters are used to influence the outcome of the fluence optimization. Here you can set the parameters of the VOIs (e.g. min/max dose, penalty, overlap priority, etc.). For more information, take a look at the [cst-cell documentation](The-cst-cell). Using the '**+**' and '**-**' buttons you can add and remove VOIs. 
 
-The column 'p' (_penalty_) determines the relative weighting of the objective within the overall weighted sum objective function. The column 'Parameters' lets you specify additional parameters for given objectives. For squared over- and underdosage as well as squared deviation this simply corresponds to the reference dose level, for EUD it is the exponent. A mean dose objective does not require an additional parameter.
+The column 'p' (_penalty_) determines the relative weighting of the objective within the overall weighted sum objective function. The column 'Parameters' lets you specify additional parameters for given objectives. For squared over- and underdosage as well as squared deviation, this simply corresponds to the reference dose level, for EUD it is the exponent. A mean dose objective does not require an additional parameter.
 
 The column 'OP' (_overlap priority) is very important as it determines the assignment of voxels to structures. Consider a voxel that belongs to two structures, e.g. to the rectum and to the prostate. For the optimizer it is necessary to distinguish to which structure the voxel should belong to during optimization. If you assign priority 1 to the prostate and priority 2 to the rectum in our example, every voxel within the overlap of the two structures will be considered as prostate during optimization. If you assign priority 2 to the prostate and priority 1 to the rectum in our example, every voxel within the overlap of the two structures will be considered as rectum during optimization. Assigning the same priority to overlapping structures will result in the overlapping volume being considered for all structures. Be aware that the skin contour usually encompasses the entire patient volume. If you want to make sure that target voxels are not also considered skin voxels you need to assign a lower priority (i.e. a higher number) to the skin volume. Please check with the provided example patient data to understand this in full detail.
 
@@ -77,12 +77,12 @@ You should see a window pop up, showing a progress bar of the calculation:
 
 [[/images/GUI-Guide_dijProgressBarScreenshot.png]]  
 
-In addition the progress is displayed in the Command Window:
+In addition, the progress is displayed in the Command Window:
 
 [[/images/GUI-Guide_dijOutputScreenshot.png]]
 
 ### Execute fluence optimization
-Once the dose calculation is completed you can start the fluence optimization by clicking the **Optimize**-button in the workflow section. The iterations of the optimization are displayed in the Command Window:
+Once the dose calculation is completed, you can start the fluence optimization by clicking the **Optimize**-button in the workflow section. The iterations of the optimization are displayed in the Command Window:
  
 [[/images/GUI-Guide_fluenceOptOutputScreenshot.png]]
 
@@ -93,7 +93,7 @@ To adjust the convergence criteria you can specify the _maximum number of iterat
 <a name="step4" />
 
 ## Step 4: Visualize resulting treatment plan
-Once the fluence optimization has converged the resulting dose distribution will be displayed in the GUI. Here you can adjust the visualization parameters to display different slices/planes, use diffferent plot types, etc. ... 
+Once the fluence optimization has converged the resulting dose distribution will be displayed in the GUI. Here you can adjust the visualization parameters to display different slices/planes, use different plot types, etc. ... 
  
 [[/images/GUI-Guide_optimizedGUIScreenshot.png | width=650px]]
 
