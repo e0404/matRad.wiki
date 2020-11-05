@@ -7,7 +7,7 @@ To get a local copy of [matRad](https://github.com/e0404/matRad) you have two op
 
 <a name="getCopy1" />
 
-## Dowloading the matRad.zip folder
+## Downloading the matRad.zip folder
 
 To get a copy of matRad you can either download the *.zip folder from the [matRad repository on Github](https://github.com/e0404/matRad) or use [this link](https://github.com/e0404/matRad/archive/master.zip).
 
