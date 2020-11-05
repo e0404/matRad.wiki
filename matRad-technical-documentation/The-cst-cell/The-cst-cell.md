@@ -13,7 +13,7 @@
 |   **2**	| [**VOI name**](#VolName) | string describing the VOI |
 |   **3**	| [**VOI type**](#VolType) | Specification whether the VOI is an organ at risk (OAR), a target volume or should be ignored  |
 |   **4**	| [**Voxel indices**](#VoxInd) | Vectors containing the indices of all voxels of the CT that are covered by the VOI. Stored as a cell array of vectors (for enabling handling of multiple scenarios	|
-|   **5**	| [**Tissue parameters**](#TissParam) | Structure containing information about the tissue of the VOI and it's overlap priority |
+|   **5**	| [**Tissue parameters**](#TissParam) | Structure containing information about the tissue of the VOI and its overlap priority |
 |   **6**	| [**Dose objectives**](#DoseParam) | Cell array containing information about the functions used to calculate the objective & constraint function value |
 |   **7**       | **Precomputed Contours** | After GUI startup, this column contains precomputed contour data for display |
 
@@ -27,7 +27,7 @@ All defined VOIs are enumerated starting with 0.
 
 ## VOI name
 
-The VOI name is a string containing an organ name or a short description of the volume (e.g. 'BODY', 'Liver', 'GTV',...).
+The VOI name is a string containing an organ name or a short description of the volume (e.g. 'BODY', 'Liver', 'GTV', ...).
 
 <a name="VolType" />
 
@@ -37,15 +37,15 @@ The VOI type specifies how the volume is considered during treatment planning:
 
 | VOI type | Handling during treatment planning |
 | :---------: | :-------------------------------- |
-| _**TARGET**_ | The VOI will be covered with spot positions (protons / carbon ions) and bixels (photons)  as defined in the [stf](The-stf-struct) struct. During the fluence optimization it will be considered according to the defined [dose objectives](#DoseParam). |
-| _**OAR**_ | The VOI will not be covered with spot positions or bixels. During the fluence optimization it will be considered according to the defined [dose objectives](#DoseParam). |
+| _**TARGET**_ | The VOI will be covered with spot positions (protons / carbon ions) and bixels (photons)  as defined in the [stf](The-stf-struct) struct. During the fluence optimization, it will be considered according to the defined [dose objectives](#DoseParam). |
+| _**OAR**_ | The VOI will not be covered with spot positions or bixels. During the fluence optimization, it will be considered according to the defined [dose objectives](#DoseParam). |
 | _**IGNORED**_ | The VOI will not be considered during the treatment planning. |
 
 <a name="VoxInd" />
 
 ## Voxel indices
 
-The indices of all voxels (of the [CT-cube](The-ct-struct)) that are covered by the VOI are stored in a vector within a cell array. I.e. we store the segmetation for the VOI as a binary mask, the polygon contour data is not part of matRad's standard data sets.
+The indices of all voxels (of the [CT-cube](The-ct-struct)) that are covered by the VOI are stored in a vector within a cell array. I.e. we store the segmentation for the VOI as a binary mask, the polygon contour data is not part of matRad's standard data sets.
 As the same voxel can be covered by more than one VOI, an overlap priority (see [tissue parameters](#TissParam)) is defined to handle potential discrepancies when calculating the objective function value and generating the [stf struct](The-stf-struct).
 
 <a name="TissParam" />
@@ -85,7 +85,7 @@ New constraints or objectives can be implemented by adding a respective class de
 In the earlier version, matRad stored the objectives and constraints defined for inverse planning as an array of structs. 
 
 ### Supported objectives
-matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
+matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives are currently supported:
 
 |   Type	        |   Effect on the objective function	|
 |---	                |---	|
