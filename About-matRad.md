@@ -13,7 +13,7 @@ Please send us an <a href="mailto:matrad@dkfz.de?Subject=matRad newsletter" targ
 <li>Physical and biological base data for all required computations</li>
 </ul>
 
-<p>In particular we provide functionalities for</p>
+<p>In particular, we provide functionalities for</p>
 
 <ul>
 <li>Ray tracing</li>
