@@ -19,14 +19,14 @@ The matRad GUI consists of 6 main sections:
 <a name="workflow" />
 
 # Workflow
-In the Workflow section the patient data is initially loaded. You can also start the [dicom import](The-dicom-import) from here. After the adjustment of all parameters the dose calculation and the fluence optimization can be started from here:
+In the Workflow section, the patient data is initially loaded. You can also start the [dicom import](The-dicom-import) from here. After the adjustment of all parameters, the dose calculation and the fluence optimization can be started from here:
 
 [[/images/GUI-Guide_workflowGUIScreenshot.png ]]
 
 <a name="planParameters" />
 
 # Adjustment of the plan parameters
-In this section the plan parameters are adjusted before calculating the dose-influence-matrix.  
+In this section, the plan parameters are adjusted before calculating the dose-influence-matrix.  
 
 | Parameter  	| Description  	|
 |---	|---	|
@@ -37,7 +37,7 @@ In this section the plan parameters are adjusted before calculating the dose-inf
 | Machine  	| Actual machine name as string to identify the base data set during runtime.|
 | IsoCenter | Use this to set the iso center (in mm). |
 | # Fractions  	| Here the desired number of fractions can be specified.|
-| Biological optimization  	| For carbon ions you can apply a biological optimization. You can choose between an optimization of the biological effect ('_effect_') or the RBE-weighted dose ('_RBExD_').  	|
+| Biological optimization  	| For carbon ions, you can apply a biological optimization. You can choose between an optimization of the biological effect ('_effect_') or the RBE-weighted dose ('_RBExD_').  	|
 | Run Sequencing | Check this if you want to run a MLC sequencing. The number of stratification levels can be adjusted. |
 | Run Direct Aperture Optimization | Check this if you want to run an additional direct aperture optimization. |
 
@@ -46,21 +46,21 @@ In this section the plan parameters are adjusted before calculating the dose-inf
 <a name="optParameters" />
 
 # Adjustment of the optimization parameters
-The optimization parameters regarding the volumes of interest (VOIs) are stored in the variable _cst_. For more detailed information about the parameters stored in the cell please hava a look at the [documentation of the cst-cell array](The-cst-cell). Using the GUI you can adjust the settings. To add or delete volumes you can use the '+' and '-' buttons.
+The optimization parameters regarding the volumes of interest (VOIs) are stored in the variable _cst_. For more detailed information about the parameters stored in the cell please have a look at the [documentation of the cst-cell array](The-cst-cell). Using the GUI you can adjust the settings. To add or delete volumes you can use the '+' and '-' buttons.
 
 | Field  	| Description  	|
 |---	|---	|
-| VOI name  	| Via a drop-down menu you can select a VOI by clicking it's name.  	|
+| VOI name  	| Via a drop-down menu, you can select a VOI by clicking its name.  	|
 | VOI type  	| You can specify whether the VOI is an organ at risk (OAR) or a target volume. 	|
 | OP  	| _Overlap_. This value defines how overlapping structures are handled during optimization. Consider two structures A and B with priorities p<sub>A</sub> and p<sub>B</sub>. If A and B both include voxel i, voxel i will be treated to belong only to structure A if p<sub>A</sub> < p<sub>B</sub>. If p<sub>A</sub> = p<sub>B</sub> the voxel will be considered for both structures. An extension to more than two structures is trivial.|
-| Function  	| _Objective Function_. This field allows you to specify how the VOI will be considerd during the optimization. You can choose between _Squared Underdosing_, _Squared Overdosing_, _Squared Deviation_, _Mean Dose_, _EUD_, _Max DVH_, _Min DVH_, _DVH constraint_, _Min/Max dose constraint_ or _mean dose constraint_. You can find more detailed information about this in the section 'Dose objectives' of the page: [The cst cell](The-cst-cell)  	|
-| p  	| _Penalty_. For the objective function value a weighted sum is calculated. The penalty value corresponds to the weighting factor for this VOI with respect to the defined constraint (e.g. overdosing). By adjusting this value you can stress the importance of these constraints with respect to each other.|
-| Parameters  	| For _Squared Underdosing_, _Squared Overdosing_ and _Squared Deviation_ this value corresponds to the threshold dose above/below which the penalty will apply. For the _Mean Dose_-option this value is not needed, as the mean dose within this VOI will be minimized. For the _EUD_ method the parameter corresponds to the exponent.  	|
+| Function  	| _Objective Function_. This field allows you to specify how the VOI will be considered during the optimization. You can choose between _Squared Underdosing_, _Squared Overdosing_, _Squared Deviation_, _Mean Dose_, _EUD_, _Max DVH_, _Min DVH_, _DVH constraint_, _Min/Max dose constraint_ or _mean dose constraint_. You can find more detailed information about this in the section 'Dose objectives' of the page: [The cst cell](The-cst-cell)  	|
+| p  	| _Penalty_. For the objective function value, a weighted sum is calculated. The penalty value corresponds to the weighting factor for this VOI with respect to the defined constraint (e.g. overdosing). By adjusting this value, you can stress the importance of these constraints with respect to each other.|
+| Parameters  	| For _Squared Underdosing_, _Squared Overdosing_ and _Squared Deviation_ this value corresponds to the threshold dose above/below which the penalty will apply. For the _Mean Dose_-option, this value is not needed, as the mean dose within this VOI will be minimized. For the _EUD_ method, the parameter corresponds to the exponent.  	|
 
 <a name="visualization" />
 
 # Visualizing treatment plans
-After the optimization the treatment plan can be visualized within the GUI. Using the visualization parameters you can change the view. The radio buttons can be used to turn off/on, among others, the plotting of contours, dose (isolines) and isoline labels.
+After the optimization, the treatment plan can be visualized within the GUI. Using the visualization parameters, you can change the view. The radio buttons can be used to turn off/on, among others, the plotting of contours, dose (isolines) and isoline labels.
 
 
 [[/images/doseVisParameter.png]]
@@ -70,7 +70,7 @@ After the optimization the treatment plan can be visualized within the GUI. Usin
 | Type of plot  | Display option  | Plane  | Resulting image |
 |---|:-:|:-:|---|
 |**intensity**   |**Dose** | axial | [[/images/doseVisAxialIntensity.png]] |
-|   | | sagital | [[/images/doseVisSagitalIntensity.png]] |
+|   | | sagittal | [[/images/doseVisSagitalIntensity.png]] |
 |   | | coronal | [[/images/doseVisCoronalIntensity.png]] |
 |   |**effect** | axial | [[/images/doseVisAxialEffect.png]]  |
 |   | **RBEWeightedDose** | axial | [[/images/doseVisAxialRBExD.png]] |
