@@ -1,6 +1,6 @@
 ## Disclaimer
 
-Even though DICOM data is supposed to be highly standardized, it still features substantial variation. Consequently, it is very difficult for us to eliminate all bugs in matRad's DICOM import. As of June 2015 we have a beta version included in matRad which has been thoroughly tested using data from our center(s). We would like to remind all users to take utmost care when running matRad's DICOM import and double-check the imported CT data in the [ct-struct](The-ct\-struct) and the imported structure sets in the [cst-cell array](The-cst-cell). If you do find any bugs, help us improve matRad's DICOM import and [drop us a line](https://github.com/e0404/matRad/issues).
+Even though DICOM data is supposed to be highly standardized, it still features substantial variation. Consequently, it is very difficult for us to eliminate all bugs in matRad's DICOM import. As of June 2015, we have a beta version included in matRad which has been thoroughly tested using data from our center(s). We would like to remind all users to take utmost care when running matRad's DICOM import and double-check the imported CT data in the [ct-struct](The-ct\-struct) and the imported structure sets in the [cst-cell array](The-cst-cell). If you do find any bugs, help us improve matRad's DICOM import and [drop us a line](https://github.com/e0404/matRad/issues).
 
 ## Importing patient data
 
@@ -36,8 +36,8 @@ The result will look something like this:
 [[/images/dicomImport/dicomImportGUI_withPatients.png]]
 
 Now you can choose your patient, CT series, structure set, RT plan, and dose series. If there are several dose cubes referring to the same plan, you can decide to import just one, several, or all dose cubes.
-In the bottom left corner you can see the resolution of the chosen image series. You can adjust these values to import an interpolated cube with your specified resolution. Downsampling the CT makes sense in order to restrict matRad's memory usage. If your image series contains non-equally spaced slices, you have to specify a resolution. Another option is to use the resolution of the dose grid by activating the check box _Use RT Dose grid_ after choosing a dose series. 
-Now you can click on _Import_ and will see a waitbar pop-up.
+In the bottom left corner, you can see the resolution of the chosen image series. You can adjust these values to import an interpolated cube with your specified resolution. Downsampling the CT makes sense in order to restrict matRad's memory usage. If your image series contains non-equally spaced slices, you have to specify a resolution. Another option is to use the resolution of the dose grid by activating the check box _Use RT Dose grid_ after choosing a dose series. 
+Now you can click on _Import_ and will see a progress bar pop-up.
 
 Your command window will show you the following output:  
 [[/images/dicomImport/dicomImportGUI_Output1.png]]  
