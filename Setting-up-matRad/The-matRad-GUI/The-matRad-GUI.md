@@ -10,7 +10,7 @@ The matRad GUI consists of 6 main sections:
 | [Workflow](#workflow)  | Includes the main steps that need to be executed for treatment planning. |
 | [Plan](#planParameters)  | Here the plan parameters like beam direction and radiation mode can be selected. |
 | Command Window  	| Here the output of the Command Window is displayed inside the GUI. |
-| [Objectives & contraints](#optParameters) | Using the optimization parameters the constraints of the VOIs can be adjusted. |
+| [Objectives & constraints](#optParameters) | Using the optimization parameters the constraints of the VOIs can be adjusted. |
 | [Visualization](#visualization)  | Here the visualization can be adjusted to show different planes/slices of plot types. |
 | Viewing  | The information specified in the Visualization Parameters is displayed in this section. |
 
@@ -31,11 +31,11 @@ In this section, the plan parameters are adjusted before calculating the dose-in
 | Parameter  	| Description  	|
 |---	|---	|
 | bixel width 	| _Photons:_ width of a photon bixel. _Particles:_ lateral spot distance. Default value: 5 mm|
-| Gantry angle  	| Here the set of desired gantry angles (in degree) can be specified. For the seperation of the values you can either use ',' or a space ' '.  	|
-| Couch angle  	| Here the set of desired couch angles (in degree) can be specified. For the seperation of the values you can either use ',' or a space ' '. Make sure that you always have the same amount of couch and gantry angles.	|
+| Gantry angle  	| Here the set of desired gantry angles (in degree) can be specified. For the separation of the values you can either use ',' or a space ' '.  	|
+| Couch angle  	| Here the set of desired couch angles (in degree) can be specified. For the separation of the values you can either use ',' or a space ' '. Make sure that you always have the same amount of couch and gantry angles.	|
 | Radiation mode  	| You can choose between photons, protons and carbon ions.|
 | Machine  	| Actual machine name as string to identify the base data set during runtime.|
-| IsoCenter | Use this to set the iso center (in mm). |
+| IsoCenter | Use this to set the isocenter (in mm). |
 | # Fractions  	| Here the desired number of fractions can be specified.|
 | Biological optimization  	| For carbon ions, you can apply a biological optimization. You can choose between an optimization of the biological effect ('_effect_') or the RBE-weighted dose ('_RBExD_').  	|
 | Run Sequencing | Check this if you want to run a MLC sequencing. The number of stratification levels can be adjusted. |
