@@ -1,6 +1,6 @@
 ﻿## This is the quick setup guide for matRad
 
-To get matRad runing you have two options:
+To get matRad running you have two options:
 
 1. If you have MATLAB you can just [get a local copy of the matRad source code](How-to-get-a-local-copy). Then you have to choose whether you want to [use the matRad GUI](How-to-execute-matRadGUI) or [execute the matRad script](How-to-execute-matRad).
 
