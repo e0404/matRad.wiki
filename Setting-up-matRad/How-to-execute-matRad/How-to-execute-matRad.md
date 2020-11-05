@@ -100,7 +100,7 @@ The usage of the GUI is explained in more detail in the [matRadGUI tutorial](How
 
 __3. Generate steering file__
 
-In this section the steering file _stf_ is created and the matRad steering information is stored as a struct (see [stf-struct](The-stf-struct) for more information).
+In this section, the steering file _stf_ is created and the matRad steering information is stored as a struct (see [stf-struct](The-stf-struct) for more information).
 
 [[/images/STFScreenshot.png]]
 
@@ -112,11 +112,11 @@ The Command Window should show the progress.
 
 __4. Dose calculation__
 
-In this section the dose influence matrix _dij_ for the defined beam angles is calculated (see [dij-struct](The-dij-struct) for more information).
+In this section, the dose influence matrix _dij_ for the defined beam angles is calculated (see [dij-struct](The-dij-struct) for more information).
 
 [[/images/doseCalcScreenshot.png]]
 
-Again the progress should be shown in the Command Window.
+Again, the progress should be shown in the Command Window.
 
 [[/images/doseCalcProgScreenshot.png]]
 
@@ -124,7 +124,7 @@ Again the progress should be shown in the Command Window.
 
 __5. Fluence optimization__
 
-In this section the fluence is optimized to find the bixel  (_photons_) or spot (_protons/carbon_) weights minimizing the objective function.
+In this section, the fluence is optimized to find the bixel  (_photons_) or spot (_protons/carbon_) weights minimizing the objective function.
 
 [[/images/invPlanningScreenshot.png]]
 
@@ -146,7 +146,7 @@ When the sequencing is finished, the [result-struct](https://github.com/e0404/ma
 
 __7. Direct aperture optimization__
 
-For photon therapy the multileaf collimator sequencing can be further refined by using an experimental gradient-based direct aperture optimization algorithm, where leaf settings and aperture intensities are optimized simultaneously. Further information including references about the direct aperture optimization algorithm can be found directly in the source code or in the technical documentation about the [fluence optimization](Fluence-optimization).
+For photon therapy, the multileaf collimator sequencing can be further refined by using an experimental gradient-based direct aperture optimization algorithm, where leaf settings and aperture intensities are optimized simultaneously. Further information including references about the direct aperture optimization algorithm can be found directly in the source code or in the technical documentation about the [fluence optimization](Fluence-optimization).
 [[/images/daoScreenshot.png]]
 
 <a name="resultVis" />
@@ -166,13 +166,13 @@ If you have chosen a biological optimization, then you have several parameters t
 
 __9. Show DVH and quality indicators__
 
-In this section the dose-volume histograms (DVH) are calculated and visualized.
+In this section, the dose-volume histograms (DVH) are calculated and visualized.
 
 [[/images/DVHScreenshot.png]]
 
 [[/images/DVHVisScreenshot.png | width = 650px]]
 
-The  diagram shows the DVH and in the table you see the mean, maximum and minimum dose for every VOI. Additionally, the dose and dose-volume coefficient for several confidence levels are displayed. 
+The  diagram shows the DVH and in the table, you see the mean, maximum and minimum dose for every VOI. Additionally, the dose and dose-volume coefficient for several confidence levels are displayed. 
 
 
 
