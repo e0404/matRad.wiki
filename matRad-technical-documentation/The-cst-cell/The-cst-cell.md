@@ -36,7 +36,7 @@ The VOI name is a string containing an organ name or a short description of the 
 The VOI type specifies how the volume is considered during treatment planning:
 
 | VOI type | Handling during treatment planning |
-| :---------: | :--------------------------------: |
+| :---------: | :-------------------------------- |
 | _**TARGET**_ | The VOI will be covered with spot positions (protons / carbon ions) and bixels (photons)  as defined in the [stf](The-stf-struct) struct. During the fluence optimization it will be considered according to the defined [dose objectives](#DoseParam). |
 | _**OAR**_ | The VOI will not be covered with spot positions or bixels. During the fluence optimization it will be considered according to the defined [dose objectives](#DoseParam). |
 | _**IGNORED**_ | The VOI will not be considered during the treatment planning. |
