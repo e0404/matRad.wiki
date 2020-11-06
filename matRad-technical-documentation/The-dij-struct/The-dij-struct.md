@@ -1,10 +1,10 @@
 The dij struct holds pre calculated dose influence data for inverse planning. The individual fields contain the following information.
 
-Starting from version 3.0.0, the dose grid has been separated from the CT grid, meaning that each can have a separate resolution depending on the application. Therefore the two substructures `doseGrid` and `ctGrid` hold the following information for both the CT and the dose grid.
+Starting from version 3.0.0, the dose grid has been separated from the CT grid, meaning that each can have a separate resolution depending on the application. Therefore, the two substructures `doseGrid` and `ctGrid` hold the following information for both the CT and the dose grid.
 
 **dij.doseGrid.resolution - dij.ctGrid.resolution** 
 
-The resolution of an individual voxel in the dose/ct cube in [mm] in x-, y-, and z-direction (Note that the default value for the doseGrid resolution is 2.5mm 2.5mm 3mm  in x-, y-, and z- directions, and is not assigned equal to the ct resolution).
+The resolution of an individual voxel in the dose/ct cube in [mm] in x-, y-, and z-direction (Note that the default value for the doseGrid resolution is 2.5 mm, 2.5 mm and 3mm  in x-, y- and z- directions, and is not assigned equal to the ct resolution).
 
 **dij.doseGrid.dimensions - dij.ctGrid.dimensions** 
 
@@ -22,11 +22,11 @@ Specifies the number of beams used for dose calculation and consequently inverse
 
 **dij.numOfScenarios**
 
-Number of scenarios considered during dose calculation. Usually, only one scenario is used. In a special research mode, however, it is possible to compute dose on multiple 4D CT phases, considering iso center shifts or range uncertainties.
+Number of scenarios considered during dose calculation. Usually, only one scenario is used. In a special research mode, however, it is possible to compute dose on multiple 4D CT phases, considering isocenter shifts or range uncertainties.
 
 **dij.numOfRaysPerBeam**
 
-Specifies the number of rays per beam. For photons, this number also correponds to the number of bixels per beam. For particles however, it is also possible to have multiple spot positions with different energies at the same lateral spot position.
+Specifies the number of rays per beam. For photons, this number also corresponds to the number of bixels per beam. For particles however, it is also possible to have multiple spot positions with different energies at the same lateral spot position.
 
 **dij.totalNumOfRays**
 
@@ -55,11 +55,11 @@ Pre-computed dose influence matrix with _dij.doseGrid.numOfVoxels_ rows and _dij
 
 **dij.mAlphaDose**
 
-Pre-computed alpha*dose matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns, stored with MATLAB's built-in double precision sparse matrix format within a cell array. This matrix is only computed for biological optimization, where this information is required to compute dose-averaged alpha cubes which are in turn required for three-dimensional RBE modeling.
+Pre-computed alpha*dose matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns, stored with MATLAB's built-in double precision sparse matrix format within a cell array. This matrix is only computed for biological optimization, where this information is required to compute dose-averaged alpha cubes that are in turn required for three-dimensional RBE modeling.
 
 **dij.mSqrtBetaDose**
 
-Pre-computed sqrt(beta)*dose matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns, stored with MATLAB's built-in double precision sparse matrix format within a cell array. This matrix is only computed for biological optimization, where this information is required to compute dose-averaged alpha cubes which are in turn required for three-dimensional RBE modeling.
+Pre-computed sqrt(beta)*dose matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns, stored with MATLAB's built-in double precision sparse matrix format within a cell array. This matrix is only computed for biological optimization, where this information is required to compute dose-averaged alpha cubes that are in turn required for three-dimensional RBE modeling.
 
 _Screenshot of the dij-struct:_  
 [[/images/dij-struct.png]]
