@@ -59,47 +59,47 @@ The following properties of the pln struct can additionally be adjusted. If they
 
 Specifies the longitudinal spot spacing. Default: _3_ mm.
 
-**pln.propStf.addMargin
+**pln.propStf.addMargin**
 
 If this property is set to _true_, the target is expanded for beamlet finding. Default: _true_.
 
-**pln.propDoseCalc.doseGrid.resolution
+**pln.propDoseCalc.doseGrid.resolution**
 
 Specifies the resolution for the dose calculation. Default: x direction: _3_ mm, y direction: _3_ mm, z direction: _3_mm.
 
-**pln.propDoseCalc.defaultLateralCutOff 
+**pln.propDoseCalc.defaultLateralCutOff** 
 
 Specifies the lateral cutoff. Default: _0.995_ rel..
 
-**pln.propDoseCalc.defaultGeometricCutOff
+**pln.propDoseCalc.defaultGeometricCutOff**
 
 Specifies the geometric cutoff. Default: _50_ mm.
 
-**pln.propDoseCalc.ssdDensityThreshold
+**pln.propDoseCalc.ssdDensityThreshold**
 
 Specifies the ssd density threshold. Default: _0.05_ rel..
 
-**pln.propOpt.defaultMaxIter 
+**pln.propOpt.defaultMaxIter** 
 
 Specifies the number of maximum iterations. Default: _500_.
 
-**pln.propMC.ompMC_defaultHistories
+**pln.propMC.ompMC_defaultHistories**
 
 Specifies the number of particles simulated per pencil beam photon Monte Carlo calculation ompMC. Default: _1e6_.
 
-**pln.propMC.ompMC_outputVariance
+**pln.propMC.ompMC_outputVariance**
 
 If it is set to _true_, variance scoring for MCsquare is not supported for the photon Monte Carlo calculation ompMC. Default: _false_.
 
-**pln.propMC.MCsquare_defaultHistories
+**pln.propMC.MCsquare_defaultHistories**
 
 Specifies the number of particles simulated per pencil beam for the proton Monte Carlo calculation MCsquare. Default: _1e6_.
 
-**pln.propMC.direct_defaultHistories
+**pln.propMC.direct_defaultHistories**
 
 Specifies the number of particles simulated per pencil beam for the Monte Carlo calculation when bypassing the dij calculation. Default: _2e4_.
 
-**pln.disableGUI
+**pln.disableGUI**
 
 If this value is set to _true_, matRadGUI is disabled. Default: _false_.
 
