@@ -43,11 +43,11 @@ Lists the bixel number in an individual beam for all columns in the precomputed 
 
 **dij.rayNum**
 
-Lists the ray number in an individual beam for all columns in the precomputed influence data.  Together with _dij.bixelNum_ and _dij.beamNum_ this information facilitates an easy assignment of columns of the influence data to the [stf struct](The-stf-struct)
+Lists the ray number in an individual beam for all columns in the precomputed influence data.  Together with _dij.bixelNum_ and _dij.beamNum_ this information facilitates an easy assignment of columns of the influence data to the [stf struct](The-stf-struct).
 
 **dij.beamNum**
 
-Lists the beam number for all columns in the precomputed influence data.  Together with _dij.bixelNum_ and _dij.rayNum_ this information facilitates an easy assignment of columns of the influence data to the [stf struct](The-stf-struct)
+Lists the beam number for all columns in the precomputed influence data.  Together with _dij.bixelNum_ and _dij.rayNum_ this information facilitates an easy assignment of columns of the influence data to the [stf struct](The-stf-struct).
 
 **dij.physicalDose**
 
