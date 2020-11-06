@@ -1,5 +1,5 @@
 The optimization output is declared as _resultGUI_ and contains at least two fields. The first field _w_ contains the optimized weights and the second field specified as _physicalDose_ holds the physical dose cube in ct dimensions N<sub>x</sub> &times; N<sub>y</sub> &times; N<sub>z</sub> (_N<sub>x, y and z</sub> = number of voxels in x-, y- and z-direction_).
-Each field in the _resultGUI_ struct can be easily accessed via MATLAB's dot-operator. For instance _resultGUI.w_ outputs the fluence weight vector.
+Each field in the _resultGUI_ struct can be easily accessed via MATLAB's dot-operator. For instance, _resultGUI.w_ outputs the fluence weight vector.
 
 In case of performing a biological optimization using carbon ions, the _resultGUI_ struct holds several additional cubes as fields:
 * _resultGUI.effect_ - represents the biological effect cube
