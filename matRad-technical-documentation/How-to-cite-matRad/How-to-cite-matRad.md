@@ -1,4 +1,4 @@
-The main citation for matRad is [Development of the open-source dose calculation and optimization toolkit matRad](https://www.ncbi.nlm.nih.gov/pubmed/28370020) which details the development process of matRad and provides a detailed evaluation of the dose calculation and optimization engine.
+The main citation for matRad is [Development of the open-source dose calculation and optimization toolkit matRad](https://www.ncbi.nlm.nih.gov/pubmed/28370020), which details the development process of matRad and provides a detailed evaluation of the dose calculation and optimization engine.
 
 The first paper about matRad was submitted to the [2015 world congress on medical physics & biomedical engineering](http://wc2015.org/) by Eduardo Cisternas Jimenéz:
 [matRad – a multi-modality open source 3D treatment planning toolkit](https://github.com/e0404/matRad/wiki/documents/matRad_Full_Paper_Eduardo.pdf).
@@ -8,7 +8,7 @@ In addition, a joint open-source paper about matRad focusing on educational purp
 
 ## Citing matRad
 
-For references in scientific publications please use the following citation
+For references in scientific publications, please use the following citation
 
 [matRad - Wieser2017 (plain text - . txt)](https://github.com/e0404/matRad/wiki/documents/Wieser2017.txt)  
 [matRad - Wieser2017 (BibTeX - .bib)](https://github.com/e0404/matRad/wiki/documents/Wieser2017.bib)  
