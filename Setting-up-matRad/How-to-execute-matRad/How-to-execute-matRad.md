@@ -140,7 +140,7 @@ For photon IMRT the application of a multileaf collimator is necessary. By seque
 
 [[/images/sequencingScreenshot.png]]
 
-When the sequencing is finished, the [result-struct](https://github.com/e0404/matRad/wiki/The-resultGUI-struct) is updated.
+When the sequencing is finished, the [result struct](https://github.com/e0404/matRad/wiki/The-resultGUI-struct) is updated.
 
 <a name="DAO" />
 
