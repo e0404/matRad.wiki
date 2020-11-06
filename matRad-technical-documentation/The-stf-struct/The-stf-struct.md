@@ -34,7 +34,7 @@ _Screenshot of the stf.ray substructure:_
 
 <a name="energy" />
 
-### stf.ray.energy substructure
+## stf.ray.energy substructure
 
 The _stf.ray.energy_ substructure contains all energy values for the spots along the specified ray. If the radiation mode _'Photons'_ was selected, it will be set to _NaN_.
 
