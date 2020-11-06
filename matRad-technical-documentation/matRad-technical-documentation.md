@@ -52,4 +52,4 @@ Resulting dose distribution, RBE cube etc..
 
 **[DICOM import](The-dicom-import)**
 
-**[Minimum system requirements](min-sys-requirements)**
+**[Minimum system requirements](Minimum-System-Requirements)**
