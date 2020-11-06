@@ -1,4 +1,4 @@
-This page describes the format and the variables as part of the particle base data files [protons_Generic.mat](https://github.com/e0404/matRad/blob/master/basedata/protons_Generic.mat) and [carbon_Generic.mat](https://github.com/e0404/matRad/blob/master/basedata/carbon_Generic.mat). The base data is stored using Matlab's structure format. The first sub level of the structure 'machine' contains two fields named 'meta' and 'data' which are explained separately next.
+This page describes the format and the variables as part of the particle base data files [protons_Generic.mat](https://github.com/e0404/matRad/blob/master/basedata/protons_Generic.mat) and [carbon_Generic.mat](https://github.com/e0404/matRad/blob/master/basedata/carbon_Generic.mat). The base data is stored using MATLAB's structure format. The first sub level of the structure 'machine' contains two fields named 'meta' and 'data' which are explained separately next.
 ***
 # machine.meta
 Stores relevant isolated meta information describing the actual base data file that does not fit into the machine.data structure.
