@@ -19,7 +19,7 @@ The resolution specifies the size of each voxel in x-, y-, and z-direction in [m
 
 ## ct.cubeDim
 
-Number of voxels in x-, y- and z-direction N<sub>x</sub>, N<sub>y</sub>, N<sub>z</sub>.
+Number of voxels in x-, y- and z-direction (N<sub>x</sub>, N<sub>y</sub>, N<sub>z</sub>).
 
 <a name="numOfCtScen"/>
 
