@@ -2,13 +2,13 @@ The goal of the fluence optimization is to find a set of bixel/spot weights whic
 
 For mathematical optimization, these clinical objectives and constraints have to be translated into mathematical objectives and constraints. matRad supports the mathematical optimization of a weighted sum of objetives to help finding an optimal trade-off between adequate target coverage and normal tissue sparing for an individual patient as well as the formulation of constraints. The individual objectives and constraints are defined per structure, can be chosen by the user and include, among others:
 
-* squared overdosage objective,
-* squared underdosage objective,
-* squared dose deviation objective,
-* mean dose objective,
-* equivalent uniform dose objective,
-* min/max dose constraints, 
-* DVH point objectives and constraints.
+* squared overdosage objective
+* squared underdosage objective
+* squared dose deviation objective
+* mean dose objective
+* equivalent uniform dose objective
+* min/max dose constraints 
+* DVH point objectives and constraints
 
 The overall fluence optimization process is coordinated by the matRad function [matRad_fluenceOptimization.m](https://github.com/e0404/matRad/blob/master/matRad_fluenceOptimization.m). 
 
