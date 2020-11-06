@@ -35,11 +35,11 @@ Geometric distances from the lateral distances to the central ray are computed b
 
 matRad uses a singular value decomposed pencil beam algorithm implemented according to [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070). The functionalities are organized in the matRad functions [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m) and [matRad_calcPhotonDoseBixel](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDoseBixel.m).
 
-The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influence matrix in the [dij struct](https://github.com/e0404/matRad/wiki/The-dij-struct) using matlab's built-in double precision sparse matrix format.
+The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influence matrix in the [dij struct](https://github.com/e0404/matRad/wiki/The-dij-struct) using MATLAB's built-in double precision sparse matrix format.
 
 ### Base data
 
-The necessary measured base data, namely the kernel functions as described by [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070) are supplied for a 6MV linac and stored in [photons_Generic.mat](https://github.com/e0404/matRad/blob/master/basedata/photons_Generic.mat) as matlab piecewise polynomial.
+The necessary measured base data, namely the kernel functions as described by [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070) are supplied for a 6MV linac and stored in [photons_Generic.mat](https://github.com/e0404/matRad/blob/master/basedata/photons_Generic.mat) as MATLAB piecewise polynomial.
 
 matRad's photon dose engine is calibrated such that a bixel intensity of all ones, i.e., w = ones(stf.totalNumOfBixels,1), yields a dose of roughly 1Gy in 5cm depth for a 5cm by 5cm field at SSD = 900mm. If you want to reproduce this, you can download a set of stf and pln structures that work with the TG119 phantom [here](https://raw.githubusercontent.com/wiki/e0404/matRad/resources/TG119absDosNorm.mat).
 
@@ -67,7 +67,7 @@ For the photon dose calculation there are three main possibilities to speed up c
 
 matRad facilitates a conventional pencil beam model for particle dose calculations similar to the work of [Hong et al. (1996)](http://iopscience.iop.org/0031-9155/41/8/005/). The dose at a particular voxel is given as the product of a depth dependent part and a lateral part. For the depth dependent part, matRad uses tabulated depth dose curves for individual particle energies. For lateral beam broadening, matRad uses a depth-dependent sigma of a Gaussian profile, which is also tabulated versus depth for all available beam energies.
 
-The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influence matrix in the [dij struct](https://github.com/e0404/matRad/wiki/The-dij-struct) using matlab's built-in double precision sparse matrix format.
+The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influence matrix in the [dij struct](https://github.com/e0404/matRad/wiki/The-dij-struct) using MATLAB's built-in double precision sparse matrix format.
 
 ### &#945;- and &#946;-matrix pre-computations
 
