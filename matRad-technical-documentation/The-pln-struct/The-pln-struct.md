@@ -19,11 +19,11 @@ Starting from Version 3.0.0, the pln holds the meta information in two separate 
 
 **pln.propStf.gantryAngles**
 
-Specifies the gantry angles as matlab vector according to the [matRad coordinate system](The-matRad-coordinate-system). 
+Specifies the gantry angles as MATLAB vector according to the [matRad coordinate system](The-matRad-coordinate-system). 
 
 **pln.propStf.couchAngles**
 
-Specifies the couch angles as matlab vector according to the [matRad coordinate system](The-matRad-coordinate-system). 
+Specifies the couch angles as MATLAB vector according to the [matRad coordinate system](The-matRad-coordinate-system). 
 
 **pln.propStf.bixelWidth**
 
