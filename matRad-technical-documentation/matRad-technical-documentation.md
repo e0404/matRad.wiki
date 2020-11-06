@@ -20,7 +20,7 @@ Information about the individual modules is given in the following subsections:
 
 <a name="variables" />
 
-## [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]'s most important Matlab variables
+## [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]'s most important MATLAB variables
 
 **[pln-struct](The-pln\-struct)**
 Treatment plan information 
