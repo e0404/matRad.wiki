@@ -6,7 +6,7 @@ It is recommended to use matRad with the latest stable release of [[ GNU Octave 
 
 By default, Octave is distributed with 32-bit indexing. GNU Octave can also be compiled from source with 64-bit indexing. However, building Octave with 64-bit indexing is rather laborious requiring the compilation of several external libraries to enable 64-bit indexing. [[ Click here | https://www.gnu.org/software/octave/doc/v4.2.0/Compiling-Octave-with-64_002dbit-Indexing.html ]] for further details on how to compile GNU Octave with 64-bit indexing. Notice that the 64-bit indexing option of Octave is still experimental and that special care should be taken when linking the libraries to avoid segmentation faults.
 
-While matRad can be used with Octave compiled either with 32-bit or 64-bit indexing, some clinically-relevant treatment planning scenarios may require an influence matrix which exceeds the maximum array size available with 32-bit indexing.
+While matRad can be used with Octave compiled either with 32-bit or 64-bit indexing, some clinically relevant treatment planning scenarios may require an influence matrix, which exceeds the maximum array size available with 32-bit indexing.
 
 ## Installing Ipopt
 
