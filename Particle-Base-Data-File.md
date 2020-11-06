@@ -17,7 +17,7 @@ This field is a two-dimensional array and holds a look up table which describes 
 # machine.data
 This subfield contains an array of structures holding the corresponding depth-dependent physical and (biological) beam properties for each initial beam energy.
 ### machine.data.energy 
-initial beam energy in MeV/u
+Initial beam energy in MeV/u.
 ### machine.data.depths 
 Depth values stored on an irregular grid in [mm] (higher resolution around the peak). All depth-dependent data like (Z, sigma) are stored exactly on these depth positions.
 ### machine.data.peakPos
@@ -27,12 +27,16 @@ This field allows to consider a pencil beam offset caused by passive beam line e
 ### machine.data.Z
 This field holds the integrated depth dose profiles of the corresponding radiation modality. Regarding units, we refer to the base data section in the section [Dose influence matrix calculation](https://github.com/e0404/matRad/wiki/Dose-influence-matrix-calculation).
 ### machine.data.sigma 
-(for a single Gaussian lateral beam model) Lateral beam broadening of the particle pencil beam in water. Hint: The first sigma value for depth 0 [mm] should be set to 0 [mm] because the initial beam width at the patient surface is modeled via machine.data.initFocus and covered later in this wiki page.
+(for a single Gaussian lateral beam model) 
+Lateral beam broadening of the particle pencil beam in water. Hint: The first sigma value for depth 0 [mm] should be set to 0 [mm] because the initial beam width at the patient surface is modeled via machine.data.initFocus and covered later in this wiki page.
 ### machine.data.sigma1 
-(for double Gaussian lateral beam model) Lateral beam broadening of the particle pencil beam in water of the narrow Gaussian component. Again, the first sigma1 value for depth 0 [mm] should be set to 0 [mm].
+(for double Gaussian lateral beam model) 
+Lateral beam broadening of the particle pencil beam in water of the narrow Gaussian component. Again, the first sigma1 value for depth 0 [mm] should be set to 0 [mm].
 ### machine.data.sigma2 
-(for double Gaussian lateral beam model) Lateral beam broadening of the particle pencil beam in water of the broad Gaussian component.
+(for double Gaussian lateral beam model) 
+Lateral beam broadening of the particle pencil beam in water of the broad Gaussian component.
 ### machine.data.w 
-(for double Gaussian lateral beam model) Relative weight between the narrow (sigma1) and the broad (sigma) Gaussian component.
+(for double Gaussian lateral beam model) 
+Relative weight between the narrow (sigma1) and the broad (sigma) Gaussian component.
 ### machine.data.initFocus
 Let numFoci be the number of available focus indices and machine.data.initFocus hold three subfields named 'dist', 'sigma' and 'SisFWHMAtIso' of the following dimensions numFoci x N, numFoci x N and numFoci x 1 whereas N indicates the number of values used in the look up table. SisFWHMAtIso describes for each focus index the initial FWHM at isocenter. In contrast, 'dist' and 'sigma' depict a look up table to model the particle beam spread in air. In the generic proton and carbon base data set we do not model beam widening in air from the beam nozzle to the patient surface (although the code is capable of). Therefore, machine.data.initFocus(1).sigma is a constant value over a distance from 0 to 20000 [mm].
