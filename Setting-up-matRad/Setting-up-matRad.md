@@ -14,7 +14,9 @@ Steps for installation:
 2. Run the respective installer for your system
 
 **Windows:** Run the downloaded executable installer
+
 **Linux:** Run the executable install script. Make sure that the *.install file has executable permissions.
+
 **Mac:** Here we provide a dmg containing the installer (Since the installer is not apple-certified, you might explicitly launch it from the terminal or by right-click and then open).
 
 After that, you should be guided through the installation process.
@@ -22,6 +24,7 @@ Note that the installers will want to download the "Matlab Runtime" from Mathwor
 
 3. Run matRad:
 **Windows:** Just like with every other progam, you should have a desktop icon.
+
 **Linux & Mac:** To start matRad, you can use the provided run_matRad.sh script from the terminal. It requries one argument which gives the path to the installed Matlab-Runtime. Refer to the readme_linux.txt and readme_mac.txt in your installation directory for more information.
 
 ### 3. Patient/Phantom files
