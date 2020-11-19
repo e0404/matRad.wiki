@@ -23,6 +23,7 @@ After that, you should be guided through the installation process.
 Note that the installers will want to download the "Matlab Runtime" from Mathworks in the process. The runtime is quite large (~2GB) and is required to run compiled deployed applications written in Matlab.
 
 3. Run matRad:
+
 **Windows:** Just like with every other progam, you should have a desktop icon.
 
 **Linux & Mac:** To start matRad, you can use the provided run_matRad.sh script from the terminal. It requries one argument which gives the path to the installed Matlab-Runtime. Refer to the readme_linux.txt and readme_mac.txt in your installation directory for more information.
