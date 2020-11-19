@@ -11,6 +11,19 @@ If you do not have MATLAB installed on your PC you are restricted to use matRad'
 Steps for installation:
 1.  Download the matRad installer for your system ([Win64](https://github.com/e0404/matRad/releases/download/2.10.0/matRad_installerWin64_v2.10.0.exe), [Mac64](https://github.com/e0404/matRad/releases/download/2.10.0/matRad_installerMac64_v2.10.0.dmg), [Linux64](https://github.com/e0404/matRad/releases/download/2.10.0/matRad_installerLinux64_v2.10.0.install))
 
+2. Run the respective installer for your system
+
+Windows: Run the downloaded executable installer
+Linux: Run the executable install script. Make sure that the *.install file has executable permissions.
+Mac: Here we provide a dmg containing the installer (Since the installer is not apple-certified, you might explicitly launch it from the terminal or by right-click and then open).
+
+After that, you should be guided through the installation process.
+Note that the installers will want to download the "Matlab Runtime" from Mathworks in the process. The runtime is quite large (~2GB) and is required to run compiled deployed applications written in Matlab.
+
+3. Run matRad:
+* Windows: Just like with every other progam, you should have a desktop icon.
+* Linux & Mac: To start matRad, you can use the provided run_matRad.sh script from the terminal. It requries one argument which gives the path to the installed Matlab-Runtime. Refer to the readme_linux.txt and readme_mac.txt in your installation directory for more information.
+
 ### 3. Patient/Phantom files
 The patient files should be included with the installer and will be installed into the desired location. For windows, for example, they can be found within the "application" folder of the chosen installation directory. Moreover, we also provide extra links to the open source patient files stored in matRad's native *.mat format for a [head and neck case](https://github.com/e0404/matRad/blob/master/phantoms/HEAD_AND_NECK.mat), a [liver case](https://github.com/e0404/matRad/blob/master/phantoms/LIVER.mat), a [prostate case](https://github.com/e0404/matRad/blob/master/phantoms/PROSTATE.mat), a [box phantom](https://github.com/e0404/matRad/blob/master/phantoms/BOXPHANTOM.mat), and AAPM's [TG119 phantom](https://github.com/e0404/matRad/blob/master/phantoms/TG119.mat). Otherwise you need to start with a [DICOM import of your own patient data](The-dicom-import).
 
