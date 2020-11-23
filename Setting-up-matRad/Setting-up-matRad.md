@@ -9,7 +9,7 @@ If you have MATLAB you can just [get a local copy of the matRad source code](How
 If you do not have MATLAB installed on your PC you are restricted to use matRad's standalone application. For this option a MATLAB installation is not required. The installer is available for Windows, Mac and Linux [with the latest matRad release](https://github.com/e0404/matRad/releases/latest). 
 
 Steps for installation:
-1.  Download the matRad installer of the latest [Release](https://github.com/e0404/matRad/releases) to your system ([Win64](https://github.com/e0404/matRad/releases/download/v2.10.1/matRad_installerWin64_v2.10.1.exe), [Mac64](https://github.com/e0404/matRad/releases/download/v2.10.1/matRad_installerMac64_v2.10.1.dmg), [Linux64](https://github.com/e0404/matRad/releases/download/v2.10.1/matRad_installerLinux64_v2.10.0.install))
+1.  Download the matRad installer of the latest [Release](https://github.com/e0404/matRad/releases) to your system ([Win64](https://github.com/e0404/matRad/releases/download/v2.10.1/matRad_installerWin64_v2.10.1.exe), [Mac64](https://github.com/e0404/matRad/releases/download/v2.10.1/matRad_installerMac64_v2.10.1.dmg), [Linux64](https://github.com/e0404/matRad/releases/download/v2.10.1/matRad_installerLinux64_v2.10.1.install))
 
 2. Run the respective installer for your system
 
