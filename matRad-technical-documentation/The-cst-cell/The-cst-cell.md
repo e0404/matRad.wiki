@@ -55,7 +55,7 @@ As the same voxel can be covered by more than one VOI, an overlap priority (see 
 
 |  Field 	|  Description 	|
 | :---:	| :---	|
-| **Tissue class** 	| The [base data file](Particle-Base-Data-File) contains depth-dependent &#945;- and &#946;- values, which are different depending on the tissue class. This parameter defines the tissue class of the VOI. |
+| **TissueClass** 	| The [base data file](Particle-Base-Data-File) contains depth-dependent &#945;- and &#946;- values, which are different depending on the tissue class. This parameter defines the tissue class of the VOI. |
 | **&#945;<sub>X<sub/>** | &#945; is the linear parameter of the linear-quadratic model, here the constant value for a photon irradiation is given. It is used to check the consistency of the [base data file](Particle-Base-Data-File) and the [cst](The-cst-cell) settings, and to calculate the reference effect in the biological objective function. |
 | **&#946;<sub>X<sub/>** | &#946; is the quadratic parameter of the linear-quadratic model, here the constant value for a photon irradiation is given. It is used to check the consistency of the [base data file](Particle-Base-Data-File) and the [cst](The-cst-cell) settings, and to calculate the reference effect in the biological objective function. |
 | **Priority** | The overlap priority defines to which VOI a voxel belongs, if there are several VOIs covering the same voxel. If the overlap priority is the same for two VOIs, "overlapping" voxels are considered twice (once for each VOI) during the calculation of the objective function value. Lowest Priority value means the organ overlaps all other organs. |
