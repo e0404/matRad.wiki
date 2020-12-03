@@ -33,7 +33,7 @@ Geometric distances from the lateral distances to the central ray are computed b
 
 ### Dose calculation algorithm
 
-matRad uses a singular value decomposed pencil beam algorithm implemented according to [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070). The functionalities are organized in the matRad functions [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m) and [matRad_calcPhotonDoseBixel](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDoseBixel.m).
+matRad uses a singular value decomposed pencil beam algorithm implemented according to [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070). The functionalities are organized in the matRad functions [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m) and [matRad_calcPhotonDoseBixel](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDoseBixel.m). A more detailed description of the inner workings of the algorithm can also be found in the diploma thesis of Martin Siggel "Entwicklung einer schnellen Dosisberechnung auf Basis eines Pencil-Kernel Algorithmus für die Strahlentherapie mit Photonen" (Universität Heidelberg, 2008) which is available for download [here](https://raw.githubusercontent.com/wiki/e0404/matRad/resources/DiplomaMartinSiggel.pdf).
 
 The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influence matrix in the [dij struct](https://github.com/e0404/matRad/wiki/The-dij-struct) using MATLAB's built-in double precision sparse matrix format.
 
@@ -47,7 +47,7 @@ matRad's photon dose engine is calibrated such that a bixel intensity of all one
 
 For the photon dose calculation, we assume a uniform primary fluence. While this should not have any impact on the resulting dose distributions, as we allow for intensity-modulation, this reduces the computation time because we only have to perform one convolution and we can compute the individual contributions from different bixels with the same kernel matrices (kernel1Mx, kernel2Mx, kernel3Mx). An extension to inhomogeneous primary fluences is easily possible.
 
-To model a virtual photon source with finite size, the primary fluence is convolved with a Gaussian filter. The size of this filter is determined by the measured penumbra at isocenter, which is related to the source size as depicted in the following images from [Martin Siggel's](https://www.dlr.de/sc/desktopdefault.aspx/tabid-1192/1635_read-27193/sortby-lastname/) diploma thesis (Siggel M. Entwicklung einer schnellen Dosisberechnung auf Basis eines Pencil-Kernel Algorithmus für die Strahlentherapie mit Photonen. Diploma Thesis 2008, Universität Heidelberg):
+To model a virtual photon source with finite size, the primary fluence is convolved with a Gaussian filter. The size of this filter is determined by the measured penumbra at isocenter, which is related to the source size as depicted in the following images from [Martin Siggel](https://www.dlr.de/sc/desktopdefault.aspx/tabid-1192/1635_read-27193/sortby-lastname/)'s ([Siggel M. Entwicklung einer schnellen Dosisberechnung auf Basis eines Pencil-Kernel Algorithmus für die Strahlentherapie mit Photonen. Diploma Thesis 2008, Universität Heidelberg](https://raw.githubusercontent.com/wiki/e0404/matRad/resources/DiplomaMartinSiggel.pdf)):
 
 [[/images/source_penumbra.png]] [[/images/penumbra_gaussian_convolution.png]]
 
