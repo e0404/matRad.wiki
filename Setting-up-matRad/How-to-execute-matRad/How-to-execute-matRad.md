@@ -14,7 +14,7 @@ If you prefer to only use the GUI to execute matRad, check out the [matRadGUI tu
 To use matRad you need to open the matRad folder in MATLAB.
 Open MATLAB and navigate to the location of the files; if you have cloned the repository, it is most likely located in your local Github folder (e.g._'C:\Users\username\Documents\GitHub\matRad'_).
 
-Inside the matRad folder there are several MATLAB functions used to run matRad, named _matRad_*.m_, and _*.mat_ files containing base data and exemplary patient data sets.
+Inside the matRad folder there are several MATLAB functions used to run matRad, named _matRad*.m_, and _*.mat_ files containing base data and exemplary patient data sets.
 The main script to run matRad is called [matRad.m](https://github.com/e0404/matRad/blob/master/matRad.m). It can be executed section by section.
 
 <a name="step2" />
