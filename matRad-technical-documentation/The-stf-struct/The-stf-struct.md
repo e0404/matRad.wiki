@@ -26,13 +26,13 @@ The _stf.ray_ substructure contains the information about the position and orien
 _Screenshot of the stf.ray substructure:_  
 [[/images/stfStructRayScreenshot.png]]
 
-| Field  	| Description  	|
-|:---:	| ---	|
-|  **ray position** _(beam's eye view)_	| source point of the ray from the beam's eye view.  	|
-|  **target point** _(beam's eye view)_	| target point of the ray from the beam's eye view.  	|
-|  **ray position** _(LPS-coordinates)_ | source point of the ray in the [LPS coordinate system.](The-matRad-coordinate-system)  	|
-|  **target point** _(LPS-coordinates)_ | target point of the ray in the [LPS coordinate system.](The-matRad-coordinate-system)  	|
-|  [**energy**](#energy)| _Photons_: NaN. _Particles_: Energy values of the dose spots along the ray. The number of energies corresponds to the [number of bixels per ray](#numOfBixels). 	|
+| Field  	| code | Description  	|
+|:---: | ---	| ---	|
+|  **ray position** _(beam's eye view)_	| `rayPos_bev` |  Point where the ray crosses the isocenter plane in the beam's eye view.  	|
+|  **target point** _(beam's eye view)_	| `targetPoint_bev` | target point of the ray from the beam's eye view. The target point extends the ray from source to rayPos_bev to behind the patient for use in rayTracing. | 
+|  **ray position** _(LPS-coordinates)_ | `rayPos` |  rayPos_bev in the [LPS coordinate system.](The-matRad-coordinate-system)  	|
+|  **target point** _(LPS-coordinates)_ | `targetPoint` |  targetPoint_bev in the [LPS coordinate system.](The-matRad-coordinate-system)  	|
+|  [**energy**](#energy) | `energy` |  _Photons_: Single value (max. LINAC energy). _Particles_: Energy values of the dose spots along the ray. The number of energies corresponds to the [number of bixels per ray](#numOfBixels). 	|
 
 <a name="energy" />
 
