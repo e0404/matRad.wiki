@@ -50,11 +50,12 @@ Please send us an <a href="mailto:matrad@dkfz.de?Subject=matRad newsletter" targ
 <li>Thomas Klinge (<a href="http://www.dkfz.de">DKFZ</a>)</li>
 <li>Andrea Mairani (<a href="http://www.cnao.it/">CNAO</a>/<a href="http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&amp;L=1">HIT</a>)</li>
 <li>Henning Mescher (<a href="http://www.dkfz.de">DKFZ</a>)</li>
-<li>Hans-Peter Wieser (<a href="http://www.dkfz.de">DKFZ</a>)</li>
+<li>Niklas Wahl (<a href="http://www.dkfz.de">DKFZ</a>)</li>
+<li>Hans-Peter Wieser (<a href="http://www.dkfz.de">DKFZ</a>, now LMU)</li>
 <li>Peter Ziegenhein (<a href="http://www.icr.ac.uk/">ICR</a>)</li>
 </ul>
 
-<p>We are actively looking for beta testers that can provide external feedback on our code and developers that would like to take an active role in the future. Do not hesitate and <a href="mailto:matrad@dkfz.de?Subject=matRad" target="_top">get in touch</a>.</p>
+<p>We are actively looking for beta testers that can provide external feedback on our code and developers that would like to take an active role in the future. Do not hesitate and <a href="mailto:contact@matrad.org" target="_top">get in touch</a>.</p>
 
 <h2>
 <a id="license-and-disclaimer" class="anchor" href="#license-and-disclaimer" aria-hidden="true"><span class="octicon octicon-link"></span></a>License and disclaimer</h2>
