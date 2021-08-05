@@ -12,8 +12,8 @@ For mathematical optimization, these clinical objectives and constraints have to
 
 The overall fluence optimization process is coordinated by the matRad function [matRad_fluenceOptimization.m](https://github.com/e0404/matRad/blob/master/matRad_fluenceOptimization.m). 
 
-### Since Version 3.0.0
-_Since version 3.0.0 objectives and constraints are implemented with an object oriented approach. For the old format, see further down below._
+### Since Version 2.10.0
+_Since version 2.10.0 objectives and constraints are implemented with an object oriented approach. For the old format, see further down below._
 At the moment, matRad allows for objectives and constraints based on dose. Each objective and constraint is defined in a class, found in the optimization/+DoseObjectives & optimization/+DoseConstraints. This enables the easy implementation of new (dose-based) constraints & objectives by writing your own class, inheriting from ``matRad_DoseObjective`` or ``matRad_DoseConstraint``, and implementing the therein declared interface, i.e. the parameter definition, and respective objective/constraint function and its gradient/jacobian.
 New objectives/constraints are then automatically recognized also in the GUI.
 
@@ -21,7 +21,7 @@ This is extended to the implementation of optimization problems and optimizers. 
 Optimizers can be changed by setting ``pln.propOpt.optimizer``.
 The ``matRad_OptimizationProblem`` class also enables to implement advanced planning problems, like direct aperture optimization as implemented in ``matRad_OptimizationProblemDAO``.
 
-### Before Version 3.0.0
+### Before Version 2.10.0
 The objectives and constraints are stored as an [dose objective struct](https://github.com/e0404/matRad/wiki/The-cst-cell#DoseParam) within the [cst cell](https://github.com/e0404/matRad/wiki/The-cst-cell). The objectives and constraints can be set including all necessary parameters via the [matRad GUI](https://github.com/e0404/matRad/wiki/How-to-execute-matRadGUI#set-optimization-parameters). All functions involved in the optimization process are located in a subfolder called "optimization" within the matRad root folder. matRad relies on the [IPOPT](https://www.coin-or.org/Ipopt/) package for large scale non-linear optimization which is included via a MEX file. IPOPT requires call back functions for objective function, gradient, constraint, and Jacobian evaluation. We use the wrapper functions matRad_objFuncWrapper.m, matRad_gradFuncWrapper.m, matRad_constFuncWrapper.m, and matRad_jacobFuncWrapper.m to coordinate the evaluation of all defined objectives and constraints.
 
 ## Optimization based on dose, effect, and RBE weighted dose
