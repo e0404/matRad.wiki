@@ -8,6 +8,6 @@
 
 
 - [ [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 12px]]-website][1]
-- [**FAQ  &  Troubleshooting**](FAQ) 
+- [**FAQ  &  Troubleshooting**](FAQ  &  Troubleshooting) 
 
 [1]: https://e0404.github.io/matRad/
