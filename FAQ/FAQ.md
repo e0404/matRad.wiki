@@ -14,7 +14,7 @@ Generating your own custom HLUT table can therefore be done in two ways, either 
 
 ### Why is the matRad GUI slow (macOS) ?
 This issue may be caused by conflicts between MATLAB and window-snapping apps on macOS (Rectangle, BetterTouchTool, Magnet etc.). 
-This can be remedied by quitting the app or disabling the "Window Snapping " feature then restarting MATLAB.
+May be remedied by quitting the app or disabling the "Window Snapping " feature then restarting MATLAB.
 
 For further information refer to : 
 * [matRad Issue #550](https://github.com/e0404/matRad/issues/550)
