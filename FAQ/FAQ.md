@@ -1,6 +1,6 @@
 ### How can I model custom particle machines in matRad ###
 
-Therefore you need to provide your own base data file according to our examples (*proton_Generic.mat*, *carbon_Generic.mat*). More information about the format is summarized in [this wiki page](https://github.com/e0404/matRad/wiki/Particle-Base-Data-File).
+You need to provide your own base data file according to our examples (*proton_Generic.mat*, *carbon_Generic.mat*). More information about the format is summarized in [this wiki page](https://github.com/e0404/matRad/wiki/Particle-Base-Data-File).
 
 
 ### How can I use a custom HLUT table in matRad?
@@ -12,3 +12,11 @@ matRad has the following procedure for reading HU lookup tables via [matRad_load
 
 Generating your own custom HLUT table can therefore be done in two ways, either making a custom file with the mentioned naming convention or changing the default tables provided by matRad (not recommended).
 
+### Why is the matRad GUI slow (macOS) ?
+This issue may be caused by conflicts between MATLAB and window-snapping apps on macOS (Rectangle, BetterTouchTool, Magnet etc.). 
+This can be remedied by quitting the app or disabling the "Window Snapping " feature then restarting MATLAB.
+
+For further information refer to : 
+* [matRad Issue](https://github.com/e0404/matRad/issues/550)
+* [matlabcentral thread] (https://de.mathworks.com/matlabcentral/answers/422244-why-do-buttons-apps-or-the-editor-in-matlab-respond-slowly-or-hang-on-macos)
+ 
