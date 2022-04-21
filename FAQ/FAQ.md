@@ -17,6 +17,6 @@ This issue may be caused by conflicts between MATLAB and window-snapping apps on
 This can be remedied by quitting the app or disabling the "Window Snapping " feature then restarting MATLAB.
 
 For further information refer to : 
-* [matRad Issue](https://github.com/e0404/matRad/issues/550)
-* [matlabcentral thread] (https://de.mathworks.com/matlabcentral/answers/422244-why-do-buttons-apps-or-the-editor-in-matlab-respond-slowly-or-hang-on-macos)
+* [matRad Issue #550](https://github.com/e0404/matRad/issues/550)
+* [MATLAB Answers thread](https://de.mathworks.com/matlabcentral/answers/422244-why-do-buttons-apps-or-the-editor-in-matlab-respond-slowly-or-hang-on-macos)
  
