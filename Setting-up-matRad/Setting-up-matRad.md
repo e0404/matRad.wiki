@@ -24,6 +24,7 @@ Note that the installers will want to download the "Matlab Runtime" from Mathwor
 
 * Windows: Just like with every other progam, you should have a desktop icon.
 * Mac: Per default matRad will be installed to /Applications/matRad. To run matRad navigate to /Applications/matRad/applications and double click or right click -> open  on the matRad.app application. The first startup might take a few seconds.
+
 Note: an installation warning appears that matRad is from an unverified developer. You can solve this issue by opening the installer from the context menu (depending on the configuration either Ctrl + click or right-click on the icon, and then click "Open" in the menu). You will then get the option to open the application in spite of the missing verification and thus to install matRad.
 * Linux & Mac: To start matRad, you can alternatively use the provided run_matRad.sh script from the terminal. It requires one argument which gives the path to the installed Matlab-Runtime. Refer to the readme_linux.txt and readme_mac.txt in your installation directory for more information.
 
