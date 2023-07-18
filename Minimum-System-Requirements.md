@@ -1,12 +1,12 @@
 ## Software Environment
 ### MATLAB
-We develop and test matRad mainly MATLAB version **2017a and later**. Our automatic testing framework on TravisCI and AzurePipelines uses the latest MATLAB version. If you run into a problem with these or any other version, please do let us know, but do not expect us to try to stay compatible to all other versions. The main reason for limiting us to these MATLAB versions are incompatibilities in the mex interface (esp. on windows). Other incompatibilities often reveal themselves as missing functions (like isstring, for example). 
+We develop and test matRad mainly MATLAB version **2019b and later**. Our automatic testing framework via GitHub Actions currently R2022b as well as the latest MATLAB version. If you run into a problem with these or any other version, please do let us know, but do not expect us to try to stay compatible to all other versions. The main reason for limiting us to these MATLAB versions are incompatibilities in the mex interface to IPOPT (esp. on windows). Other incompatibilities often reveal themselves as missing functions (like isstring, for example). 
 
 ### MATLAB Toolboxes
 To run all dose calculation and optimization functionalities you will only need a naked MATLAB installation. For DICOM import and export, though, you also need the Image Processing Toolbox. Certain additional functionalities are available with the Optimization Toolbox (fmincon), the Parallel Computing Toolbox, and the Statistics & Machine Learning Toolbox.
 
 ### Octave
-Note that compatibility with Octave is not our primary goal, but is also part of the automatic testing framework on TravisCI for Octave 5.2. 
+Note that compatibility with Octave is not our primary goal, but is also part of the automatic testing framework on GitHub Actions for Octave 6.4. 
 
 ## Operating System
 Since we work in the programming environment MATLAB, operating system incompatibilities are not that regular. They may arise, in particular, when using mex interfaces. Our precompiled mex interfaces should work on Windows 10, Ubuntu 18.04 (and later), and MacOS High Sierra. Please let us know if you run into issues, but the first step should always be trying to compile the mex interfaces yourself.
