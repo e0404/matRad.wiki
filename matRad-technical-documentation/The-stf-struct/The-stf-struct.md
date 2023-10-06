@@ -36,19 +36,19 @@ _Screenshot of the stf.ray substructure:_
 
 <a name="energy" />
 
-## stf.ray.energy substructure
+## stf.ray.field substructure
 
-The _stf.ray.energy_ substructure contains all energy values for the spots along the specified ray. If the radiation mode _'Photons'_ was selected, it will be set to _NaN_.
+The _stf.ray.energy_ field contains all energy values for the spots along the specified ray. If the radiation mode _'Photons'_ was selected, it will be set to _NaN_.
 
 
-_Screenshot of the stf.ray.energy substructure:_  
+_Screenshot of the stf.ray.energy field:_  
 [[/images/stfStructRayEnergyScreenshot.png]]
 
 <a name="numOfBixels" />
 
-## stf.numOfBixels substructure
+## stf.numOfBixelsPerRay field
 
-The _stf.numOfBixels_ substructure contains the number of bixels / dose spots for every ray of the specified beam. This corresponds to the number of energy values per ray in the [_stf.ray_](#ray) substructure.
+The _stf.numOfBixelsPerRay_ field contains the number of bixels / dose spots for every ray of the specified beam. This corresponds to the number of energy values per ray in the [_stf.ray_](#ray) substructure.
 
-_Screenshot of the stf.numOfBixels substructure:_  
+_Screenshot of the stf.numOfBixelsPerRay field:_  
 [[/images/stfStructNumOfBixelsScreenshot.png]]
